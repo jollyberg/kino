@@ -98,6 +98,13 @@
   "v": 2,
   "year": 2026
  },
+ "bd:297555": {
+  "match_log": [],
+  "title": "Double Feature: Dune 1+2",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "bd:308751": {
   "country": "Deutschland",
   "director": "Fatih Akin",
@@ -899,6 +906,18 @@
   "wd_checked": true,
   "year": 2026
  },
+ "bd:316460": {
+  "country": "USA",
+  "director": "Darko Tresnjak",
+  "genre": "Opernfilm",
+  "match_log": [],
+  "min": 234,
+  "title": "MET im Kino 2026: Samson et Dalila",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "bd:316498": {
   "country": "Großbritannien, USA",
   "director": "Georgia Oakley",
@@ -1592,6 +1611,36 @@
   "v": 4,
   "year": 2026
  },
+ "bd:317600": {
+  "country": "Vereinigtes Königreich",
+  "genre": "Opernübertragung",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1702759,
+    "rt": 0,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "RBO 2026/27: Carmen (The Royal Opera)",
+    "y": 2026
+   }
+  ],
+  "min": 215,
+  "orig": "Royal Ballet & Opera 2026/27: Carmen",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Royal Ballet & Opera 2026/27: Carmen",
+  "title_en": "Royal Ballet & Opera 2026/27: Carmen",
+  "tmdb": 1702759,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "bd:317602": {
   "country": "Indien",
   "director": "Nitesh Tiwari",
@@ -1831,6 +1880,41 @@
   "wd": [
    "en"
   ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "bd:317725": {
+  "country": "Niederlande",
+  "genre": "Musikfilm",
+  "imdb": "tt43693579",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1707785,
+    "rt": 165,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Andre Rieu's 2026 Christmas Concert Let It Snow",
+    "y": 2026
+   }
+  ],
+  "min": 165,
+  "orig": "Andre Rieu's 2026 Christmas Concert Let It Snow",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "André Rieu's 2026 Christmas Concert: Let It Snow!",
+  "title_en": "Andre Rieu's 2026 Christmas Concert Let It Snow",
+  "tmdb": 1707785,
+  "tmdb_checked": true,
+  "tmdb_runtime": 165,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true,
   "year": 2026
  },
@@ -2126,6 +2210,53 @@
  "bd:318417": {
   "match_log": [],
   "title": "Aakasamlo Oka Tara",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "bd:318505": {
+  "country": "Indien",
+  "director": "Apoorva Lakhia",
+  "match_log": [],
+  "min": 155,
+  "title": "Maatrubhumi",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "bd:318506": {
+  "country": "Polen",
+  "director": "Magdalena Niec",
+  "lang": "pl",
+  "langs": [
+   "pl"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1601776,
+    "rt": 0,
+    "score": 7.5,
+    "sim": 1.0,
+    "t": "Przepis na swieta - The Perfect Holiday Recipe",
+    "y": 2026
+   }
+  ],
+  "min": 140,
+  "orig": "Przepis na Święta",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Przepis na swieta - The Perfect Holiday Recipe",
+  "title_en": "Przepis na Święta",
+  "tmdb": 1601776,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "bd:318525": {
+  "match_log": [],
+  "title": "DJ BoBo - Unexpected",
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
