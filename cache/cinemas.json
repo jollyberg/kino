@@ -164,6 +164,17 @@
   "url": "https://www.indiekino.de/kinoprogramm/de/berlin/kinos/berlin_cinema_paris",
   "web": "http://www.cinema-paris.de"
  },
+ "berlin_cinemaxx_potsdamer_platz": {
+  "addr": "Potsdamer Platz 5, 10785 Berlin",
+  "district": "Tiergarten",
+  "lat": 52.51051,
+  "lng": 13.374,
+  "multiplex": true,
+  "name": "CinemaxX Potsdamer Platz",
+  "source": "indiekino",
+  "url": "https://www.indiekino.de/kinoprogramm/de/berlin/kinos/berlin_cinemaxx_potsdamer_platz",
+  "web": "http://www.cinemaxx.de"
+ },
  "berlin_cinemotion_hohenschoenhausen": {
   "addr": "Wartenberger Str. 174, 13051 Berlin",
   "district": "Hohenschönhausen",
