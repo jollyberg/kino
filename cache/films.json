@@ -2799,6 +2799,18 @@
   "wd_checked": true,
   "year": 1990
  },
+ "ik:akishina_speak_not_silence": {
+  "country": "Russland/Israel",
+  "director": "Maria Sandler",
+  "genre": "Dokumentarfilm",
+  "match_log": [],
+  "min": 52,
+  "title": "Akishina. Speak not Silence",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2025
+ },
  "ik:als_der_weihnachtsmann_vom_himmel_fiel_2017": {
   "country": "Deutschland",
   "director": "Julian Köberer",
@@ -3110,6 +3122,38 @@
    "no"
   ],
   "wd_checked": true,
+  "year": 2026
+ },
+ "ik:aufzeichnungen_ohne_ort": {
+  "country": "Deutschland",
+  "director": "Steffi Wurster",
+  "genre": "Dokumentarischer Film",
+  "lang": "ru",
+  "langs": [
+   "ru"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1672711,
+    "rt": 40,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Aufzeichnungen ohne Ort",
+    "y": 2026
+   }
+  ],
+  "min": 39,
+  "orig": "Aufzeichnungen ohne Ort",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Aufzeichnungen ohne Ort",
+  "title_en": "Aufzeichnungen ohne Ort",
+  "tmdb": 1672711,
+  "tmdb_checked": true,
+  "tmdb_runtime": 40,
+  "tmdb_v": 8,
+  "v": 4,
   "year": 2026
  },
  "ik:b-movie_lust_sound_in_west-berlin_2015": {
@@ -4574,6 +4618,18 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:concrete_land": {
+  "country": "Jordanien/Palästina",
+  "director": "Asmahan Bkerat",
+  "genre": "Dokumentarischer Film",
+  "match_log": [],
+  "min": 101,
+  "title": "Concrete Land",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:congo_boy": {
   "lang": "sg",
   "langs": [
@@ -5093,6 +5149,38 @@
   "wd": [],
   "wd_checked": true,
   "year": 1921
+ },
+ "ik:das_radikale_ich": {
+  "country": "Deutschland/Schweiz",
+  "director": "Johann Feindt , Tamara Trampe",
+  "genre": "Dokumentarfilm",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1649087,
+    "rt": 122,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Das Radikale Ich",
+    "y": 2026
+   }
+  ],
+  "min": 122,
+  "orig": "Das Radikale Ich",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Das radikale Ich",
+  "title_en": "The Radical Self",
+  "tmdb": 1649087,
+  "tmdb_checked": true,
+  "tmdb_runtime": 122,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
  },
  "ik:das_schweigende_klassenzimmer_2018": {
   "country": "Deutschland",
@@ -7919,6 +8007,47 @@
   "wd_checked": true,
   "year": 2024
  },
+ "ik:flying_tigers_2026": {
+  "country": "Deutschland/Indien",
+  "director": "Madhusree Dutta",
+  "genre": "Dokumentarischer Film",
+  "imdb": "tt39383425",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "bn",
+   "zh",
+   "de",
+   "hi",
+   "pl"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1616847,
+    "rt": 105,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Flying Tigers",
+    "y": 2026
+   }
+  ],
+  "min": 105,
+  "orig": "Flying Tigers",
+  "orig_source": "Flying Tigers",
+  "orig_src": "tmdb",
+  "title": "Premiere: Flying Tigers",
+  "title_en": "Flying Tigers",
+  "tmdb": 1616847,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:follies_2026": {
   "country": "Kanada",
   "director": "Eric K. Boulianne",
@@ -8612,6 +8741,19 @@
   "wd_checked": true,
   "year": 1925
  },
+ "ik:goodbye_neukoelln": {
+  "country": "Deutschland",
+  "director": "Mona Glab , Francesco de Rosa",
+  "genre": "Dokumentarfilm, Porträt, Musikfilm",
+  "match_log": [],
+  "min": 95,
+  "orig": "Goodbye, Neukölln",
+  "title": "Goodbye Neukölln",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:goshogaoka": {
   "country": "USA",
   "director": "Sharon Lockhart",
@@ -9272,6 +9414,42 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:holy_wood_dust-das_leben_der_heiligen_baeume": {
+  "country": "Italien/Deutschland/Spanien",
+  "director": "Victor Kossakovsky",
+  "genre": "Dokumentarfilm, Naturfilm, Weihnachtsfilm",
+  "imdb": "tt39567879",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1625362,
+    "rt": 100,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Holy Wood Dust - Das Leben der heiligen Bäume",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "Holy Wood Dust",
+  "orig_source": "Holy Wood Dust",
+  "orig_src": "tmdb",
+  "title": "Holy Wood Dust - Das Leben der heiligen Bäume",
+  "title_en": "Holy Wood Dust",
+  "tmdb": 1625362,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:hope_2026": {
   "country": "Südkorea",
   "director": "Na Hong-jin",
@@ -9613,6 +9791,47 @@
   "tmdb_v": 8,
   "v": 4,
   "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:im_umkreis_des_paradieses": {
+  "country": "Deutschland",
+  "director": "Yulia Lokshina",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt39368109",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de",
+   "en",
+   "gn",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1616181,
+    "rt": 120,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Im Umkreis des Paradieses",
+    "y": 2026
+   }
+  ],
+  "min": 121,
+  "orig": "Im Umkreis des Paradieses",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Im Umkreis des Paradieses",
+  "title_en": "Around Paradise",
+  "tmdb": 1616181,
+  "tmdb_checked": true,
+  "tmdb_runtime": 120,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
   "wd_checked": true,
   "year": 2026
  },
@@ -20810,6 +21029,13 @@
  },
  "ikt:quizkino live": {
   "title": "QuizKino Live",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ikt:rehearsals for a revolution": {
+  "match_log": [],
+  "title": "Rehearsals for a Revolution",
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
