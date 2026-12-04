@@ -2723,6 +2723,14 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:abwaerts_praesentiert_4_texte_filme_sensationen": {
+  "genre": "Kurzfilm-Programm",
+  "match_log": [],
+  "title": "Abwärts! präsentiert: #4 Texte, Filme, Sensationen",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ik:adams_acht_2026": {
   "country": "Deutschland",
   "director": "Hannu Salonen",
