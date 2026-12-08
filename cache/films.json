@@ -1100,6 +1100,44 @@
   "v": 4,
   "year": 2026
  },
+ "bd:316773": {
+  "country": "Kanada, Ungarn, Vereinigte Arabische Emirate, USA",
+  "director": "Denis Villeneuve",
+  "genre": "Science Fiction",
+  "imdb": "tt31378509",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1170608,
+    "rt": 151,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Dune: Part Three",
+    "y": 2026
+   }
+  ],
+  "min": 150,
+  "orig": "Dune: Part Three",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Dune: Part Three",
+  "title_en": "Dune: Part Three",
+  "tmdb": 1170608,
+  "tmdb_checked": true,
+  "tmdb_runtime": 151,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "bd:316810": {
   "country": "USA",
   "director": "Rob Savage",
@@ -1360,6 +1398,82 @@
   "tmdb": 791523,
   "tmdb_checked": true,
   "tmdb_runtime": 132,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "bd:317119": {
+  "country": "USA",
+  "director": "Anthony & Joe Russo",
+  "genre": "Action",
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1003596,
+    "rt": 152,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 165,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "bd:317120": {
+  "country": "USA",
+  "director": "Anthony & Joe Russo",
+  "genre": "Action",
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1003596,
+    "rt": 152,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 165,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Avengers: Doomsday 3D",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
   "tmdb_v": 8,
   "v": 4,
   "wd": [
@@ -2067,6 +2181,18 @@
    "en"
   ],
   "wd_checked": true,
+  "year": 2026
+ },
+ "bd:317802": {
+  "country": "Japan",
+  "director": "Ken Yamamoto",
+  "genre": "Anime",
+  "match_log": [],
+  "min": 107,
+  "title": "Umamusume: Pretty Derby - Beginning of a New Era",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
   "year": 2026
  },
  "bd:317808": {
