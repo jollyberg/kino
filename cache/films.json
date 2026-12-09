@@ -3281,6 +3281,44 @@
   "wd_checked": true,
   "year": 2020
  },
+ "ik:april_x_2025": {
+  "country": "USA",
+  "director": "Michel K. Parandi",
+  "genre": "Action, Thriller, Krimi, Science Fiction",
+  "imdb": "tt30850718",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1403676,
+    "rt": 92,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "April X",
+    "y": 2026
+   }
+  ],
+  "min": 96,
+  "orig": "April X",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "April X",
+  "title_en": "April X",
+  "tmdb": 1403676,
+  "tmdb_checked": true,
+  "tmdb_runtime": 92,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:aquarius": {
   "country": "BR",
   "director": "Kleber Mendonca Filho",
@@ -3306,6 +3344,18 @@
   ],
   "wd_checked": true,
   "year": 2016
+ },
+ "ik:arsa_2024": {
+  "country": "Italien",
+  "director": "Masbedo",
+  "genre": "Drama",
+  "match_log": [],
+  "min": 94,
+  "title": "Arsa",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2024
  },
  "ik:aschenbroedel_und_der_gestiefelte_kater": {
   "country": "D",
@@ -3906,6 +3956,18 @@
   "v": 4,
   "year": 2015
  },
+ "ik:berlin_prenzlauer_berg-begegnungen_zwischen_dem_1_mai_und_dem_1_juli_1990": {
+  "country": "D",
+  "director": "Petra Tschörtner",
+  "genre": "Dokumentarfilm",
+  "match_log": [],
+  "min": 80,
+  "title": "Berlin, Prenzlauer Berg – Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1990
+ },
  "ik:berlin_wie_es_war": {
   "country": "D 1941/",
   "director": "Leo de Laforgue",
@@ -4271,6 +4333,44 @@
   ],
   "wd_checked": true,
   "year": 1997
+ },
+ "ik:bridget_jones_schokolade_zum_fruehstueck": {
+  "country": "USA",
+  "director": "Sharon Maguire",
+  "genre": "Komödie",
+  "imdb": "tt0243155",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 634,
+    "rt": 97,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Bridget Jones - Schokolade zum Frühstück",
+    "y": 2001
+   }
+  ],
+  "min": 92,
+  "orig": "Bridget Jones's Diary",
+  "orig_source": "Bridget Jones' Diary",
+  "orig_src": "tmdb",
+  "title": "Bridget Jones: Schokolade zum Frühstück",
+  "title_en": "Bridget Jones's Diary",
+  "tmdb": 634,
+  "tmdb_checked": true,
+  "tmdb_runtime": 97,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2001
  },
  "ik:broken_english_": {
   "country": "Großbritannien",
@@ -4731,6 +4831,35 @@
   "wd_checked": true,
   "year": 1954
  },
+ "ik:casablanca": {
+  "country": "USA",
+  "director": "Michael Curtiz",
+  "genre": "Liebesfilm, Melodram",
+  "imdb": "tt0034583",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de",
+   "fr",
+   "it"
+  ],
+  "min": 102,
+  "orig": "Casablanca",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Casablanca",
+  "title_en": "Casablanca",
+  "tmdb": 289,
+  "tmdb_checked": true,
+  "tmdb_runtime": 102,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1942
+ },
  "ik:catli_ii": {
   "country": "TR",
   "director": "Deniz Enyüksek",
@@ -4889,6 +5018,44 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:citizen_kane": {
+  "country": "USA",
+  "director": "Orson Welles",
+  "genre": "Drama",
+  "imdb": "tt0033467",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 15,
+    "rt": 119,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Citizen Kane",
+    "y": 1941
+   }
+  ],
+  "min": 117,
+  "orig": "Citizen Kane",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Citizen Kane",
+  "title_en": "Citizen Kane",
+  "tmdb": 15,
+  "tmdb_checked": true,
+  "tmdb_runtime": 119,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1941
+ },
  "ik:classic_sneak": {
   "genre": "Überraschungsfilm",
   "title": "Classic Sneak",
@@ -5031,6 +5198,11 @@
   "year": 2026
  },
  "ik:congo_boy": {
+  "country": "Frankreich/ Kongo/ Italien/ Zentralafrikanische Republik",
+  "director": "Rafiki Fariala",
+  "genre": "Drama",
+  "imdb": "tt41592086",
+  "imdb_src": "tmdb",
   "lang": "sg",
   "langs": [
    "sg",
@@ -5038,12 +5210,36 @@
    "ln",
    "sw"
   ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1666683,
+    "rt": 91,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Congo Boy",
+    "y": 2026
+   }
+  ],
   "min": 91,
   "orig": "Congo Boy",
+  "orig_source": null,
+  "orig_src": "tmdb",
   "title": "Congo Boy",
+  "title_en": "Congo Boy",
   "tmdb": 1666683,
   "tmdb_checked": true,
-  "v": 2
+  "tmdb_runtime": 91,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr",
+   "ln",
+   "sg",
+   "sw"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:corpus_delicti_2026": {
   "country": "Deutschland",
@@ -5087,16 +5283,38 @@
   "country": "USA",
   "director": "Dave Green",
   "genre": "Komödie, Animation",
+  "imdb": "tt1756855",
+  "imdb_src": "tmdb",
   "lang": "en",
   "langs": [
    "en"
   ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1204680,
+    "rt": 103,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Coyote vs. ACME",
+    "y": 2026
+   }
+  ],
   "min": 98,
-  "orig": "Coyote vs. ACME",
+  "orig": "Coyote vs. Acme",
+  "orig_source": "Coyote vs. ACME",
+  "orig_src": "tmdb",
   "title": "Coyote vs. Acme",
+  "title_en": "Coyote vs. Acme",
   "tmdb": 1204680,
   "tmdb_checked": true,
-  "v": 2,
+  "tmdb_runtime": 103,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
   "year": 2026
  },
  "ik:daheim_sterben_die_leut": {
@@ -5162,6 +5380,32 @@
   ],
   "wd_checked": true,
   "year": 1939
+ },
+ "ik:das_cabinet_des_dr_caligari_1919": {
+  "country": "USA",
+  "director": "Robert Wiene",
+  "genre": "Drama, Horror",
+  "imdb": "tt0010323",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 57,
+  "orig": "Das Cabinet des Dr. Caligari",
+  "orig_source": "Das Cabinet des Dr. Caligari",
+  "orig_src": "tmdb",
+  "title": "Das Cabinet des Dr. Caligari",
+  "title_en": "The Cabinet of Dr. Caligari",
+  "tmdb": 234,
+  "tmdb_checked": true,
+  "tmdb_runtime": 76,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1919
  },
  "ik:das_ding_mit_federn": {
   "country": "Großbritannien",
@@ -5686,6 +5930,53 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:dead_end_2003": {
+  "country": "USA/Frankreich",
+  "director": "Jean-Baptiste Andrea , Fabrice Canepa",
+  "genre": "Horror",
+  "imdb": "tt0308152",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 11427,
+    "rt": 83,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Dead End",
+    "y": 2003
+   },
+   {
+    "dir": false,
+    "id": 104283,
+    "rt": 60,
+    "score": 1.6,
+    "sim": 0.8,
+    "t": "Dead End Run",
+    "y": 2003
+   }
+  ],
+  "min": 80,
+  "orig": "Dead End",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Dead End",
+  "title_en": "Dead End",
+  "tmdb": 11427,
+  "tmdb_checked": true,
+  "tmdb_runtime": 83,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2003
+ },
  "ik:dedictvi_aneb_kurvahosigutntag-the_inheritance_or_fuckoffguysgoodday": {
   "country": "CZ",
   "director": "Vera Chytilova",
@@ -5841,6 +6132,32 @@
   "wd": [],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:der_grinch_2018": {
+  "country": "USA",
+  "director": "Scott Mosier , Yarrow Cheney ,",
+  "genre": "Animation, Komödie, Weihnachtsfilm",
+  "imdb": "tt2709692",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 90,
+  "orig": "The Grinch",
+  "orig_source": "The Grinch",
+  "orig_src": "tmdb",
+  "title": "Der Grinch",
+  "title_en": "The Grinch",
+  "tmdb": 360920,
+  "tmdb_checked": true,
+  "tmdb_runtime": 85,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2018
  },
  "ik:der_heiratsschwindler_und_seine_frau": {
   "country": "Deutschland",
@@ -6365,6 +6682,32 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:der_zauberer_von_oz": {
+  "country": "USA",
+  "director": "Victor Fleming",
+  "genre": "Fantasy, Literaturverfilmung",
+  "imdb": "tt0032138",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 98,
+  "orig": "The Wizard of Oz",
+  "orig_source": "The Wizard of Oz",
+  "orig_src": "tmdb",
+  "title": "Der Zauberer von Oz",
+  "title_en": "The Wizard of Oz",
+  "tmdb": 630,
+  "tmdb_checked": true,
+  "tmdb_runtime": 102,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1939
+ },
  "ik:diamanti_2025": {
   "country": "Italien",
   "director": "Ferzan Ozpetek",
@@ -6651,6 +6994,45 @@
   ],
   "wd_checked": true,
   "year": 1944
+ },
+ "ik:die_heilung-eine_geschichte_vom_weitermachen_2026": {
+  "country": "Deutschland",
+  "director": "Lillian Rosa , Marcus Richardt",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt45368687",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1630790,
+    "rt": 83,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Die Heilung – Eine Geschichte vom Weitermachen",
+    "y": 2026
+   }
+  ],
+  "min": 83,
+  "orig": "Die Heilung – Eine Geschichte vom Weitermachen",
+  "orig_source": "Die Heilung (2026)",
+  "orig_src": "tmdb",
+  "title": "Die Heilung - Eine Geschichte vom Weitermachen",
+  "title_en": "Die Heilung – Eine Geschichte vom Weitermachen",
+  "tmdb": 1630790,
+  "tmdb_checked": true,
+  "tmdb_runtime": 83,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:die_legende_vom_weihnachtsstern": {
   "country": "N",
@@ -7032,6 +7414,46 @@
   ],
   "wd_checked": true,
   "year": 1998
+ },
+ "ik:die_unbestechlichen_1976": {
+  "country": "USA",
+  "director": "Alan J. Pakula",
+  "genre": "Politfilm, Thriller",
+  "imdb": "tt0074119",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 891,
+    "rt": 138,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "Die Unbestechlichen",
+    "y": 1976
+   }
+  ],
+  "min": 132,
+  "orig": "All the President's Men",
+  "orig_source": "All the President's Men",
+  "orig_src": "tmdb",
+  "title": "Die Unbestechlichen",
+  "title_en": "All the President's Men",
+  "tmdb": 891,
+  "tmdb_checked": true,
+  "tmdb_runtime": 138,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en",
+   "es"
+  ],
+  "wd_checked": true,
+  "year": 1976
  },
  "ik:die_unendliche_geschichte": {
   "country": "Deutschland/USA",
@@ -7726,6 +8148,38 @@
   "v": 4,
   "year": 2023
  },
+ "ik:ein_abend_im_dezember_2025": {
+  "country": "Deutschland",
+  "director": "Matthias Kreter",
+  "genre": "Drama",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1559053,
+    "rt": 0,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Ein Abend im Dezember",
+    "y": 2026
+   }
+  ],
+  "min": 99,
+  "orig": "Ein Abend im Dezember",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Ein Abend im Dezember",
+  "title_en": "December Evening",
+  "tmdb": 1559053,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:ein_amerikaner_in_paris": {
   "country": "USA",
   "director": "Vincente Minelli",
@@ -8241,6 +8695,42 @@
   "v": 4,
   "year": 2026
  },
+ "ik:eurotrash_2026": {
+  "country": "Deutschland/Schweiz",
+  "director": "Frauke Finsterwalder",
+  "genre": "Drama",
+  "imdb": "tt38799523",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1399459,
+    "rt": 95,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Eurotrash",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "Eurotrash",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Premiere: Eurotrash",
+  "title_en": "Eurotrash",
+  "tmdb": 1399459,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:everytime_": {
   "country": "Deutschland/Österreich",
   "director": "Sandra Wollner",
@@ -8331,6 +8821,15 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:experimentalfilme_von_fritz_andre_kracht": {
+  "director": "Fritz Andre Kracht",
+  "genre": "Kurzfilm-Programm, Experimentalfilm",
+  "match_log": [],
+  "title": "Experimentalfilme von Fritz Andre Kracht",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:extrawurst_2025": {
   "country": "Deutschland",
@@ -8504,6 +9003,32 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:film/158466096": {
+  "country": "Norwegen",
+  "director": "Andrea Eckerbom",
+  "genre": "Kinderfilm, Weihnachtsfilm",
+  "imdb": "tt9316574",
+  "lang": "no",
+  "langs": [
+   "no"
+  ],
+  "min": 70,
+  "orig": "Snekker Andersen og Julenissen - Den vesle bygda som glømte at det var jul",
+  "orig_source": "Snekker Andersen og den vesle bygda som glømte at det var jul",
+  "orig_src": "tmdb",
+  "title": "Elise und das vergessene Weihnachtsfest",
+  "title_en": "Forgotten Christmas",
+  "tmdb": 579299,
+  "tmdb_checked": true,
+  "tmdb_runtime": 70,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "no"
+  ],
+  "wd_checked": true,
+  "year": 2019
+ },
  "ik:film/2138809": {
   "country": "SN",
   "director": "Safi Faye",
@@ -8575,6 +9100,32 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2013
+ },
+ "ik:first_cow": {
+  "country": "USA",
+  "director": "Kelly Reichardt",
+  "genre": "Drama, Western, Geschichte einer Freundschaft",
+  "imdb": "tt9231040",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 121,
+  "orig": "First Cow",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "First Cow",
+  "title_en": "First Cow",
+  "tmdb": 558582,
+  "tmdb_checked": true,
+  "tmdb_runtime": 122,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2019
  },
  "ik:fjord_2026": {
   "country": "Rumänien/ Frankreich/ Norwegen/ Dänemark/ Finnland/ Schweden",
@@ -9260,6 +9811,18 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:gestern_mitte_morgen": {
+  "country": "D",
+  "director": "Peter Zach",
+  "genre": "Dokumentarfilm",
+  "match_log": [],
+  "min": 60,
+  "title": "Gestern Mitte Morgen",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2016
+ },
  "ik:gewalt_und_leidenschaft": {
   "country": "I/F",
   "director": "Luchino Visconti",
@@ -9335,6 +9898,44 @@
   ],
   "wd_checked": true,
   "year": 1995
+ },
+ "ik:gioia_mia-mein_sommer_mit_nonna": {
+  "country": "Italien",
+  "director": "Margherita Spampinato",
+  "genre": "Drama",
+  "imdb": "tt36454256",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1510325,
+    "rt": 90,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Mein Sommer bei Nonna",
+    "y": 2025
+   }
+  ],
+  "min": 90,
+  "orig": "Gioia mia",
+  "orig_source": "Gioia mia",
+  "orig_src": "tmdb",
+  "title": "Mein Sommer mit Nonna",
+  "title_en": "Sweetheart",
+  "tmdb": 1510325,
+  "tmdb_checked": true,
+  "tmdb_runtime": 90,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:glaube_2026": {
   "country": "Spanien/Frankreich",
@@ -9786,6 +10387,44 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2025
+ },
+ "ik:hannah_und_ihre_schwestern": {
+  "country": "USA",
+  "director": "Woody Allen",
+  "genre": "Komödie",
+  "imdb": "tt0091167",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 5143,
+    "rt": 107,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Hannah und ihre Schwestern",
+    "y": 1986
+   }
+  ],
+  "min": 107,
+  "orig": "Hannah and Her Sisters",
+  "orig_source": "Hannah and her sisters",
+  "orig_src": "tmdb",
+  "title": "Hannah und ihre Schwestern",
+  "title_en": "Hannah and Her Sisters",
+  "tmdb": 5143,
+  "tmdb_checked": true,
+  "tmdb_runtime": 107,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1986
  },
  "ik:happy-go-lucky_2008": {
   "country": "GB",
@@ -10512,6 +11151,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:il_bene_comune-gut_fuer_alle": {
+  "country": "Italien",
+  "director": "Rocco Papaleo",
+  "genre": "Drama, Geschichte einer Freundschaft",
+  "imdb": "tt35994346",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1493024,
+    "rt": 103,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Il Bene Comune",
+    "y": 2026
+   }
+  ],
+  "min": 103,
+  "orig": "Il Bene Comune",
+  "orig_source": "Il bene comune",
+  "orig_src": "tmdb",
+  "title": "Gut für alle",
+  "title_en": "The Greater Good",
+  "tmdb": 1493024,
+  "tmdb_checked": true,
+  "tmdb_runtime": 103,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:im_umkreis_des_paradieses": {
   "country": "Deutschland",
   "director": "Yulia Lokshina",
@@ -10817,6 +11494,49 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:jack_johnson-surfilmmusic": {
+  "director": "Emmett Malloy",
+  "genre": "Biografie, Sportfilm",
+  "imdb": "tt39655277",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": false,
+    "id": 149319,
+    "rt": 90,
+    "score": 0.0,
+    "sim": 1.0,
+    "t": "Jack Johnson",
+    "y": 1970
+   },
+   {
+    "dir": true,
+    "id": 1629350,
+    "rt": 75,
+    "score": 6.46,
+    "sim": 0.98,
+    "t": "Jack Johnson: SURFILMUSIC",
+    "y": 2026
+   }
+  ],
+  "min": 75,
+  "orig": "Jack Johnson: SURFILMUSIC",
+  "orig_source": "Jack Johnson: Surffilmmusic, 78 min",
+  "orig_src": "tmdb",
+  "title": "Jack Johnson - Surfilmmusic",
+  "title_en": "Jack Johnson: SURFILMUSIC",
+  "tmdb": 1629350,
+  "tmdb_checked": true,
+  "tmdb_runtime": 75,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
  },
  "ik:jaider-der_einsame_jaeger": {
   "country": "BRD",
@@ -11173,6 +11893,44 @@
   "v": 2,
   "year": 2025
  },
+ "ik:karriere_girls": {
+  "country": "GB",
+  "director": "Mike Leigh",
+  "genre": "Tragikomödie",
+  "imdb": "tt0118818",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 49462,
+    "rt": 87,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Karriere Girls",
+    "y": 1997
+   }
+  ],
+  "min": 90,
+  "orig": "Career Girls",
+  "orig_source": "Career Girls",
+  "orig_src": "tmdb",
+  "title": "Karriere Girls",
+  "title_en": "Career Girls",
+  "tmdb": 49462,
+  "tmdb_checked": true,
+  "tmdb_runtime": 87,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1996
+ },
  "ik:kein_land_fuer_niemand": {
   "country": "Deutschland",
   "director": "Maik Lüdemann , Max Ahrens",
@@ -11213,6 +11971,45 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:kevin-allein_zu_haus": {
+  "country": "USA",
+  "director": "Chris Columbus",
+  "genre": "Komödie",
+  "imdb": "tt0099785",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 771,
+    "rt": 103,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Kevin - Allein zu Haus",
+    "y": 1990
+   }
+  ],
+  "min": 103,
+  "orig": "Home Alone",
+  "orig_source": "Home Alone",
+  "orig_src": "tmdb",
+  "title": "Kevin - Allein zu Haus",
+  "title_en": "Home Alone",
+  "tmdb": 771,
+  "tmdb_checked": true,
+  "tmdb_runtime": 103,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1990
  },
  "ik:kinoktopus_zootrop": {
   "genre": "Vortrag mit Filmbeispielen",
@@ -11438,6 +12235,41 @@
   "wd": [
    "it"
   ],
+  "wd_checked": true,
+  "year": 2025
+ },
+ "ik:la_vita_da_grandi-das_leben_als_erwachsene": {
+  "country": "Italien",
+  "director": "Greta Scarano",
+  "imdb": "tt30064085",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1421309,
+    "rt": 95,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "La vita da grandi",
+    "y": 2025
+   }
+  ],
+  "min": 95,
+  "orig": "La vita da grandi",
+  "orig_source": "La vita da grandi",
+  "orig_src": "tmdb",
+  "title": "Das Leben als Erwachsene",
+  "title_en": "Siblings",
+  "tmdb": 1421309,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true,
   "year": 2025
  },
@@ -11978,6 +12810,43 @@
   "wd": [],
   "wd_checked": true,
   "year": 1998
+ },
+ "ik:manche_moegens_falsch_": {
+  "country": "Deutschland",
+  "director": "Stanislaw Mucha",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt38799964",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de",
+   "zh"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1522436,
+    "rt": 89,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Manche mögen's falsch",
+    "y": 2025
+   }
+  ],
+  "min": 90,
+  "orig": "Manche mögen's falsch",
+  "orig_source": "Manche mögens falsch",
+  "orig_src": "tmdb",
+  "title": "Manche mögen's falsch",
+  "title_en": "Some Like It Fake",
+  "tmdb": 1522436,
+  "tmdb_checked": true,
+  "tmdb_runtime": 89,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:marie_antoinette_2006": {
   "country": "USA",
@@ -12866,6 +13735,20 @@
   ],
   "wd_checked": true,
   "year": 1975
+ },
+ "ik:national_theatre_london_fleabag_2019": {
+  "country": "GB",
+  "director": "Vicky Jones",
+  "genre": "Theater-Übertragung",
+  "imdb": "tt10702760",
+  "orig": "National Theatre Live: Fleabag",
+  "title": "National Theatre London: Fleabag",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2019
  },
  "ik:naza_2026": {
   "country": "Großbritannien",
@@ -14618,6 +15501,62 @@
   "v": 2,
   "year": 2026
  },
+ "ik:rocky": {
+  "country": "USA",
+  "director": "John G. Avildsen",
+  "genre": "Drama, Sportfilm",
+  "imdb": "tt0075148",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "it",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1366,
+    "rt": 119,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Rocky",
+    "y": 1976
+   },
+   {
+    "id": 1187746,
+    "rt": 20,
+    "sim": 1.0,
+    "t": "Rocky",
+    "x": "Laufzeit",
+    "y": 1976
+   },
+   {
+    "id": 379067,
+    "rt": 6,
+    "sim": 0.67,
+    "t": "Rosarot in Not",
+    "x": "Laufzeit",
+    "y": 1976
+   }
+  ],
+  "min": 120,
+  "orig": "Rocky",
+  "orig_source": "Rocky",
+  "orig_src": "tmdb",
+  "title": "Rocky",
+  "title_en": "Rocky",
+  "tmdb": 1366,
+  "tmdb_checked": true,
+  "tmdb_runtime": 119,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1976
+ },
  "ik:rosas_welt_70_filme_von_rosa_von_praunheim": {
   "director": "Rosa von Praunheim",
   "genre": "Kurzfilm-Programm",
@@ -14852,6 +15791,32 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:santa_co-wer_rettet_weihnachten": {
+  "country": "F",
+  "genre": "Komödie, Weihnachtsfilm",
+  "imdb": "tt7018010",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "pt"
+  ],
+  "min": 92,
+  "orig": "Santa & Cie",
+  "orig_source": "Santa & Cie",
+  "orig_src": "tmdb",
+  "title": "SANTA & CO. - Wer rettet Weihnachten?",
+  "title_en": "Christmas & Co.",
+  "tmdb": 451500,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2017
  },
  "ik:sayyareye_dozdide_shodeye_man-my_stolen_planet": {
   "country": "Deutschland/Iran",
@@ -16173,6 +17138,18 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:the_guardians_of_christmas": {
+  "country": "Ukraine",
+  "director": "Oleksandr Kirienko",
+  "genre": "Familienfilm, Komödie, Weihnachtsfilm",
+  "match_log": [],
+  "min": 120,
+  "title": "The Guardians of Christmas",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:the_hours-von_ewigkeit_zu_ewigkeit": {
   "country": "USA",
   "director": "Stephen Daldry",
@@ -16583,6 +17560,18 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:the_sun_will_rise": {
+  "country": "Frankreich/Iran",
+  "director": "Ayat Najafi",
+  "match_log": [],
+  "min": 85,
+  "orig": "Aftab Mishavad",
+  "title": "The Sun Will Rise",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2023
+ },
  "ik:the_weight_2026": {
   "country": "USA",
   "director": "Padraic McKinley",
@@ -16704,6 +17693,49 @@
   "wd_checked": true,
   "year": 2023
  },
+ "ik:titanic_1997": {
+  "country": "USA",
+  "director": "James Cameron",
+  "genre": "Drama, Liebesgeschichte",
+  "imdb": "tt0120338",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "fr",
+   "de",
+   "sv",
+   "it",
+   "ru"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 597,
+    "rt": 194,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Titanic",
+    "y": 1997
+   }
+  ],
+  "min": 192,
+  "orig": "Titanic",
+  "orig_source": "Titanic",
+  "orig_src": "tmdb",
+  "title": "3D: Titanic",
+  "title_en": "Titanic",
+  "tmdb": 597,
+  "tmdb_checked": true,
+  "tmdb_runtime": 194,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1997
+ },
  "ik:to_hold_a_mountain": {
   "country": "Frankreich/ Kroatien/ Montenegro/ Serbien/ Slowenien",
   "director": "Biljana Tutorov , Petar Glomazić",
@@ -16742,6 +17774,44 @@
   ],
   "wd_checked": true,
   "year": 1953
+ },
+ "ik:tonari_no_totoro-mein_nachbar_totoro": {
+  "country": "Japan",
+  "director": "Hayao Miyazaki",
+  "genre": "Anime, Familienfilm, Fantasy",
+  "imdb": "tt0096283",
+  "imdb_src": "tmdb",
+  "lang": "ja",
+  "langs": [
+   "ja"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 8392,
+    "rt": 86,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Mein Nachbar Totoro",
+    "y": 1988
+   }
+  ],
+  "min": 86,
+  "orig": "となりのトトロ",
+  "orig_source": "Tonari no Totoro: My Neighbor Totoro",
+  "orig_src": "tmdb",
+  "title": "Mein Nachbar Totoro",
+  "title_en": "My Neighbor Totoro",
+  "tmdb": 8392,
+  "tmdb_checked": true,
+  "tmdb_runtime": 86,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ja"
+  ],
+  "wd_checked": true,
+  "year": 1988
  },
  "ik:trainspotting-neue_helden": {
   "country": "GB",
@@ -16785,6 +17855,44 @@
   "title": "Transit - Stories of Travellers and Migrants",
   "tmdb_checked": true,
   "v": 2
+ },
+ "ik:tre_ciotole-drei_abschiede": {
+  "country": "Italien/Spanien",
+  "director": "Isabel Coixet",
+  "genre": "Beziehungsdrama",
+  "imdb": "tt35705184",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1433339,
+    "rt": 122,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Tre ciotole",
+    "y": 2025
+   }
+  ],
+  "min": 122,
+  "orig": "Tre ciotole",
+  "orig_source": "Tre ciotole",
+  "orig_src": "tmdb",
+  "title": "Drei Abschiede",
+  "title_en": "Three Goodbyes",
+  "tmdb": 1433339,
+  "tmdb_checked": true,
+  "tmdb_runtime": 122,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:tuli_tuha_all": {
   "genre": "Kurzfilm-Programm",
@@ -16911,6 +18019,42 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:umamusume_pretty_derby-beginning_of_a_new_era": {
+  "country": "J",
+  "director": "Ken Yamamoto",
+  "genre": "Anime, Drama, Fantasy",
+  "imdb": "tt30648377",
+  "imdb_src": "tmdb",
+  "lang": "ja",
+  "langs": [
+   "ja"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1223178,
+    "rt": 108,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Umamusume: Pretty Derby - Beginning of a New Era",
+    "y": 2024
+   }
+  ],
+  "min": 108,
+  "orig": "ウマ娘 プリティーダービー 新時代の扉",
+  "orig_source": "Umamusume Puriti Dabi Shinjidai no Tobira",
+  "orig_src": "tmdb",
+  "title": "Umamusume: Pretty Derby - Beginning of a New Era",
+  "title_en": "Umamusume: Pretty Derby - Beginning of a New Era",
+  "tmdb": 1223178,
+  "tmdb_checked": true,
+  "tmdb_runtime": 108,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2024
+ },
  "ik:un_dessert_pour_constance": {
   "country": "F",
   "imdb": "tt0370036",
@@ -16944,6 +18088,38 @@
   "wd": [],
   "wd_checked": true,
   "year": 1980
+ },
+ "ik:un_sogno_italiano": {
+  "country": "Italien",
+  "director": "Fausto Caviglia",
+  "genre": "Dokumentarfilm",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1616702,
+    "rt": 0,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Un sogno italiano",
+    "y": 2026
+   }
+  ],
+  "min": 90,
+  "orig": "Un sogno italiano",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Un sogno italiano",
+  "title_en": "Un sogno italiano",
+  "tmdb": 1616702,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
  },
  "ik:unerkannt_durch_freundesland-illegale_reisen_durch_das_sowjetreich": {
   "country": "D",
@@ -17576,6 +18752,45 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:was_vom_tage_uebrigblieb": {
+  "country": "USA",
+  "director": "James Ivory",
+  "genre": "Drama",
+  "imdb": "tt0107943",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1245,
+    "rt": 134,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Was vom Tage übrig blieb",
+    "y": 1993
+   }
+  ],
+  "min": 134,
+  "orig": "The Remains of the Day",
+  "orig_source": "The Remains of the Day",
+  "orig_src": "tmdb",
+  "title": "Was vom Tage übrig blieb",
+  "title_en": "The Remains of the Day",
+  "tmdb": 1245,
+  "tmdb_checked": true,
+  "tmdb_runtime": 134,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1993
+ },
  "ik:watching_people_watching_birds": {
   "country": "Deutschland",
   "director": "Ulrike Franke , Michael Loeken",
@@ -18178,6 +19393,40 @@
   "v": 2,
   "year": 2026
  },
+ "ik:wohin_mit_mir": {
+  "country": "Deutschland",
+  "director": "Marvin Menné",
+  "genre": "Dokumentarfilm",
+  "lang": "de",
+  "langs": [
+   "de",
+   "ar",
+   "ps"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1549421,
+    "rt": 79,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Wohin mit mir?",
+    "y": 2026
+   }
+  ],
+  "min": 79,
+  "orig": "Wohin mit mir?",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Wohin mit mir?",
+  "title_en": "Where do I go from here?",
+  "tmdb": 1549421,
+  "tmdb_checked": true,
+  "tmdb_runtime": 79,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2025
+ },
  "ik:wonders_of_the_sea": {
   "country": "GB/F",
   "director": "Jean-Michel Cousteau , Jean-Jacques Mantello",
@@ -18203,6 +19452,44 @@
   ],
   "wd_checked": true,
   "year": 2019
+ },
+ "ik:wow_nachricht_aus_dem_all_2023": {
+  "country": "Deutschland",
+  "director": "Felix Binder",
+  "genre": "Familienfilm, Phantastischer Film",
+  "imdb": "tt21622000",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1076311,
+    "rt": 102,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Wow! Nachricht aus dem All",
+    "y": 2023
+   }
+  ],
+  "min": 103,
+  "orig": "Wow! Nachricht aus dem All",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Wow! Nachricht aus dem All",
+  "title_en": "Wow! Message from Outer Space",
+  "tmdb": 1076311,
+  "tmdb_checked": true,
+  "tmdb_runtime": 102,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2023
  },
  "ik:wuerdevoll": {
   "country": "Deutschland",
@@ -18333,6 +19620,32 @@
   "wd_checked": true,
   "year": 2016
  },
+ "ik:zuechte_raben": {
+  "country": "E",
+  "director": "Carlos Saura",
+  "genre": "Drama",
+  "imdb": "tt0074360",
+  "lang": "es",
+  "langs": [
+   "es"
+  ],
+  "min": 112,
+  "orig": "Cría cuervos",
+  "orig_source": "Cria cuervos",
+  "orig_src": "tmdb",
+  "title": "Züchte Raben...",
+  "title_en": "Cria!",
+  "tmdb": 51857,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "es"
+  ],
+  "wd_checked": true,
+  "year": 1975
+ },
  "ik:zusammen_ist_man_weniger_allein": {
   "country": "F",
   "director": "Claude Berri",
@@ -18394,6 +19707,44 @@
   "wd": [],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:zwei_himmelhunde_auf_dem_weg_zur_hoelle": {
+  "country": "I",
+  "director": "Giuseppe Colizzi",
+  "genre": "Mystery",
+  "imdb": "tt0069095",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1721,
+    "rt": 120,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "Zwei Himmelhunde auf dem Weg zur Hölle",
+    "y": 1972
+   }
+  ],
+  "min": 106,
+  "orig": "...più forte ragazzi!",
+  "orig_source": "Piu forte ragazzi!",
+  "orig_src": "tmdb",
+  "title": "Zwei Himmelhunde auf dem Weg zur Hölle",
+  "title_en": "All the Way Boys",
+  "tmdb": 1721,
+  "tmdb_checked": true,
+  "tmdb_runtime": 120,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 1972
  },
  "ik:zwei_wie_pech_und_schwefel": {
   "country": "I/E",
@@ -18572,6 +19923,47 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:3d avengers doomsday": {
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1003596,
+    "rt": 152,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 152,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "3D: Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "ikt:3d vision avengers doomsday": {
+  "match_log": [],
+  "title": "3D, Vision: Avengers: Doomsday",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:a copa do mundo no recife": {
   "imdb": "tt5222036",
   "imdb_src": "tmdb",
@@ -18742,6 +20134,13 @@
   "tmdb": 1797677,
   "tmdb_checked": true,
   "tmdb_runtime": 63,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ikt:aitmatov": {
+  "match_log": [],
+  "title": "Aitmatov",
+  "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
  },
@@ -18983,6 +20382,74 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:atmos 3d avengers doomsday": {
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1003596,
+    "rt": 152,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 152,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Atmos, 3D: Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "ikt:atmos d box avengers doomsday": {
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1003596,
+    "rt": 152,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 152,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Atmos, D-Box: Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:atmos mein frau unsere schwiegertochter und ich": {
   "match_log": [],
   "title": "Atmos: Mein Frau, unsere Schwiegertochter und ich",
@@ -19048,6 +20515,40 @@
   "tmdb_v": 8,
   "v": 4,
   "wd": [],
+  "wd_checked": true
+ },
+ "ikt:avengers doomsday": {
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1003596,
+    "rt": 152,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 152,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
   "wd_checked": true
  },
  "ikt:balandrau vent salvatge balandrau where the fierce wind blew": {
@@ -19617,6 +21118,38 @@
   "wd_checked": true,
   "year": 2007
  },
+ "ikt:crass the sound of free speech the story of reality asylum": {
+  "imdb": "tt30801551",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1237622,
+    "rt": 95,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Crass: The Sound of Free Speech (The Story of Reality Asylum)",
+    "y": 2023
+   }
+  ],
+  "min": 95,
+  "orig": "Crass: The Sound of Free Speech (The Story of Reality Asylum)",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Crass: The Sound of Free Speech (The Story of Reality Asylum)",
+  "title_en": "Crass: The Sound of Free Speech (The Story of Reality Asylum)",
+  "tmdb": 1237622,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
+ },
  "ikt:critico critic": {
   "match_log": [
    {
@@ -19652,6 +21185,40 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:d box avengers doomsday": {
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1003596,
+    "rt": 152,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 152,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "D-Box: Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:d box mein frau unsere schwiegertochter und ich": {
   "match_log": [],
   "title": "D-Box: Mein Frau, unsere Schwiegertochter und ich",
@@ -19673,6 +21240,41 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 1937
+ },
+ "ikt:das debut": {
+  "imdb": "tt0163745",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "tl"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 38135,
+    "rt": 88,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Das Debüt",
+    "y": 2000
+   }
+  ],
+  "min": 88,
+  "orig": "The Debut",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Das Debüt",
+  "title_en": "The Debut",
+  "tmdb": 38135,
+  "tmdb_checked": true,
+  "tmdb_runtime": 88,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
  },
  "ikt:das fest im botanischen garten": {
   "match_log": [],
@@ -19966,6 +21568,13 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:doc shorts iii": {
+  "match_log": [],
+  "title": "Doc Shorts III",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:dovzhenko legend of ukrainian cinema": {
   "match_log": [],
   "title": "Dovzhenko. Legend of Ukrainian Cinema",
@@ -20067,6 +21676,60 @@
   "title": "Eisfrauen",
   "tmdb": 1664700,
   "tmdb_checked": true
+ },
+ "ikt:el deshielo the meltdown": {
+  "imdb": "tt39571626",
+  "imdb_src": "tmdb",
+  "lang": "es",
+  "langs": [
+   "es",
+   "en",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1210268,
+    "rt": 110,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "The Meltdown",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 999739,
+    "rt": 0,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "El deshielo",
+    "y": 2023
+   },
+   {
+    "dir": null,
+    "id": 869801,
+    "rt": 3,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "El deshielo",
+    "y": 2021
+   }
+  ],
+  "min": 110,
+  "orig": "El deshielo",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "El deshielo - The Meltdown",
+  "title_en": "The Meltdown",
+  "tmdb": 1210268,
+  "tmdb_checked": true,
+  "tmdb_runtime": 110,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "es"
+  ],
+  "wd_checked": true
  },
  "ikt:el mal hijo the bad son": {
   "imdb": "tt37438712",
@@ -20523,6 +22186,34 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:guts a female expedition through africa her wave": {
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1487814,
+    "rt": 65,
+    "score": 3.29,
+    "sim": 0.9,
+    "t": "GUTS: A Female Expedition Through Africa",
+    "y": 2026
+   }
+  ],
+  "min": 65,
+  "orig": "GUTS: A Female Expedition Through Africa",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "GUTS: A Female Expedition Through Africa + Her Wave",
+  "title_en": "GUTS: A Female Expedition Through Africa",
+  "tmdb": 1487814,
+  "tmdb_checked": true,
+  "tmdb_runtime": 65,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:hadoota": {
   "imdb": "tt43638234",
   "imdb_src": "tmdb",
@@ -20889,6 +22580,13 @@
   ],
   "wd_checked": true
  },
+ "ikt:in the mood wo men bu shi mo sheng ren": {
+  "match_log": [],
+  "title": "In the mood: Wo Men Bu Shi Mo Sheng Ren",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:jawbreaker a film about anti cimex": {
   "match_log": [],
   "title": "Jawbreaker: A Film About Anti Cimex",
@@ -21215,6 +22913,59 @@
    "es"
   ],
   "wd_checked": true
+ },
+ "ikt:las olas the waves": {
+  "match_log": [
+   {
+    "dir": null,
+    "id": 121765,
+    "rt": 95,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Las olas",
+    "y": 2012
+   },
+   {
+    "dir": null,
+    "id": 417434,
+    "rt": 88,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Las olas",
+    "y": 2017
+   },
+   {
+    "dir": null,
+    "id": 1459451,
+    "rt": 72,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Las olas",
+    "y": 2017
+   },
+   {
+    "dir": null,
+    "id": 697712,
+    "rt": 11,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Las olas",
+    "y": 2003
+   },
+   {
+    "dir": null,
+    "id": 810783,
+    "rt": 20,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Las Olas",
+    "y": null
+   }
+  ],
+  "title": "Las olas - The Waves",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:last farm in reykjavik live acoustic void queen": {
   "match_log": [],
@@ -23013,6 +24764,38 @@
   "v": 4,
   "year": 2026
  },
+ "ikt:rozz williams romeo s distress": {
+  "imdb": "tt41548573",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1676784,
+    "rt": 100,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Rozz Williams: Romeo’s Distress",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "Rozz Williams: Romeo’s Distress",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Rozz Williams: Romeo's Distress",
+  "title_en": "Rozz Williams: Romeo’s Distress",
+  "tmdb": 1676784,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
+ },
  "ikt:ruega por nosotras pray for us": {
   "imdb": "tt37729109",
   "imdb_src": "tmdb",
@@ -23198,6 +24981,40 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:siempre soy tu animal materno forever your maternal animal": {
+  "imdb": "tt41592077",
+  "imdb_src": "tmdb",
+  "lang": "es",
+  "langs": [
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1661932,
+    "rt": 100,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Siempre soy tu animal materno",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "Siempre soy tu animal materno",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Siempre soy tu animal materno - Forever your Maternal Animal",
+  "title_en": "Forever Your Maternal Animal",
+  "tmdb": 1661932,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "es"
+  ],
+  "wd_checked": true
+ },
  "ikt:skiff": {
   "imdb": "tt28513051",
   "imdb_src": "tmdb",
@@ -23258,16 +25075,59 @@
   "v": 4
  },
  "ikt:strawberries die erdbeerpfluckerin": {
-  "lang": "ar",
+  "lang": "en",
   "langs": [
-   "ar",
-   "es"
+   "en"
   ],
-  "min": 101,
-  "orig": "La más dulce",
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1596781,
+    "rt": 11,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "Strawberries",
+    "y": 2025
+   },
+   {
+    "dir": null,
+    "id": 1261564,
+    "rt": 3,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Strawberries",
+    "y": 2022
+   },
+   {
+    "dir": null,
+    "id": 736844,
+    "rt": 10,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Strawberries",
+    "y": 2019
+   },
+   {
+    "dir": null,
+    "id": 1820322,
+    "rt": 10,
+    "score": 1.71,
+    "sim": 0.86,
+    "t": "The Strawberries",
+    "y": null
+   }
+  ],
+  "min": 11,
+  "orig": "Strawberries",
+  "orig_source": null,
+  "orig_src": "tmdb",
   "title": "Strawberries - Die Erdbeerpflückerin",
-  "tmdb": 1404582,
-  "tmdb_checked": true
+  "title_en": "Strawberries",
+  "tmdb": 1596781,
+  "tmdb_checked": true,
+  "tmdb_runtime": 11,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:subete no koibito tachi no yoru ni all the lovers in the night": {
   "match_log": [],
@@ -23344,6 +25204,52 @@
   "match_log": [],
   "title": "Sugar Rot + Short",
   "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ikt:swans live berlin": {
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 70756,
+    "rt": 121,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Swans",
+    "y": 2011
+   },
+   {
+    "dir": null,
+    "id": 1158648,
+    "rt": 9,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Swans",
+    "y": 2022
+   },
+   {
+    "dir": null,
+    "id": 1448121,
+    "rt": 59,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "SWANS",
+    "y": 2025
+   }
+  ],
+  "min": 59,
+  "orig": "SWANS",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Swans - Live Berlin",
+  "title_en": "SWANS",
+  "tmdb": 1448121,
+  "tmdb_checked": true,
+  "tmdb_runtime": 59,
   "tmdb_v": 8,
   "v": 4
  },
@@ -23609,6 +25515,40 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:titanic ocean": {
+  "imdb": "tt15437998",
+  "imdb_src": "tmdb",
+  "lang": "ja",
+  "langs": [
+   "ja"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1000843,
+    "rt": 130,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Titanic Ocean",
+    "y": 2027
+   }
+  ],
+  "min": 130,
+  "orig": "Titanic Ocean",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Titanic Ocean",
+  "title_en": "Titanic Ocean",
+  "tmdb": 1000843,
+  "tmdb_checked": true,
+  "tmdb_runtime": 130,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ja"
+  ],
+  "wd_checked": true
+ },
  "ikt:to hold a mountain": {
   "match_log": [],
   "title": "To Hold a Mountain",
@@ -23705,6 +25645,85 @@
   "v": 4,
   "wd": [],
   "wd_checked": true
+ },
+ "ikt:ulya ula": {
+  "imdb": "tt26751523",
+  "imdb_src": "tmdb",
+  "lang": "lv",
+  "langs": [
+   "lv",
+   "ru"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1490241,
+    "rt": 102,
+    "score": 3.21,
+    "sim": 0.86,
+    "t": "Uļa",
+    "y": 2026
+   }
+  ],
+  "min": 102,
+  "orig": "Uļa",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Ulya - Ula",
+  "title_en": "Ulya",
+  "tmdb": 1490241,
+  "tmdb_checked": true,
+  "tmdb_runtime": 102,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "lv",
+   "ru"
+  ],
+  "wd_checked": true
+ },
+ "ikt:ulysse 2026": {
+  "imdb": "tt42007282",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1383287,
+    "rt": 0,
+    "score": 5.0,
+    "sim": 1.0,
+    "t": "Ulysse",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 1616365,
+    "rt": 0,
+    "score": 3.41,
+    "sim": 0.71,
+    "t": "Bill & Ulysse",
+    "y": 2026
+   }
+  ],
+  "orig": "Ulysse",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Ulysse",
+  "title_en": "Ulysse",
+  "tmdb": 1383287,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ikt:ungrateful beings": {
   "match_log": [],
@@ -23834,6 +25853,13 @@
   ],
   "wd_checked": true
  },
+ "ikt:vision avengers doomsday": {
+  "match_log": [],
+  "title": "Vision: Avengers: Doomsday",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:viva 2026": {
   "imdb": "tt36822560",
   "imdb_src": "tmdb",
@@ -23875,6 +25901,13 @@
  "ikt:von merkur zu neptun": {
   "match_log": [],
   "title": "Von Merkur zu Neptun",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ikt:vrushakarma": {
+  "match_log": [],
+  "title": "Vrushakarma",
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
@@ -24037,6 +26070,40 @@
   "v": 4,
   "wd": [
    "hi"
+  ],
+  "wd_checked": true
+ },
+ "ikt:yesterday the eye didn t sleep": {
+  "imdb": "tt37775830",
+  "imdb_src": "tmdb",
+  "lang": "ar",
+  "langs": [
+   "ar"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1529849,
+    "rt": 100,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Yesterday the Eye Didn't Sleep",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "البارح العين ما نامت",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Yesterday the Eye didn't Sleep",
+  "title_en": "Yesterday the Eye Didn't Sleep",
+  "tmdb": 1529849,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ar"
   ],
   "wd_checked": true
  },
