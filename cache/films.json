@@ -3503,6 +3503,41 @@
   "v": 4,
   "year": 2026
  },
+ "ik:austroschwarz-blue_a_black_european_tale": {
+  "country": "Österreich",
+  "director": "Mwita Mataro , Helmut Karner",
+  "imdb": "tt32482325",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1448238,
+    "rt": 98,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Austroschwarz",
+    "y": 2025
+   }
+  ],
+  "min": 98,
+  "orig": "Austroschwarz",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Austroschwarz - Blue: A Black European Tale",
+  "title_en": "Blue – A Black European Tale",
+  "tmdb": 1448238,
+  "tmdb_checked": true,
+  "tmdb_runtime": 98,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:b-movie_lust_sound_in_west-berlin_2015": {
   "country": "Deutschland",
   "director": "Jörg A. Hoppe , Klaus Maeck , Heiko Lange",
@@ -3940,6 +3975,45 @@
   "v": 4,
   "wd": [
    "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:benimana-les_enfants_de_dieu": {
+  "country": "Ruanda/ Gabun/ Frankreich/ Norwegen/ Elfenbeinküste",
+  "director": "Marie-Clémentine Dusabejambo",
+  "genre": "Dokumentarischer Film",
+  "imdb": "tt38820979",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "rw"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1405200,
+    "rt": 101,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Ben'Imana",
+    "y": 2026
+   }
+  ],
+  "min": 101,
+  "orig": "Ben'Imana",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Ben'imana - Les enfants de dieu",
+  "title_en": "Ben'Imana",
+  "tmdb": 1405200,
+  "tmdb_checked": true,
+  "tmdb_runtime": 101,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "rw"
   ],
   "wd_checked": true,
   "year": 2026
@@ -4485,6 +4559,32 @@
   ],
   "wd_checked": true,
   "year": 2003
+ },
+ "ik:bruederlein_fein": {
+  "country": "Deutsches Reich",
+  "director": "Hans Thimig",
+  "genre": "Biografie",
+  "imdb": "tt0034553",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 104,
+  "orig": "Brüderlein fein",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Brüderlein fein",
+  "title_en": "Brüderlein fein",
+  "tmdb": 293215,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1942
  },
  "ik:brunello-der_sanfte_visionaer": {
   "country": "Italien",
@@ -6333,6 +6433,32 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:der_kleine_lord_1980": {
+  "country": "GB",
+  "director": "Jack Gold",
+  "genre": "Drama",
+  "imdb": "tt0081062",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 110,
+  "orig": "Little Lord Fauntleroy",
+  "orig_source": "Little Lord Fauntleroy",
+  "orig_src": "tmdb",
+  "title": "Der kleine Lord",
+  "title_en": "Little Lord Fauntleroy",
+  "tmdb": 38602,
+  "tmdb_checked": true,
+  "tmdb_runtime": 103,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1980
  },
  "ik:der_kleine_prinz_2015": {
   "country": "Frankreich",
@@ -8731,6 +8857,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:everything_thats_wrong_with_you_": {
+  "country": "Slowenien/Deutschland/Serbien",
+  "director": "Urša Menart",
+  "genre": "Drama",
+  "imdb": "tt37775832",
+  "imdb_src": "tmdb",
+  "lang": "sl",
+  "langs": [
+   "sl",
+   "en",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1249167,
+    "rt": 96,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Vse, kar je narobe s tabo",
+    "y": 2026
+   }
+  ],
+  "min": 97,
+  "orig": "Vse, kar je narobe s tabo",
+  "orig_source": "Vse, kar je narobe s tabo",
+  "orig_src": "tmdb",
+  "title": "Everything That's Wrong with You",
+  "title_en": "Everything That's Wrong with You",
+  "tmdb": 1249167,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:everytime_": {
   "country": "Deutschland/Österreich",
   "director": "Sandra Wollner",
@@ -10617,6 +10781,44 @@
   ],
   "wd_checked": true,
   "year": 1989
+ },
+ "ik:hidden_people_": {
+  "country": "Serbien/Slowenien/Island",
+  "director": "Miha Hočevar",
+  "genre": "Komödie, Tragikomödie",
+  "imdb": "tt27551416",
+  "imdb_src": "tmdb",
+  "lang": "sl",
+  "langs": [
+   "sl",
+   "en",
+   "is"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1030970,
+    "rt": 96,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Skriti ljudje",
+    "y": 2025
+   }
+  ],
+  "min": 98,
+  "orig": "Skriti ljudje",
+  "orig_source": "Skriti ljudje",
+  "orig_src": "tmdb",
+  "title": "Hidden People",
+  "title_en": "Hidden People",
+  "tmdb": 1030970,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:hiddensee_2026": {
   "country": "Deutschland",
@@ -13665,6 +13867,44 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:music_is_a_frame-manos_tsangaris_2025": {
+  "country": "Deutschland",
+  "director": "Barbara Lubich",
+  "genre": "Musikfilm, Dokumentarischer Film",
+  "imdb": "tt48376316",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1849703,
+    "rt": 0,
+    "score": 7.0,
+    "sim": 1.0,
+    "t": "Music is a frame",
+    "y": 2026
+   }
+  ],
+  "min": 72,
+  "orig": "Music is a frame",
+  "orig_source": "Music Is a Frame",
+  "orig_src": "tmdb",
+  "title": "Music is a Frame - Manos Tsangaris",
+  "title_en": "Music is a frame",
+  "tmdb": 1849703,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:musikvideos": {
   "match_log": [],
   "title": "Fater Morgana: Musikvideos",
@@ -14928,6 +15168,45 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:porte_bagage": {
+  "country": "Niederlande",
+  "director": "Abdelkarim El-Fassi",
+  "genre": "Dokumentarfilm, Roadmovie",
+  "imdb": "tt37308391",
+  "imdb_src": "tmdb",
+  "lang": "nl",
+  "langs": [
+   "nl",
+   "ar",
+   "fr",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1498556,
+    "rt": 104,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Porte Bagage",
+    "y": 2025
+   }
+  ],
+  "min": 104,
+  "orig": "Porte Bagage",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Porte bagage",
+  "title_en": "Porte Bagage",
+  "tmdb": 1498556,
+  "tmdb_checked": true,
+  "tmdb_runtime": 104,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:possible_love_2026": {
   "country": "ROK",
   "director": "Lee Chang-dong",
@@ -15410,6 +15689,45 @@
   "v": 4,
   "wd": [
    "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:rehearsals_for_a_revolution-fragmente_der_freiheit_": {
+  "country": "Tschechische Republik/Spanien",
+  "director": "Pegah Ahangarani",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt41593500",
+  "imdb_src": "tmdb",
+  "lang": "fa",
+  "langs": [
+   "fa",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1666864,
+    "rt": 101,
+    "score": 7.4,
+    "sim": 0.7,
+    "t": "Rehearsals for a Revolution – Fragmente der Freiheit",
+    "y": 2026
+   }
+  ],
+  "min": 95,
+  "orig": "تمرین‌هایی برای یک انقلاب",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Rehearsals for a Revolution",
+  "title_en": "Rehearsals for a Revolution",
+  "tmdb": 1666864,
+  "tmdb_checked": true,
+  "tmdb_runtime": 101,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fa"
   ],
   "wd_checked": true,
   "year": 2026
@@ -16435,6 +16753,45 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:skiff": {
+  "country": "Belgien",
+  "director": "Cecilia Verheyden",
+  "genre": "Drama, Queer Cinema",
+  "imdb": "tt28513051",
+  "imdb_src": "tmdb",
+  "lang": "nl",
+  "langs": [
+   "nl",
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1205547,
+    "rt": 106,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Skiff",
+    "y": 2026
+   }
+  ],
+  "min": 107,
+  "orig": "Skiff",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Skiff",
+  "title_en": "Skiff",
+  "tmdb": 1205547,
+  "tmdb_checked": true,
+  "tmdb_runtime": 106,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "nl"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:sneak_preview": {
   "genre": "Überraschungsfilm",
   "orig": "Sneakpreview",
@@ -16796,6 +17153,44 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ik:szenario_2026": {
+  "country": "Deutschland",
+  "director": "Marie Wilke",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt39383595",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1303343,
+    "rt": 91,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Szenario",
+    "y": 2026
+   }
+  ],
+  "min": 91,
+  "orig": "Szenario",
+  "orig_source": "Szenario",
+  "orig_src": "tmdb",
+  "title": "Szenario",
+  "title_en": "Scenario",
+  "tmdb": 1303343,
+  "tmdb_checked": true,
+  "tmdb_runtime": 91,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:tabaluga-der_weihnachtsfilm_tabaluga_und_leo": {
   "country": "D",
@@ -18133,6 +18528,18 @@
   "v": 4,
   "year": 2006
  },
+ "ik:ungrateful_beings_": {
+  "country": "Tschechien/ Slowakei/ Slowenien/ Kroatien/ Polen/ Frankreich",
+  "director": "Olmo Omerzu",
+  "genre": "Drama, Krimi",
+  "match_log": [],
+  "min": 110,
+  "title": "Ungrateful Beings",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2025
+ },
  "ik:unholy_night_2026": {
   "country": "Kanada",
   "director": "Michael Gabriele",
@@ -19013,6 +19420,45 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:when_i_get_out_": {
+  "country": "Slowenien",
+  "director": "Metod Pevec",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt43637351",
+  "imdb_src": "tmdb",
+  "lang": "sl",
+  "langs": [
+   "sl",
+   "sr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1718255,
+    "rt": 106,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Ko pridem ven",
+    "y": 2025
+   }
+  ],
+  "min": 106,
+  "orig": "Ko pridem ven",
+  "orig_source": "Ko pridem ven",
+  "orig_src": "tmdb",
+  "title": "When I Get Out",
+  "title_en": "When I Get Out",
+  "tmdb": 1718255,
+  "tmdb_checked": true,
+  "tmdb_runtime": 106,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "sl"
+  ],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:whistleblower_2026": {
   "country": "Deutschland",
