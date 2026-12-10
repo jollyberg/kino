@@ -2731,6 +2731,28 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "bd:318734": {
+  "country": "null In diesen Kinos wird der Film gezeigt CinemaxX Berlin (Tiergarten) \" Annamalai \" läuft im \" CinemaxX Berlin \" zu folgenden",
+  "director": "Suresh Krishna",
+  "genre": "Drama",
+  "match_log": [],
+  "title": "Annamalai",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "bd:83869": {
+  "country": "Indien",
+  "director": "Yash Johar",
+  "genre": "Drama",
+  "match_log": [],
+  "min": 209,
+  "title": "In guten wie in schweren Tagen",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2018
+ },
  "bd:92419": {
   "country": "Italien",
   "director": "Joe D'Amato",
@@ -12213,6 +12235,44 @@
   "wd_checked": true,
   "year": 1990
  },
+ "ik:kikuyu_land": {
+  "country": "Kenia",
+  "director": "Bea Wangondu , Andrew H. Brown",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt38390390",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "ki",
+   "sw"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1596306,
+    "rt": 96,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Kikuyu Land",
+    "y": 2026
+   }
+  ],
+  "min": 93,
+  "orig": "Kikuyu Land",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Kikuyu Land",
+  "title_en": "Kikuyu Land",
+  "tmdb": 1596306,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:kinoktopus_zootrop": {
   "genre": "Vortrag mit Filmbeispielen",
   "match_log": [],
@@ -19459,6 +19519,15 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:where_do_we_stand_now": {
+  "director": "Mahboubeh Ranjbar , Claudia von Alemann",
+  "genre": "Vortrag mit Filmbeispielen",
+  "match_log": [],
+  "title": "Where Do We Stand Now?",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:whistleblower_2026": {
   "country": "Deutschland",
