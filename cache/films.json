@@ -425,6 +425,57 @@
   "wd_checked": true,
   "year": 2026
  },
+ "bd:315041": {
+  "imdb": "tt33764258",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1368337,
+    "rt": 173,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "Die Odyssee",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 42853,
+    "rt": 110,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Die Odyssee",
+    "y": 1969
+   },
+   {
+    "dir": null,
+    "id": 586945,
+    "rt": 84,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Die Odyssee",
+    "y": 2021
+   }
+  ],
+  "min": 173,
+  "orig": "The Odyssey",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Die Odyssee",
+  "title_en": "The Odyssey",
+  "tmdb": 1368337,
+  "tmdb_checked": true,
+  "tmdb_runtime": 173,
+  "tmdb_v": 8,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "bd:315177": {
   "country": "Dänemark",
   "director": "Jan Rahbek",
@@ -2399,6 +2450,120 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "bd:318059": {
+  "match_log": [],
+  "title": "She's Talking - Die Reunion Tour",
+  "tmdb_checked": true,
+  "tmdb_v": 8
+ },
+ "bd:318137": {
+  "imdb": "tt32557122",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1300926,
+    "rt": 96,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "Angry Birds 3 – Der Film",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 153518,
+    "rt": 97,
+    "score": 1.9,
+    "sim": 0.95,
+    "t": "Angry Birds - Der Film",
+    "y": 2016
+   }
+  ],
+  "min": 96,
+  "orig": "The Angry Birds Movie 3",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Angry Birds 3 - Der Film",
+  "title_en": "The Angry Birds Movie 3",
+  "tmdb": 1300926,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "bd:318139": {
+  "imdb": "tt26735127",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1260649,
+    "rt": 121,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Jumanji: Open World",
+    "y": 2026
+   }
+  ],
+  "min": 121,
+  "orig": "Jumanji: Open World",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Jumanji: Open World",
+  "title_en": "Jumanji: Open World",
+  "tmdb": 1260649,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "bd:318140": {
+  "imdb": "tt26735127",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1260649,
+    "rt": 121,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Jumanji: Open World",
+    "y": 2026
+   }
+  ],
+  "min": 121,
+  "orig": "Jumanji: Open World",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Jumanji: Open World 3D",
+  "title_en": "Jumanji: Open World",
+  "tmdb": 1260649,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "bd:318194": {
   "country": "Polen In diesen Kinos wird der Film gezeigt CinemaxX Berlin (Tiergarten) \" Nasza Rewolucja - Our Revolution \" läuft im \" CinemaxX Berlin \" zu folgenden",
   "director": "Piotr Domalewski",
@@ -2436,6 +2601,32 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "bd:318213": {
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1702761,
+    "rt": 0,
+    "score": 3.23,
+    "sim": 0.87,
+    "t": "RBO 2026/27: Der Nussknacker (The Royal Ballet)",
+    "y": 2026
+   }
+  ],
+  "orig": "Royal Ballet & Opera 2026/27: The Nutcracker",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Royal Ballet & Opera 2026/27: Der Nussknacker",
+  "title_en": "Royal Ballet & Opera 2026/27: The Nutcracker",
+  "tmdb": 1702761,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8
  },
  "bd:318214": {
   "imdb": "tt47657111",
@@ -3168,6 +3359,35 @@
   "wd_checked": true,
   "year": 2017
  },
+ "ik:als_hitler_das_rosa_kaninchen_stahl_2019": {
+  "country": "Deutschland",
+  "director": "Caroline Link",
+  "genre": "Drama, Literaturverfilmung",
+  "imdb": "tt9106672",
+  "lang": "de",
+  "langs": [
+   "de",
+   "fr",
+   "en"
+  ],
+  "min": 119,
+  "orig": "Als Hitler das rosa Kaninchen stahl",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Als Hitler das rosa Kaninchen stahl",
+  "title_en": "When Hitler Stole Pink Rabbit",
+  "tmdb": 581518,
+  "tmdb_checked": true,
+  "tmdb_runtime": 119,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de",
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2019
+ },
  "ik:alte_liebe_2026": {
   "country": "Deutschland",
   "director": "Andreas Dresen",
@@ -3404,6 +3624,46 @@
   ],
   "wd_checked": true,
   "year": 2016
+ },
+ "ik:armee_im_schatten": {
+  "country": "F",
+  "director": "Jean-Pierre Melville",
+  "genre": "Drama",
+  "imdb": "tt0064040",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "de",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 15383,
+    "rt": 145,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Armee im Schatten",
+    "y": 1969
+   }
+  ],
+  "min": 143,
+  "orig": "L'Armée des ombres",
+  "orig_source": "L'armee des ombres",
+  "orig_src": "tmdb",
+  "title": "Armee im Schatten",
+  "title_en": "Army of Shadows",
+  "tmdb": 15383,
+  "tmdb_checked": true,
+  "tmdb_runtime": 145,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 1969
  },
  "ik:arsa_2024": {
   "country": "Italien",
@@ -4219,6 +4479,53 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:bibi_blocksberg-das_grosse_hexentreffen_2025": {
+  "country": "Deutschland",
+  "director": "Gregor Schnitzler",
+  "genre": "Abenteuer, Fantasy, Kinderfilm",
+  "imdb": "tt33047853",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1258479,
+    "rt": 89,
+    "score": 9.92,
+    "sim": 0.96,
+    "t": "Bibi Blocksberg - Das große Hexentreffen",
+    "y": 2025
+   },
+   {
+    "dir": true,
+    "id": 1492574,
+    "rt": 91,
+    "score": 8.3,
+    "sim": 0.65,
+    "t": "Bibi Blocksberg - Die total verhexte Zeitreise",
+    "y": 2026
+   }
+  ],
+  "min": 89,
+  "orig": "Bibi Blocksberg - Das große Hexentreffen",
+  "orig_source": "Bibi Blocksberg – Das grosse Hexentreffen (2025)",
+  "orig_src": "tmdb",
+  "title": "Bibi Blocksberg - Das grosse Hexentreffen",
+  "title_en": "Bibi Blocksberg - Das große Hexentreffen",
+  "tmdb": 1258479,
+  "tmdb_checked": true,
+  "tmdb_runtime": 89,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:bibi_blocksberg-die_total_verhexte_zeitreise_2026": {
   "country": "Deutschland",
   "director": "Gregor Schnitzler",
@@ -4314,6 +4621,15 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2026
+ },
+ "ik:blauwale-die_rueckkehr_der_giganten": {
+  "director": "Hugh Pearson",
+  "genre": "Dokumentarfilm, Naturfilm, Tierfilm",
+  "match_log": [],
+  "title": "3D: Blauwale - Die Rückkehr der Giganten",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:block_10": {
   "country": "Deutschland",
@@ -5056,6 +5372,34 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:charlie_staubt_millionen_ab": {
+  "country": "GB",
+  "director": "Peter Collinson",
+  "genre": "Krimikomödie",
+  "imdb": "tt0064505",
+  "lang": "en",
+  "langs": [
+   "en",
+   "it"
+  ],
+  "min": 99,
+  "orig": "The Italian Job",
+  "orig_source": "The Italian Job",
+  "orig_src": "tmdb",
+  "title": "Charlie staubt Millionen ab",
+  "title_en": "The Italian Job",
+  "tmdb": 10536,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en",
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 1968
+ },
  "ik:checker_tobi_3-die_heimliche_herrscherin_der_erde_2025": {
   "country": "Deutschland",
   "director": "Antonia Simm",
@@ -5708,6 +6052,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:das_fliegende_klassenzimmer_2002": {
+  "country": "Deutschland",
+  "director": "Tomy Wigand",
+  "genre": "Abenteuer, Familienfilm, Literaturverfilmung",
+  "imdb": "tt0311141",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 10519,
+    "rt": 110,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Das fliegende Klassenzimmer",
+    "y": 2003
+   }
+  ],
+  "min": 110,
+  "orig": "Das fliegende Klassenzimmer",
+  "orig_source": "Das fliegende Klassenzimmer",
+  "orig_src": "tmdb",
+  "title": "Matinee: Das fliegende Klassenzimmer",
+  "title_en": "The Flying Classroom",
+  "tmdb": 10519,
+  "tmdb_checked": true,
+  "tmdb_runtime": 110,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2003
+ },
  "ik:das_fliegende_klassenzimmer_2023": {
   "country": "D",
   "director": "Carolina Hellsgard",
@@ -6074,6 +6456,44 @@
   ],
   "wd_checked": true,
   "year": 1950
+ },
+ "ik:das_kaninchen_bin_ich": {
+  "country": "DDR 1964/",
+  "director": "Kurt Maetzig",
+  "genre": "Drama",
+  "imdb": "tt0059347",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 77691,
+    "rt": 110,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "Das Kaninchen bin ich",
+    "y": 1965
+   }
+  ],
+  "min": 118,
+  "orig": "Das Kaninchen bin ich",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Das Kaninchen bin ich",
+  "title_en": "The Rabbit Is Me",
+  "tmdb": 77691,
+  "tmdb_checked": true,
+  "tmdb_runtime": 110,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1965
  },
  "ik:das_radikale_ich": {
   "country": "Deutschland/Schweiz",
@@ -7067,6 +7487,57 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:der_verfuehrer_laesst_schoen_gruessen": {
+  "country": "GB",
+  "director": "Lewis Gilbert",
+  "genre": "Tragikomödie",
+  "imdb": "tt0060086",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 15598,
+    "rt": 114,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Der Verführer läßt schön grüßen",
+    "y": 1966
+   }
+  ],
+  "min": 113,
+  "orig": "Alfie",
+  "orig_source": "Alfie",
+  "orig_src": "tmdb",
+  "title": "Der Verführer läßt schön grüßen",
+  "title_en": "Alfie",
+  "tmdb": 15598,
+  "tmdb_checked": true,
+  "tmdb_runtime": 114,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1966
+ },
+ "ik:der_wind_1927": {
+  "country": "USA",
+  "director": "Victor Seastrom",
+  "genre": "Drama",
+  "match_log": [],
+  "min": 74,
+  "orig": "The Wind",
+  "title": "Der Wind",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1927
+ },
  "ik:der_wunderweltenbaum_2026": {
   "country": "Großbritannien",
   "director": "Ben Gregor",
@@ -7494,6 +7965,18 @@
   "wd_checked": true,
   "year": 1989
  },
+ "ik:die_kuckkucks": {
+  "country": "DDR",
+  "director": "Hans Deppe",
+  "genre": "Drama",
+  "match_log": [],
+  "min": 93,
+  "title": "Die Kuckkucks",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1948
+ },
  "ik:die_legende_vom_weihnachtsstern": {
   "country": "N",
   "director": "Nils Gaup",
@@ -7557,6 +8040,44 @@
   ],
   "wd_checked": true,
   "year": 1951
+ },
+ "ik:die_muppets-weihnachtsgeschichte": {
+  "country": "USA",
+  "director": "Brian Henson",
+  "genre": "Familienfilm, Literaturverfilmung, Weihnachtsfilm",
+  "imdb": "tt0104940",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 10437,
+    "rt": 86,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Die Muppets Weihnachtsgeschichte",
+    "y": 1992
+   }
+  ],
+  "min": 85,
+  "orig": "The Muppet Christmas Carol",
+  "orig_source": "The Muppet Christmas Carol",
+  "orig_src": "tmdb",
+  "title": "Die Muppets Weihnachtsgeschichte",
+  "title_en": "The Muppet Christmas Carol",
+  "tmdb": 10437,
+  "tmdb_checked": true,
+  "tmdb_runtime": 86,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1992
  },
  "ik:die_nacht_singt_ihre_lieder": {
   "country": "D",
@@ -7752,6 +8273,33 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:die_schule_der_magischen_tiere_ii": {
+  "country": "Deutschland",
+  "director": "Sven Unterwaldt Jr.",
+  "genre": "Fantasy, Familienfilm",
+  "imdb": "tt13818742",
+  "lang": "de",
+  "langs": [
+   "de",
+   "es"
+  ],
+  "min": 103,
+  "orig": "Die Schule der magischen Tiere 2",
+  "orig_source": "Die Schule der magischen Tiere: Voller Löcher!",
+  "orig_src": "tmdb",
+  "title": "Die Schule der magischen Tiere 2",
+  "title_en": "School of Magical Animals 2",
+  "tmdb": 926946,
+  "tmdb_checked": true,
+  "tmdb_runtime": 103,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2022
  },
  "ik:die_tigerentenbande-der_film": {
   "country": "D",
@@ -9063,6 +9611,33 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:ernest_celestine_die_reise_ins_land_der_musik": {
+  "country": "Frankreich/Luxemburg",
+  "director": "Julien Chheng , Jean-Christophe Roger",
+  "genre": "Animation, Kinderfilm",
+  "imdb": "tt22352776",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "en"
+  ],
+  "min": 80,
+  "orig": "Ernest et Célestine : Le Voyage en Charabie",
+  "orig_source": "Ernest & Célestine: Le Voyage en Charabie",
+  "orig_src": "tmdb",
+  "title": "Ernest & Célestine: Die Reise ins Land der Musik",
+  "title_en": "Ernest & Celestine: A Trip to Gibberitia",
+  "tmdb": 947219,
+  "tmdb_checked": true,
+  "tmdb_runtime": 80,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2022
+ },
  "ik:es_ist_ein_elch_entsprungen": {
   "country": "D",
   "director": "Ben Verbong",
@@ -10355,6 +10930,44 @@
   "v": 4,
   "year": 2016
  },
+ "ik:get_carter-jack_rechnet_ab": {
+  "country": "GB",
+  "director": "Mike Hodges",
+  "genre": "Gangsterfilm",
+  "imdb": "tt0067128",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1485,
+    "rt": 112,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Jack rechnet ab",
+    "y": 1971
+   }
+  ],
+  "min": 103,
+  "orig": "Get Carter",
+  "orig_source": "Get Carter (1970)",
+  "orig_src": "tmdb",
+  "title": "Get Carter - Jack rechnet ab",
+  "title_en": "Get Carter",
+  "tmdb": 1485,
+  "tmdb_checked": true,
+  "tmdb_runtime": 112,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1970
+ },
  "ik:gewalt_und_leidenschaft": {
   "country": "I/F",
   "director": "Luchino Visconti",
@@ -10393,6 +11006,32 @@
   "wd_checked": true,
   "year": 1974
  },
+ "ik:gewitterflug_zu_claudia": {
+  "country": "D",
+  "director": "Erich Waschneck",
+  "genre": "Krimi, Agentenfilm",
+  "imdb": "tt0028926",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 74,
+  "orig": "Gewitterflug zu Claudia",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Gewitterflug zu Claudia",
+  "title_en": "Gewitterflug zu Claudia",
+  "tmdb": 294560,
+  "tmdb_checked": true,
+  "tmdb_runtime": 74,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1937
+ },
  "ik:ghost_in_the_shell_1997": {
   "country": "J",
   "director": "Mamoru Oshii",
@@ -10430,6 +11069,47 @@
   ],
   "wd_checked": true,
   "year": 1995
+ },
+ "ik:gilda": {
+  "country": "USA",
+  "director": "Charles Vidor",
+  "genre": "Krimi",
+  "imdb": "tt0038559",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de",
+   "fr",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 3767,
+    "rt": 110,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Gilda",
+    "y": 1946
+   }
+  ],
+  "min": 110,
+  "orig": "Gilda",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Gilda",
+  "title_en": "Gilda",
+  "tmdb": 3767,
+  "tmdb_checked": true,
+  "tmdb_runtime": 110,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1946
  },
  "ik:gioia_mia-mein_sommer_mit_nonna": {
   "country": "Italien",
@@ -11873,6 +12553,32 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:in_liebe_eure_hilde-from_hilde_with_love": {
+  "country": "Deutschland",
+  "director": "Andreas Dresen",
+  "genre": "Drama",
+  "imdb": "tt20420646",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 124,
+  "orig": "In Liebe, eure Hilde",
+  "orig_source": "In Liebe, Eure Hilde – From Hilde, with Love",
+  "orig_src": "tmdb",
+  "title": "In Liebe, Eure Hilde",
+  "title_en": "From Hilde, with Love",
+  "tmdb": 1070319,
+  "tmdb_checked": true,
+  "tmdb_runtime": 124,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2024
+ },
  "ik:in_the_mood_for_love": {
   "country": "Hong Kong",
   "director": "Wong Kar Wai",
@@ -11987,6 +12693,45 @@
   ],
   "wd_checked": true,
   "year": 2014
+ },
+ "ik:ipcress-streng_geheim": {
+  "country": "GB",
+  "director": "Sidney J. Furie",
+  "genre": "Spionage",
+  "imdb": "tt0059319",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "sq"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 15247,
+    "rt": 109,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Ipcress - Streng Geheim",
+    "y": 1965
+   }
+  ],
+  "min": 107,
+  "orig": "The Ipcress File",
+  "orig_source": "The Ipcress File",
+  "orig_src": "tmdb",
+  "title": "Ipcress - streng geheim",
+  "title_en": "The Ipcress File",
+  "tmdb": 15247,
+  "tmdb_checked": true,
+  "tmdb_runtime": 109,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1964
  },
  "ik:iron_boy": {
   "country": "F/B",
@@ -12184,6 +12929,44 @@
   "wd_checked": true,
   "year": 1971
  },
+ "ik:jakob_der_luegner_1975": {
+  "country": "DDR/CSSR",
+  "director": "Frank Beyer",
+  "genre": "Drama",
+  "imdb": "tt0071688",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 2200,
+    "rt": 100,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Jakob der Lügner",
+    "y": 1974
+   }
+  ],
+  "min": 100,
+  "orig": "Jakob der Lügner",
+  "orig_source": "Jakob der Lügner",
+  "orig_src": "tmdb",
+  "title": "Jakob der Lügner",
+  "title_en": "Jacob the Liar",
+  "tmdb": 2200,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1975
+ },
  "ik:janoschs_komm_wir_finden_einen_schatz": {
   "country": "Deutschland",
   "director": "Irina Probost",
@@ -12341,6 +13124,44 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4,
+  "year": 2026
+ },
+ "ik:jumanji_open_world_2026": {
+  "country": "USA",
+  "director": "Jake Kasdan",
+  "genre": "Abenteuer, Komödie",
+  "imdb": "tt26735127",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1260649,
+    "rt": 121,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Jumanji: Open World",
+    "y": 2026
+   }
+  ],
+  "min": 126,
+  "orig": "Jumanji: Open World",
+  "orig_source": "Jumanji: Willkommen im Dschungel 3",
+  "orig_src": "tmdb",
+  "title": "Jumanji: Open World",
+  "title_en": "Jumanji: Open World",
+  "tmdb": 1260649,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
   "year": 2026
  },
  "ik:junkies_of_dreaming-mahler_3_currentzis_2026": {
@@ -12580,6 +13401,70 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:kevin-allein_in_new_york": {
+  "country": "USA",
+  "director": "Chris Columbus",
+  "genre": "Komödie",
+  "imdb": "tt0104431",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 772,
+    "rt": 120,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Kevin – Allein in New York",
+    "y": 1992
+   },
+   {
+    "id": 1434080,
+    "rt": 52,
+    "sim": 0.64,
+    "t": "Kevin Meaney: In Concert",
+    "x": "Laufzeit",
+    "y": 1991
+   },
+   {
+    "id": 16270,
+    "rt": 83,
+    "sim": 0.62,
+    "t": "Kevins Cousin allein im Supermarkt",
+    "x": "Laufzeit",
+    "y": 1991
+   },
+   {
+    "dir": true,
+    "id": 771,
+    "rt": 103,
+    "score": 5.27,
+    "sim": 0.64,
+    "t": "Kevin – Allein zu Haus",
+    "y": 1990
+   }
+  ],
+  "min": 120,
+  "orig": "Home Alone 2: Lost in New York",
+  "orig_source": "Home Alone 2: Lost in New York",
+  "orig_src": "tmdb",
+  "title": "Kevin - Allein in New York",
+  "title_en": "Home Alone 2: Lost in New York",
+  "tmdb": 772,
+  "tmdb_checked": true,
+  "tmdb_runtime": 120,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1991
+ },
  "ik:kevin-allein_zu_haus": {
   "country": "USA",
   "director": "Chris Columbus",
@@ -12797,6 +13682,21 @@
   "v": 2,
   "year": 1986
  },
+ "ik:kurzfilmtag-nach_der_laengsten_nacht": {
+  "genre": "Kurzfilm-Programm",
+  "orig": "Kurzfilmtag",
+  "title": "Kurzfilmtag - Nach der längsten Nacht",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ik:kurzfilmtag_in_bewegung": {
+  "genre": "Kurzfilm-Programm",
+  "title": "Kurzfilmtag \"In Bewegung\"",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ik:kurzwerke_showcase": {
   "country": "D",
   "director": "Diverse",
@@ -12881,6 +13781,45 @@
   "v": 4,
   "wd": [
    "it"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
+ "ik:la_petite_cuisine_de_mehdi": {
+  "country": "Frankreich",
+  "director": "Amine Adjina",
+  "genre": "Komödie, Romance",
+  "imdb": "tt34487826",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "ar"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1266826,
+    "rt": 104,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Couscous und Geheimnisse",
+    "y": 2025
+   }
+  ],
+  "min": 104,
+  "orig": "La Petite Cuisine de Mehdi",
+  "orig_source": "La petite cuisine de Mehdi",
+  "orig_src": "tmdb",
+  "title": "Couscous und Geheimnisse",
+  "title_en": "Spices and Lies",
+  "tmdb": 1266826,
+  "tmdb_checked": true,
+  "tmdb_runtime": 104,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
   ],
   "wd_checked": true,
   "year": 2025
@@ -13368,6 +14307,45 @@
   "wd_checked": true,
   "year": 2003
  },
+ "ik:lovebox_2025": {
+  "country": "Deutschland",
+  "director": "Daniela Michel , Alexander Kleider",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt43730209",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1760114,
+    "rt": 96,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Lovebox",
+    "y": 2026
+   }
+  ],
+  "min": 96,
+  "orig": "Lovebox",
+  "orig_source": "Love Box",
+  "orig_src": "tmdb",
+  "title": "Lovebox",
+  "title_en": "Lovebox",
+  "tmdb": 1760114,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:luegen_ueber_meine_mutter_2026": {
   "country": "Deutschland",
   "director": "Aron Lehmann",
@@ -13562,6 +14540,32 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:meet_me_in_st_louis": {
+  "country": "USA",
+  "director": "Vincente Minnelli",
+  "genre": "Musical",
+  "imdb": "tt0037059",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 113,
+  "orig": "Meet Me in St. Louis",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Meet Me in St. Louis",
+  "title_en": "Meet Me in St. Louis",
+  "tmdb": 909,
+  "tmdb_checked": true,
+  "tmdb_runtime": 114,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1944
+ },
  "ik:mein_freund_barry_2025": {
   "country": "Schweiz",
   "director": "Markus Welter",
@@ -13672,6 +14676,44 @@
   "tmdb_v": 8,
   "v": 4,
   "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:meine_frau_unsere_schwiegertochter_und_ich": {
+  "country": "USA",
+  "director": "John Hamburg",
+  "genre": "Komödie",
+  "imdb": "tt34966140",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1400336,
+    "rt": 105,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Meine Frau, unsere Schwiegertochter und ich",
+    "y": 2026
+   }
+  ],
+  "min": 105,
+  "orig": "Focker In-Law",
+  "orig_source": "Focker In-Law",
+  "orig_src": "tmdb",
+  "title": "Mein Frau, unsere Schwiegertochter und ich",
+  "title_en": "Focker In-Law",
+  "tmdb": 1400336,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
   "wd_checked": true,
   "year": 2026
  },
@@ -13994,6 +15036,15 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:mondo_video_v_holiday_special": {
+  "genre": "Horror, Weihnachtsfilm",
+  "match_log": [],
+  "orig": "Mondo Video V – Holiday Special",
+  "title": "Mondo Video V: Holiday Special",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:monster_liebe": {
   "director": "Katja Straub",
@@ -15107,6 +16158,14 @@
   "v": 4,
   "year": 2026
  },
+ "ik:open_screen-ein_kurzes_jahr": {
+  "genre": "Kurzfilm-Programm",
+  "match_log": [],
+  "title": "Open Screen - Ein kurzes Jahr",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ik:open_screening": {
   "genre": "Kurzfilm-Programm, Vortrag mit Filmbeispielen",
   "match_log": [],
@@ -15227,6 +16286,49 @@
   ],
   "wd_checked": true,
   "year": 2017
+ },
+ "ik:paisa": {
+  "country": "I",
+  "director": "Roberto Rossellini",
+  "genre": "Kriegsfilm",
+  "imdb": "tt0038823",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it",
+   "de",
+   "la",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 8429,
+    "rt": 125,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Paisà",
+    "y": 1946
+   }
+  ],
+  "min": 126,
+  "orig": "Paisà",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Paisa",
+  "title_en": "Paisan",
+  "tmdb": 8429,
+  "tmdb_checked": true,
+  "tmdb_runtime": 125,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de",
+   "en",
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 1946
  },
  "ik:papaya_2025": {
   "country": "Brasilien",
@@ -15479,6 +16581,32 @@
   "wd_checked": true,
   "year": 2018
  },
+ "ik:pettersson_und_findus_das_schoenste_weihnachten_ueberhaupt": {
+  "country": "D",
+  "director": "Ali Samadi Ahadi",
+  "genre": "Animation, Familienfilm, Komödie",
+  "imdb": "tt4764566",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 82,
+  "orig": "Pettersson und Findus - Das schönste Weihnachten überhaupt",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Pettersson und Findus: Das schönste Weihnachten überhaupt",
+  "title_en": "Pettson and Findus: The Best Christmas Ever",
+  "tmdb": 423516,
+  "tmdb_checked": true,
+  "tmdb_runtime": 82,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2016
+ },
  "ik:pferd_am_stiel-ein_hobby-horsing-abenteuer": {
   "country": "Deutschland/Litauen",
   "director": "Sonja Maria Kröner",
@@ -15603,6 +16731,32 @@
   "v": 4,
   "wd": [],
   "wd_checked": true
+ },
+ "ik:ploetzlich_santa_2016": {
+  "country": "Norwegen",
+  "director": "Terje Rangnes",
+  "genre": "Kinderfilm, Familienfilm, Fantasy",
+  "imdb": "tt5531536",
+  "lang": "no",
+  "langs": [
+   "no"
+  ],
+  "min": 70,
+  "orig": "Snekker Andersen og Julenissen",
+  "orig_source": "Snekker Andersen og Julenissen",
+  "orig_src": "tmdb",
+  "title": "Plötzlich Santa",
+  "title_en": "Santa Swap: Merry Christmas Mr. Andersen",
+  "tmdb": 422791,
+  "tmdb_checked": true,
+  "tmdb_runtime": 70,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "no"
+  ],
+  "wd_checked": true,
+  "year": 2016
  },
  "ik:pollkleseners_pumpkin_spezial": {
   "director": "Michael Pollklesener",
@@ -16286,6 +17440,32 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:rico_oskar_und_die_tieferschatten": {
+  "country": "Deutschland",
+  "director": "Neele Leana Vollmar",
+  "genre": "Action, Familienfilm, Komödie",
+  "imdb": "tt1679276",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 96,
+  "orig": "Rico, Oskar und die Tieferschatten",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Rico, Oskar und die Tieferschatten",
+  "title_en": "The Pasta Detectives",
+  "tmdb": 274415,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2014
+ },
  "ik:ritorno_al_tratturo": {
   "country": "Italien",
   "director": "Francesco Cordio",
@@ -16371,6 +17551,61 @@
   "tmdb": 609477,
   "tmdb_checked": true,
   "v": 2
+ },
+ "ik:rose_2026": {
+  "country": "Deutschland/Österreich",
+  "director": "Markus Schleinzer",
+  "genre": "Drama, Historienfilm",
+  "imdb": "tt25399154",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1176962,
+    "rt": 94,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Rose",
+    "y": 2026
+   },
+   {
+    "id": 1631917,
+    "rt": 131,
+    "sim": 0.62,
+    "t": "18th Rose",
+    "x": "Laufzeit",
+    "y": 2026
+   },
+   {
+    "dir": false,
+    "id": 1712584,
+    "rt": 0,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Rose",
+    "y": 2026
+   }
+  ],
+  "min": 93,
+  "orig": "Rose",
+  "orig_source": "Rose – Die wahrhaftige Beschreibung einer Land- und Leutebetrügerin",
+  "orig_src": "tmdb",
+  "title": "Rose",
+  "title_en": "Rose",
+  "tmdb": 1176962,
+  "tmdb_checked": true,
+  "tmdb_runtime": 94,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:royal_ballet_and_opera_in_cinemas_carmen_2026": {
   "country": "GB",
@@ -17283,6 +18518,18 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:so_ist_das_leben-die_filmemacher_hans-georg_ullrich_und_detlef_gumm": {
+  "country": "Deutschland",
+  "director": "Ralf Klingelhöfer",
+  "genre": "Dokumentarfilm, Film übers Filmemachen",
+  "match_log": [],
+  "min": 86,
+  "title": "So ist das Leben - Die Filmemacher Hans-Georg Ullrich und Detlef Gumm",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:so_viele_traeume": {
   "country": "DDR",
   "director": "Heiner Carow",
@@ -17320,6 +18567,45 @@
   ],
   "wd_checked": true,
   "year": 1986
+ },
+ "ik:sometimes_happy_sometimes_sad_in_guten_wie_in_schweren_tagen": {
+  "country": "IND",
+  "director": "Karan Johar",
+  "genre": "Drama, Musical",
+  "imdb": "tt0248126",
+  "imdb_src": "tmdb",
+  "lang": "hi",
+  "langs": [
+   "hi",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 10757,
+    "rt": 209,
+    "score": 9.33,
+    "sim": 0.67,
+    "t": "In guten wie in schweren Tagen",
+    "y": 2001
+   }
+  ],
+  "min": 210,
+  "orig": "कभी ख़ुशी कभी ग़म",
+  "orig_source": "Kabhi Khushi Kabhie Gham",
+  "orig_src": "tmdb",
+  "title": "Sometimes Happy, Sometimes Sad: In guten wie in schweren Tagen",
+  "title_en": "Kabhi Khushi Kabhie Gham",
+  "tmdb": 10757,
+  "tmdb_checked": true,
+  "tmdb_runtime": 209,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "hi"
+  ],
+  "wd_checked": true,
+  "year": 2001
  },
  "ik:spa_weekend-entspannung_auf_eigene_gefahr": {
   "country": "USA",
@@ -18792,9 +20078,75 @@
   "year": 1996
  },
  "ik:transit-stories_of_travellers_and_migrants": {
+  "match_log": [
+   {
+    "dir": null,
+    "id": 82485,
+    "rt": 88,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 2012
+   },
+   {
+    "dir": null,
+    "id": 471853,
+    "rt": 102,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 2018
+   },
+   {
+    "dir": null,
+    "id": 2032,
+    "rt": 140,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 2006
+   },
+   {
+    "dir": null,
+    "id": 478094,
+    "rt": 10,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 2016
+   },
+   {
+    "dir": null,
+    "id": 210979,
+    "rt": 93,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 2013
+   },
+   {
+    "dir": null,
+    "id": 1105820,
+    "rt": 90,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 1992
+   },
+   {
+    "dir": null,
+    "id": 24976,
+    "rt": 100,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Transit",
+    "y": 2008
+   }
+  ],
   "title": "Transit - Stories of Travellers and Migrants",
   "tmdb_checked": true,
-  "v": 2
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:tre_ciotole-drei_abschiede": {
   "country": "Italien/Spanien",
@@ -19186,6 +20538,33 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:unsere_erde_ii": {
+  "country": "Großbritannien",
+  "director": "Richard Dale , Peter Webber",
+  "genre": "Dokumentarfilm, Tierfilm",
+  "imdb": "tt6238896",
+  "lang": "en",
+  "langs": [
+   "en",
+   "zh"
+  ],
+  "min": 95,
+  "orig": "Earth: One Amazing Day",
+  "orig_source": "Earth: One amazing day",
+  "orig_src": "tmdb",
+  "title": "Unsere Erde 2",
+  "title_en": "Earth: One Amazing Day",
+  "tmdb": 464593,
+  "tmdb_checked": true,
+  "tmdb_runtime": 93,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2017
  },
  "ik:unsere_lehrerin_die_weihnachtshexe_2019": {
   "country": "Italien/Spanien",
@@ -20052,6 +21431,32 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:whiplash_2014": {
+  "country": "USA",
+  "director": "Damien Chazelle",
+  "genre": "Drama, Musikfilm",
+  "imdb": "tt2582802",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 105,
+  "orig": "Whiplash",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Whiplash",
+  "title_en": "Whiplash",
+  "tmdb": 244786,
+  "tmdb_checked": true,
+  "tmdb_runtime": 107,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2014
+ },
  "ik:whistleblower_2026": {
   "country": "Deutschland",
   "director": "Marc Bauder",
@@ -20353,6 +21758,32 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:willkommen_in_den_bergen": {
+  "country": "Italien",
+  "director": "Riccardo Milani",
+  "genre": "Komödie",
+  "imdb": "tt23769946",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "min": 113,
+  "orig": "Un mondo a parte",
+  "orig_source": "Un Mondo a parte",
+  "orig_src": "tmdb",
+  "title": "Willkommen in den Bergen",
+  "title_en": "A World Apart",
+  "tmdb": 1109306,
+  "tmdb_checked": true,
+  "tmdb_runtime": 113,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 2024
+ },
  "ik:winnetou_i": {
   "country": "BRD/YU",
   "director": "Harald Reinl",
@@ -20450,6 +21881,81 @@
   "wd": [
    "fr"
   ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:wir_kinder_aus_bullerbue_1986": {
+  "country": "Schweden",
+  "director": "Lasse Hallström",
+  "genre": "Familiengeschichte",
+  "imdb": "tt0090610",
+  "imdb_src": "tmdb",
+  "lang": "sv",
+  "langs": [
+   "sv"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 21394,
+    "rt": 90,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Wir Kinder aus Bullerbü",
+    "y": 1986
+   }
+  ],
+  "min": 90,
+  "orig": "Alla vi barn i Bullerbyn",
+  "orig_source": "Alla vi Barn i Bullerbyn",
+  "orig_src": "tmdb",
+  "title": "Wir Kinder aus Bullerbü",
+  "title_en": "The Children of Noisy Village",
+  "tmdb": 21394,
+  "tmdb_checked": true,
+  "tmdb_runtime": 90,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "sv"
+  ],
+  "wd_checked": true,
+  "year": 1986
+ },
+ "ik:wo_men_bu_shi_mo_sheng_ren": {
+  "country": "Singapur",
+  "director": "Anthony Chen",
+  "genre": "Drama",
+  "imdb": "tt13848364",
+  "imdb_src": "tmdb",
+  "lang": "zh",
+  "langs": [
+   "zh",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 884692,
+    "rt": 157,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "We Are All Strangers",
+    "y": 2026
+   }
+  ],
+  "min": 157,
+  "orig": "我们不是陌生人",
+  "orig_source": "Wo Men Bu Shi Mo Sheng Ren",
+  "orig_src": "tmdb",
+  "title": "Preview: We Are All Strangers",
+  "title_en": "We Are All Strangers",
+  "tmdb": 884692,
+  "tmdb_checked": true,
+  "tmdb_runtime": 157,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true,
   "year": 2026
  },
@@ -20705,6 +22211,32 @@
   ],
   "wd_checked": true,
   "year": 1975
+ },
+ "ik:zurueck_in_die_zukunft": {
+  "country": "USA",
+  "director": "Robert Zemeckis",
+  "genre": "Abenteuer, Science Fiction, Komödie",
+  "imdb": "tt0088763",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 116,
+  "orig": "Back to the Future",
+  "orig_source": "Back To The Future",
+  "orig_src": "tmdb",
+  "title": "Zurück in die Zukunft",
+  "title_en": "Back to the Future",
+  "tmdb": 105,
+  "tmdb_checked": true,
+  "tmdb_runtime": 116,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1985
  },
  "ik:zusammen_ist_man_weniger_allein": {
   "country": "F",
@@ -21197,6 +22729,13 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:achtung fertig abflug": {
+  "match_log": [],
+  "title": "Achtung, fertig, Abflug!",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:aitmatov": {
   "match_log": [],
   "title": "Aitmatov",
@@ -21289,6 +22828,13 @@
    "ja"
   ],
   "wd_checked": true
+ },
+ "ikt:alles in bewegung kurzfilmprogramm 2026": {
+  "title": "Alles in Bewegung - Kurzfilmprogramm",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
  },
  "ikt:amuleto 2026": {
   "lang": "es",
@@ -22062,6 +23608,13 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:comrades almost a love story": {
+  "match_log": [],
+  "title": "Comrades, Almost a Love Story",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:concrete land": {
   "match_log": [],
   "title": "Concrete Land",
@@ -22343,6 +23896,41 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:das krokodil und sein nilpferd": {
+  "imdb": "tt0079351",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it",
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 9031,
+    "rt": 95,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Das Krokodil und sein Nilpferd",
+    "y": 1979
+   }
+  ],
+  "min": 95,
+  "orig": "Io sto con gli ippopotami",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Das Krokodil und sein Nilpferd",
+  "title_en": "I'm for the Hippopotamus",
+  "tmdb": 9031,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true
+ },
  "ikt:das leben als erwachsene": {
   "match_log": [],
   "title": "Das Leben als Erwachsene",
@@ -22532,6 +24120,42 @@
   ],
   "wd_checked": true,
   "year": 1980
+ },
+ "ikt:der mann der konig sein wollte": {
+  "imdb": "tt0073341",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "ar",
+   "ur"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 983,
+    "rt": 129,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Der Mann, der König sein wollte",
+    "y": 1975
+   }
+  ],
+  "min": 129,
+  "orig": "The Man Who Would Be King",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Der Mann, der König sein wollte",
+  "title_en": "The Man Who Would Be King",
+  "tmdb": 983,
+  "tmdb_checked": true,
+  "tmdb_runtime": 129,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
  },
  "ikt:die ideen 2026": {
   "imdb": "tt39334900",
@@ -23644,6 +25268,12 @@
   "v": 4,
   "wd": [],
   "wd_checked": true
+ },
+ "ikt:i miss you perspectives on absence loss and memories kurzfilmprogramm": {
+  "title": "I miss you. Perspectives on absence, loss and memories - Kurzfilmprogramm",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:if i go will they miss me": {
   "imdb": "tt39151344",
@@ -25857,6 +27487,41 @@
   ],
   "wd_checked": true
  },
+ "ikt:remando al viento rowing with the wind": {
+  "imdb": "tt0093840",
+  "imdb_src": "tmdb",
+  "lang": "es",
+  "langs": [
+   "es",
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 80047,
+    "rt": 95,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Remando al viento",
+    "y": 1988
+   }
+  ],
+  "min": 95,
+  "orig": "Remando al viento",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Remando al viento - Rowing with the Wind",
+  "title_en": "Rowing with the Wind",
+  "tmdb": 80047,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:renoir 2026": {
   "imdb": "tt30220107",
   "imdb_src": "tmdb",
@@ -27072,6 +28737,12 @@
   ],
   "wd_checked": true
  },
+ "ikt:unless we dance queeres kurzfilmprogramm": {
+  "title": "Unless We Dance - Queeres Kurzfilmprogramm",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:usmanbas modernist": {
   "match_log": [],
   "title": "Usmanbas: Modernist",
@@ -27112,6 +28783,13 @@
    "pt"
   ],
   "wd_checked": true
+ },
+ "ikt:videoart at midnight": {
+  "match_log": [],
+  "title": "Videoart at Midnight",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:vision avengers doomsday": {
   "match_log": [],
