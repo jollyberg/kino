@@ -735,5 +735,16 @@
   "source": "indiekino",
   "url": "https://www.indiekino.de/kinoprogramm/de/berlin/kinos/berlin_zoo_palast",
   "web": "http://www.zoopalast-berlin.de"
+ },
+ "kino_arsenal_im_silent_green_kulturquartier": {
+  "addr": "Gerichtstr. 35, 13347 Berlin",
+  "district": "Wedding",
+  "lat": 52.545,
+  "lng": 13.36435,
+  "multiplex": false,
+  "name": "Kino Arsenal im Silent Green Kulturquartier",
+  "source": "indiekino",
+  "url": "https://www.indiekino.de/kinoprogramm/de/berlin/kinos/kino_arsenal_im_silent_green_kulturquartier",
+  "web": "https://www.arsenal-berlin.de/"
  }
 }
