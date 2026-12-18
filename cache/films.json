@@ -2499,6 +2499,9 @@
   "wd_checked": true
  },
  "bd:318139": {
+  "country": "USA",
+  "director": "Jake Kasdan",
+  "genre": "Fantasykomödie",
   "imdb": "tt26735127",
   "imdb_src": "tmdb",
   "lang": "en",
@@ -2507,16 +2510,16 @@
   ],
   "match_log": [
    {
-    "dir": null,
+    "dir": true,
     "id": 1260649,
     "rt": 121,
-    "score": 4.5,
+    "score": 11.0,
     "sim": 1.0,
     "t": "Jumanji: Open World",
     "y": 2026
    }
   ],
-  "min": 121,
+  "min": 126,
   "orig": "Jumanji: Open World",
   "orig_source": null,
   "orig_src": "tmdb",
@@ -2526,10 +2529,12 @@
   "tmdb_checked": true,
   "tmdb_runtime": 121,
   "tmdb_v": 8,
+  "v": 4,
   "wd": [
    "en"
   ],
-  "wd_checked": true
+  "wd_checked": true,
+  "year": 2026
  },
  "bd:318140": {
   "imdb": "tt26735127",
