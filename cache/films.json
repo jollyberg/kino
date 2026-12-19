@@ -426,6 +426,9 @@
   "year": 2026
  },
  "bd:315041": {
+  "country": "USA",
+  "director": "Christopher Nolan",
+  "genre": "Abenteuer",
   "imdb": "tt33764258",
   "imdb_src": "tmdb",
   "lang": "en",
@@ -434,34 +437,16 @@
   ],
   "match_log": [
    {
-    "dir": null,
+    "dir": true,
     "id": 1368337,
     "rt": 173,
-    "score": 3.5,
+    "score": 11.0,
     "sim": 1.0,
     "t": "Die Odyssee",
     "y": 2026
-   },
-   {
-    "dir": null,
-    "id": 42853,
-    "rt": 110,
-    "score": 2.0,
-    "sim": 1.0,
-    "t": "Die Odyssee",
-    "y": 1969
-   },
-   {
-    "dir": null,
-    "id": 586945,
-    "rt": 84,
-    "score": 2.0,
-    "sim": 1.0,
-    "t": "Die Odyssee",
-    "y": 2021
    }
   ],
-  "min": 173,
+  "min": 172,
   "orig": "The Odyssey",
   "orig_source": null,
   "orig_src": "tmdb",
@@ -471,10 +456,12 @@
   "tmdb_checked": true,
   "tmdb_runtime": 173,
   "tmdb_v": 8,
+  "v": 4,
   "wd": [
    "en"
   ],
-  "wd_checked": true
+  "wd_checked": true,
+  "year": 2026
  },
  "bd:315177": {
   "country": "Dänemark",
@@ -2457,6 +2444,9 @@
   "tmdb_v": 8
  },
  "bd:318137": {
+  "country": "USA, Finnland, Hongkong",
+  "director": "John Rice",
+  "genre": "Familienfilm",
   "imdb": "tt32557122",
   "imdb_src": "tmdb",
   "lang": "en",
@@ -2465,25 +2455,16 @@
   ],
   "match_log": [
    {
-    "dir": null,
+    "dir": true,
     "id": 1300926,
     "rt": 96,
-    "score": 3.5,
+    "score": 11.0,
     "sim": 1.0,
     "t": "Angry Birds 3 – Der Film",
     "y": 2026
-   },
-   {
-    "dir": null,
-    "id": 153518,
-    "rt": 97,
-    "score": 1.9,
-    "sim": 0.95,
-    "t": "Angry Birds - Der Film",
-    "y": 2016
    }
   ],
-  "min": 96,
+  "min": 98,
   "orig": "The Angry Birds Movie 3",
   "orig_source": null,
   "orig_src": "tmdb",
@@ -2493,10 +2474,12 @@
   "tmdb_checked": true,
   "tmdb_runtime": 96,
   "tmdb_v": 8,
+  "v": 4,
   "wd": [
    "en"
   ],
-  "wd_checked": true
+  "wd_checked": true,
+  "year": 2026
  },
  "bd:318139": {
   "country": "USA",
@@ -2537,6 +2520,9 @@
   "year": 2026
  },
  "bd:318140": {
+  "country": "USA",
+  "director": "Jake Kasdan",
+  "genre": "Fantasykomödie",
   "imdb": "tt26735127",
   "imdb_src": "tmdb",
   "lang": "en",
@@ -2545,16 +2531,16 @@
   ],
   "match_log": [
    {
-    "dir": null,
+    "dir": true,
     "id": 1260649,
     "rt": 121,
-    "score": 4.5,
+    "score": 11.0,
     "sim": 1.0,
     "t": "Jumanji: Open World",
     "y": 2026
    }
   ],
-  "min": 121,
+  "min": 126,
   "orig": "Jumanji: Open World",
   "orig_source": null,
   "orig_src": "tmdb",
@@ -2564,10 +2550,12 @@
   "tmdb_checked": true,
   "tmdb_runtime": 121,
   "tmdb_v": 8,
+  "v": 4,
   "wd": [
    "en"
   ],
-  "wd_checked": true
+  "wd_checked": true,
+  "year": 2026
  },
  "bd:318194": {
   "country": "Polen In diesen Kinos wird der Film gezeigt CinemaxX Berlin (Tiergarten) \" Nasza Rewolucja - Our Revolution \" läuft im \" CinemaxX Berlin \" zu folgenden",
@@ -2608,6 +2596,8 @@
   "year": 2026
  },
  "bd:318213": {
+  "country": "Vereinigtes Königreich",
+  "genre": "Ballett",
   "lang": "en",
   "langs": [
    "en"
@@ -2617,12 +2607,13 @@
     "dir": null,
     "id": 1702761,
     "rt": 0,
-    "score": 3.23,
+    "score": 3.73,
     "sim": 0.87,
     "t": "RBO 2026/27: Der Nussknacker (The Royal Ballet)",
     "y": 2026
    }
   ],
+  "min": 140,
   "orig": "Royal Ballet & Opera 2026/27: The Nutcracker",
   "orig_source": null,
   "orig_src": "tmdb",
@@ -2631,7 +2622,9 @@
   "tmdb": 1702761,
   "tmdb_checked": true,
   "tmdb_runtime": 0,
-  "tmdb_v": 8
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
  },
  "bd:318214": {
   "imdb": "tt47657111",
