@@ -2443,6 +2443,18 @@
   "tmdb_checked": true,
   "tmdb_v": 8
  },
+ "bd:318085": {
+  "country": "Südkorea",
+  "director": "Jungjae Ha",
+  "genre": "Musikfilm",
+  "match_log": [],
+  "min": 195,
+  "title": "BTS World Tour 'ARIRANG' in Jakarta: Live Viewing",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "bd:318137": {
   "country": "USA, Finnland, Hongkong",
   "director": "John Rice",
@@ -2781,6 +2793,53 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "bd:318355": {
+  "country": "Indien",
+  "director": "Siddharth Anand",
+  "genre": "Actionthriller",
+  "imdb": "tt28228084",
+  "imdb_src": "tmdb",
+  "lang": "hi",
+  "langs": [
+   "hi"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1145110,
+    "rt": 197,
+    "score": 7.0,
+    "sim": 1.0,
+    "t": "King",
+    "y": 2026
+   },
+   {
+    "dir": false,
+    "id": 1669639,
+    "rt": 17,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "KING",
+    "y": 2026
+   }
+  ],
+  "min": 197,
+  "orig": "किंग",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "King",
+  "title_en": "King",
+  "tmdb": 1145110,
+  "tmdb_checked": true,
+  "tmdb_runtime": 197,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "hi"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "bd:318417": {
   "match_log": [],
