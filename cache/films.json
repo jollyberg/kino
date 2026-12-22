@@ -4395,6 +4395,30 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:berlin-sinfonie_der_grossstadt_1927": {
+  "country": "D",
+  "director": "Walter Ruttmann",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt0017668",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 60,
+  "orig": "Berlin, Die Sinfonie der Großstadt",
+  "orig_source": "Berlin – Sinfonie der Großstadt",
+  "orig_src": "tmdb",
+  "title": "Berlin – Sinfonie der Großstadt",
+  "title_en": "Berlin: Symphony of a Great City",
+  "tmdb": 222,
+  "tmdb_checked": true,
+  "tmdb_runtime": 69,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 1927
+ },
  "ik:berlin_ben_berlin_aus_diesem_tralala_kommst_du_nicht_raus": {
   "country": "Deutschland",
   "director": "Sobo Swobodnik",
@@ -4725,6 +4749,46 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:blonde_venus": {
+  "country": "USA",
+  "director": "Josef von Sternberg",
+  "genre": "Melodram",
+  "imdb": "tt0022698",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "fr",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 34474,
+    "rt": 93,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Blonde Venus",
+    "y": 1932
+   }
+  ],
+  "min": 92,
+  "orig": "Blonde Venus",
+  "orig_source": "Blonde Venus",
+  "orig_src": "tmdb",
+  "title": "Die blonde Venus",
+  "title_en": "Blonde Venus",
+  "tmdb": 34474,
+  "tmdb_checked": true,
+  "tmdb_runtime": 93,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1932
  },
  "ik:blondinen_bevorzugt": {
   "country": "USA",
@@ -5961,6 +6025,45 @@
   "wd_checked": true,
   "year": 1984
  },
+ "ik:dao_2026": {
+  "country": "Frankreich/Senegal/Guinea-Bissau",
+  "director": "Alain Gomis",
+  "genre": "Drama",
+  "imdb": "tt32358921",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "wo"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1135582,
+    "rt": 184,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Dao",
+    "y": 2026
+   }
+  ],
+  "min": 185,
+  "orig": "Dao",
+  "orig_source": "Dao",
+  "orig_src": "tmdb",
+  "title": "Dao",
+  "title_en": "Dao",
+  "tmdb": 1135582,
+  "tmdb_checked": true,
+  "tmdb_runtime": 184,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:das_abenteuer_geht_weiter_1937": {
   "country": "Deutsches Reich",
   "director": "Carmine Gallone",
@@ -6552,6 +6655,44 @@
   "wd_checked": true,
   "year": 1965
  },
+ "ik:das_leben_ist_ein_chanson": {
+  "country": "F/CH/GB",
+  "director": "Alain Resnais",
+  "genre": "Komödie",
+  "imdb": "tt0119828",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 2817,
+    "rt": 120,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Das Leben ist ein Chanson",
+    "y": 1997
+   }
+  ],
+  "min": 120,
+  "orig": "On connaît la chanson",
+  "orig_source": "On connait la chanson",
+  "orig_src": "tmdb",
+  "title": "Das Leben ist ein Chanson",
+  "title_en": "Same Old Song",
+  "tmdb": 2817,
+  "tmdb_checked": true,
+  "tmdb_runtime": 120,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 1997
+ },
  "ik:das_radikale_ich": {
   "country": "Deutschland/Schweiz",
   "director": "Johann Feindt , Tamara Trampe",
@@ -6816,6 +6957,33 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:der_blaue_engel": {
+  "country": "D",
+  "director": "Josef von Sternberg",
+  "genre": "Drama",
+  "imdb": "tt0020697",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 108,
+  "orig": "Der blaue Engel",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Der blaue Engel",
+  "title_en": "The Blue Angel",
+  "tmdb": 228,
+  "tmdb_checked": true,
+  "tmdb_runtime": 108,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de",
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1930
  },
  "ik:der_festlaender": {
   "country": "Großbritannien",
@@ -11751,6 +11919,32 @@
   "v": 2,
   "year": 2008
  },
+ "ik:harry_und_sally": {
+  "country": "USA",
+  "director": "Rob Reiner",
+  "genre": "Komödie",
+  "imdb": "tt0098635",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 96,
+  "orig": "When Harry Met Sally...",
+  "orig_source": "When Harry met Sally",
+  "orig_src": "tmdb",
+  "title": "Harry und Sally",
+  "title_en": "When Harry Met Sally...",
+  "tmdb": 639,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1988
+ },
  "ik:hass": {
   "country": "Frankreich",
   "director": "Mathieu Kassovitz",
@@ -11858,6 +12052,44 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2026
+ },
+ "ik:hellzapoppin-in_der_hoelle_ist_der_teufel_los": {
+  "country": "USA",
+  "director": "Henry C. Potter",
+  "genre": "Komödie",
+  "imdb": "tt0033704",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 19136,
+    "rt": 84,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "In der Hölle ist der Teufel los",
+    "y": 1941
+   }
+  ],
+  "min": 83,
+  "orig": "Hellzapoppin'",
+  "orig_source": "Hellzapoppin",
+  "orig_src": "tmdb",
+  "title": "Hellzapoppin - In der Hölle ist der Teufel los",
+  "title_en": "Hellzapoppin'",
+  "tmdb": 19136,
+  "tmdb_checked": true,
+  "tmdb_runtime": 84,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1941
  },
  "ik:her_private_hell_2026": {
   "country": "USA/Dänemark",
@@ -12750,6 +12982,45 @@
   ],
   "wd_checked": true,
   "year": 2014
+ },
+ "ik:into_the_wild": {
+  "country": "USA",
+  "director": "Sean Penn",
+  "genre": "Drama",
+  "imdb": "tt0758758",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "da"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 5915,
+    "rt": 148,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Into the Wild",
+    "y": 2007
+   }
+  ],
+  "min": 148,
+  "orig": "Into the Wild",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Into the Wild",
+  "title_en": "Into the Wild",
+  "tmdb": 5915,
+  "tmdb_checked": true,
+  "tmdb_runtime": 148,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2007
  },
  "ik:ipcress-streng_geheim": {
   "country": "GB",
@@ -14530,6 +14801,32 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:manche_moegens_heiss": {
+  "country": "USA",
+  "director": "Billy Wilder",
+  "genre": "Komödie, Krimi, Romance",
+  "imdb": "tt0053291",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 120,
+  "orig": "Some Like It Hot",
+  "orig_source": "Some Like It Hot",
+  "orig_src": "tmdb",
+  "title": "Manche mögen's heiß",
+  "title_en": "Some Like It Hot",
+  "tmdb": 239,
+  "tmdb_checked": true,
+  "tmdb_runtime": 123,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1959
+ },
  "ik:marie_antoinette_2006": {
   "country": "USA",
   "director": "Sofia Coppola",
@@ -14553,6 +14850,44 @@
   "wd": [],
   "wd_checked": true,
   "year": 2006
+ },
+ "ik:marlene_1999": {
+  "country": "D",
+  "director": "Joseph Vilsmaier",
+  "genre": "Biografie",
+  "imdb": "tt0192295",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 10415,
+    "rt": 132,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Marlene",
+    "y": 2000
+   }
+  ],
+  "min": 128,
+  "orig": "Marlene",
+  "orig_source": "Marlene",
+  "orig_src": "tmdb",
+  "title": "Marlene",
+  "title_en": "Marlene",
+  "tmdb": 10415,
+  "tmdb_checked": true,
+  "tmdb_runtime": 132,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1999
  },
  "ik:materia_prima": {
   "country": "Deutschland",
@@ -19383,6 +19718,32 @@
   "v": 4,
   "year": 2026
  },
+ "ik:the_holdovers_2023": {
+  "country": "USA",
+  "director": "Alexander Payne",
+  "genre": "Komödie, Drama",
+  "imdb": "tt14849194",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 133,
+  "orig": "The Holdovers",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "The Holdovers",
+  "title_en": "The Holdovers",
+  "tmdb": 840430,
+  "tmdb_checked": true,
+  "tmdb_runtime": 133,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2023
+ },
  "ik:the_hours-von_ewigkeit_zu_ewigkeit": {
   "country": "USA",
   "director": "Stephen Daldry",
@@ -19706,6 +20067,52 @@
   "v": 4,
   "wd": [
    "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:the_phantom_of_the_opera_2026": {
+  "country": "Frankreich",
+  "director": "Alexandre Castagnetti",
+  "genre": "Drama, Mystery, Romance",
+  "imdb": "tt37740990",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1430841,
+    "rt": 134,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "The Phantom of the Opera",
+    "y": 2026
+   },
+   {
+    "id": 1622158,
+    "rt": 26,
+    "sim": 0.7,
+    "t": "O Fantasma da Ópera",
+    "x": "Laufzeit",
+    "y": 2026
+   }
+  ],
+  "min": 134,
+  "orig": "Le fantôme de l'opéra",
+  "orig_source": "Le Fantôme de l'Opéra",
+  "orig_src": "tmdb",
+  "title": "The Phantom of the Opera",
+  "title_en": "The Phantom of the Opera",
+  "tmdb": 1430841,
+  "tmdb_checked": true,
+  "tmdb_runtime": 134,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
   ],
   "wd_checked": true,
   "year": 2026
@@ -21245,6 +21652,18 @@
   "v": 2,
   "year": 2025
  },
+ "ik:wedding": {
+  "country": "BRD",
+  "director": "Heiko Schier",
+  "genre": "Tragikomödie",
+  "match_log": [],
+  "min": 87,
+  "title": "Wedding",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1989
+ },
  "ik:wege_in_die_nacht": {
   "country": "D",
   "director": "Andreas Kleinert",
@@ -22216,6 +22635,33 @@
   "v": 4,
   "year": 1990
  },
+ "ik:zeugin_der_anklage_1957": {
+  "country": "USA",
+  "director": "Billy Wilder",
+  "genre": "Krimi",
+  "imdb": "tt0051201",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de"
+  ],
+  "min": 114,
+  "orig": "Witness for the Prosecution",
+  "orig_source": "Witness for the Prosecution",
+  "orig_src": "tmdb",
+  "title": "Zeugin der Anklage",
+  "title_en": "Witness for the Prosecution",
+  "tmdb": 37257,
+  "tmdb_checked": true,
+  "tmdb_runtime": 116,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1957
+ },
  "ik:zkaza_krasou-doomed_beauty": {
   "country": "CZ",
   "director": "Jakub Henja , Helena Trestikova",
@@ -23120,6 +23566,32 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:auf wiedersehen": {
+  "match_log": [
+   {
+    "dir": null,
+    "id": 311059,
+    "rt": 98,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Auf Wiedersehen",
+    "y": 1961
+   },
+   {
+    "dir": null,
+    "id": 1814194,
+    "rt": 70,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Auf Wiedersehen",
+    "y": 2016
+   }
+  ],
+  "title": "Auf Wiedersehen",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:aufzeichnungen ohne ort": {
   "lang": "ru",
   "langs": [
@@ -23303,6 +23775,13 @@
    "rw"
   ],
   "wd_checked": true
+ },
+ "ikt:berlin friedrichstadtpalast": {
+  "match_log": [],
+  "title": "Berlin. Friedrichstadtpalast",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:berlin short movie session ii": {
   "match_log": [],
@@ -24027,6 +24506,37 @@
   "wd": [
    "de"
   ],
+  "wd_checked": true
+ },
+ "ikt:das neinhorn der film": {
+  "imdb": "tt43686286",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1619903,
+    "rt": 0,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Das Neinhorn",
+    "y": 2027
+   }
+  ],
+  "orig": "Das Neinhorn",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Das NEINhorn - Der Film",
+  "title_en": "The Unicorn That Said No",
+  "tmdb": 1619903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true
  },
  "ikt:das schweigen im walde": {
@@ -25213,6 +25723,13 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:help keep final girls berlin undead fundraiser shorts": {
+  "match_log": [],
+  "title": "Help Keep Final Girls Berlin Undead Fundraiser Shorts",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:herbstromanze": {
   "lang": "de",
   "langs": [
@@ -25644,6 +26161,40 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ikt:kochschule schwarz": {
+  "imdb": "tt39119853",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1470039,
+    "rt": 105,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Kochschule Schwarz",
+    "y": 2026
+   }
+  ],
+  "min": 105,
+  "orig": "Kochschule Schwarz",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Kochschule Schwarz",
+  "title_en": "Cookery School Schwarz",
+  "tmdb": 1470039,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true
  },
  "ikt:kokurojo the samurai and the prisoner": {
   "match_log": [],
@@ -27383,6 +27934,37 @@
   ],
   "wd_checked": true
  },
+ "ikt:preview das neinhorn der film": {
+  "imdb": "tt43686286",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1619903,
+    "rt": 0,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Das Neinhorn",
+    "y": 2027
+   }
+  ],
+  "orig": "Das Neinhorn",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Das NEINhorn - Der Film",
+  "title_en": "The Unicorn That Said No",
+  "tmdb": 1619903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
+ },
  "ikt:preview das radikale ich": {
   "lang": "de",
   "langs": [
@@ -28272,6 +28854,14 @@
   ],
   "wd_checked": true
  },
+ "ikt:tanz mit mir 1934": {
+  "match_log": [],
+  "title": "Tanz mit mir",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1934
+ },
  "ikt:tatort lockruf": {
   "match_log": [],
   "title": "Tatort - Lockruf",
@@ -28839,6 +29429,38 @@
   "wd": [
    "pt"
   ],
+  "wd_checked": true
+ },
+ "ikt:video diary of a lost girl": {
+  "imdb": "tt2292382",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 140165,
+    "rt": 96,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Video Diary of a Lost Girl",
+    "y": 2012
+   }
+  ],
+  "min": 96,
+  "orig": "Video Diary of a Lost Girl",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Video Diary of a Lost Girl",
+  "title_en": "Video Diary of a Lost Girl",
+  "tmdb": 140165,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true
  },
  "ikt:videoart at midnight": {
