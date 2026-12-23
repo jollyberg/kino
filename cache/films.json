@@ -98,6 +98,44 @@
   "v": 2,
   "year": 2026
  },
+ "bd:263648": {
+  "country": "Deutschland",
+  "director": "Regina Welker, Nina Wels",
+  "genre": "Kinderfilm",
+  "imdb": "tt9038290",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 586954,
+    "rt": 89,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "Latte Igel und der magische Wasserstein",
+    "y": 2019
+   }
+  ],
+  "min": 83,
+  "orig": "Latte Igel und der magische Wasserstein",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Latte Igel und der magische Wasserstein",
+  "title_en": "Latte and the Magic Waterstone",
+  "tmdb": 586954,
+  "tmdb_checked": true,
+  "tmdb_runtime": 89,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2019
+ },
  "bd:278080": {
   "country": "Deutschland",
   "genre": "Animation",
@@ -261,6 +299,41 @@
   "wd": [
    "fr"
   ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "bd:311055": {
+  "country": "Türkei",
+  "director": "Ismail Fidan",
+  "genre": "Animation",
+  "imdb": "tt39150157",
+  "imdb_src": "tmdb",
+  "lang": "tr",
+  "langs": [
+   "tr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1234054,
+    "rt": 0,
+    "score": 5.0,
+    "sim": 1.0,
+    "t": "Rafadan Tayfa: Gordion",
+    "y": 2026
+   }
+  ],
+  "orig": "Rafadan Tayfa: Gordion",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Rafadan Tayfa: Gordion",
+  "title_en": "Rafadan Tayfa: Gordion",
+  "tmdb": 1234054,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true,
   "year": 2026
  },
@@ -1139,6 +1212,18 @@
    "de"
   ],
   "wd_checked": true,
+  "year": 2026
+ },
+ "bd:316656": {
+  "country": "Frankreich",
+  "director": "Francois Narboux",
+  "genre": "Kinderfilm",
+  "match_log": [],
+  "min": 45,
+  "title": "Edmund und Luzie - Winterabenteuer",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
   "year": 2026
  },
  "bd:316660": {
@@ -2707,6 +2792,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "bd:318219": {
+  "country": "Österreich, Deutschland",
+  "director": "Dani Levy",
+  "genre": "Komödie",
+  "imdb": "tt39119853",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1470039,
+    "rt": 105,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Kochschule Schwarz",
+    "y": 2026
+   }
+  ],
+  "min": 105,
+  "orig": "Kochschule Schwarz",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Kochschule Schwarz",
+  "title_en": "Cookery School Schwarz",
+  "tmdb": 1470039,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "bd:318248": {
   "imdb": "tt37501891",
   "imdb_src": "tmdb",
@@ -2794,6 +2917,44 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "bd:318353": {
+  "country": "Indien",
+  "director": "Tharun Moorthy, Binu Pappu",
+  "genre": "Drama",
+  "imdb": "tt37539458",
+  "imdb_src": "tmdb",
+  "lang": "ml",
+  "langs": [
+   "ml"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1504729,
+    "rt": 180,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Athimanoharam",
+    "y": 2026
+   }
+  ],
+  "min": 180,
+  "orig": "അതിമനോഹരം",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Athimanoharam",
+  "title_en": "Athimanoharam",
+  "tmdb": 1504729,
+  "tmdb_checked": true,
+  "tmdb_runtime": 180,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ml"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "bd:318355": {
   "country": "Indien",
   "director": "Siddharth Anand",
@@ -2840,6 +3001,42 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "bd:318360": {
+  "country": "Deutschland",
+  "director": "Marc-Uwe Kling",
+  "genre": "Abenteuer",
+  "imdb": "tt43686286",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1619903,
+    "rt": 0,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Das Neinhorn",
+    "y": 2027
+   }
+  ],
+  "min": 72,
+  "orig": "Das Neinhorn",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Das NEINhorn - Der Film!",
+  "title_en": "The Unicorn That Said No",
+  "tmdb": 1619903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2027
  },
  "bd:318417": {
   "match_log": [],
@@ -2989,6 +3186,18 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "bd:318813": {
+  "country": "Ukraine",
+  "director": "Valentyn Shpakov",
+  "genre": "Komödie",
+  "match_log": [],
+  "min": 90,
+  "title": "Crazy Christmas",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "bd:83869": {
   "country": "Indien",
   "director": "Yash Johar",
@@ -3082,6 +3291,50 @@
   ],
   "wd_checked": true
  },
+ "ik:1900-teil_1_gewalt_macht_leidenschaft": {
+  "country": "I/F/BRD 1975/",
+  "director": "Bernardo Bertolucci",
+  "genre": "Drama, Historischer Film",
+  "match_log": [
+   {
+    "id": 3870,
+    "rt": 317,
+    "sim": 1.0,
+    "t": "1900",
+    "x": "Laufzeit",
+    "y": 1976
+   }
+  ],
+  "min": 162,
+  "orig": "Novecento – 1 Parte",
+  "title": "1900 - Teil 1: Gewalt, Macht, Leidenschaft",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1976
+ },
+ "ik:1900-teil_2_kampf_liebe_hoffnung": {
+  "country": "I/F/BRD",
+  "director": "Bernardo Bertolucci",
+  "genre": "Drama, Historischer Film",
+  "match_log": [
+   {
+    "id": 3870,
+    "rt": 317,
+    "sim": 1.0,
+    "t": "1900",
+    "x": "Laufzeit",
+    "y": 1976
+   }
+  ],
+  "min": 154,
+  "orig": "Novecento – 2 Parte",
+  "title": "1900 - Teil 2: Kampf, Liebe, Hoffnung",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1976
+ },
  "ik:2001_odyssee_im_weltraum": {
   "country": "GB 1965-",
   "director": "Stanley Kubrick",
@@ -3108,6 +3361,15 @@
   ],
   "wd_checked": true,
   "year": 1968
+ },
+ "ik:26_heilige-preview-nacht": {
+  "genre": "Überraschungsfilm",
+  "match_log": [],
+  "orig": "Heilige-Preview-Nacht",
+  "title": "26. Heilige-Preview-Nacht",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:2_aile_arasinda": {
   "country": "TR",
@@ -3189,6 +3451,13 @@
   "wd": [],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:_kurzfilmprogramm": {
+  "genre": "Kurzfilm-Programm",
+  "title": "Kurzfilmprogramm",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ik:above_the_below_2026": {
   "country": "Großbritannien/USA",
@@ -4867,6 +5136,32 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:blue_velvet_1985": {
+  "country": "USA",
+  "director": "David Lynch",
+  "genre": "Film Noir, Mystery, Psychothriller",
+  "imdb": "tt0090756",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 120,
+  "orig": "Blue Velvet",
+  "orig_source": "Blue Velvet",
+  "orig_src": "tmdb",
+  "title": "Blue Velvet",
+  "title_en": "Blue Velvet",
+  "tmdb": 793,
+  "tmdb_checked": true,
+  "tmdb_runtime": 120,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1986
+ },
  "ik:brat-brother_1997": {
   "country": "RUS",
   "imdb": "tt0118767",
@@ -5642,6 +5937,61 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:circus_1927": {
+  "country": "USA",
+  "director": "Charles Chaplin",
+  "genre": "Komödie",
+  "imdb": "tt0018773",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": false,
+    "id": 533184,
+    "rt": 50,
+    "score": 1.67,
+    "sim": 0.83,
+    "t": "The Circus Ace",
+    "y": 1927
+   },
+   {
+    "dir": true,
+    "id": 28978,
+    "rt": 72,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Der Zirkus",
+    "y": 1928
+   },
+   {
+    "id": 343337,
+    "rt": 22,
+    "sim": 0.64,
+    "t": "Mickey's Circus",
+    "x": "Laufzeit",
+    "y": 1927
+   }
+  ],
+  "min": 72,
+  "orig": "The Circus",
+  "orig_source": "The Circus",
+  "orig_src": "tmdb",
+  "title": "Circus",
+  "title_en": "The Circus",
+  "tmdb": 28978,
+  "tmdb_checked": true,
+  "tmdb_runtime": 72,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1927
  },
  "ik:citizen_kane": {
   "country": "USA",
@@ -6752,6 +7102,44 @@
   "wd_checked": true,
   "year": 2017
  },
+ "ik:das_wunder_von_mailand": {
+  "country": "I",
+  "director": "Vittorio De Sica",
+  "genre": "Drama",
+  "imdb": "tt0043809",
+  "imdb_src": "tmdb",
+  "lang": "it",
+  "langs": [
+   "it"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 43379,
+    "rt": 97,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Das Wunder von Mailand",
+    "y": 1951
+   }
+  ],
+  "min": 100,
+  "orig": "Miracolo a Milano",
+  "orig_source": "Miracolo a Milano",
+  "orig_src": "tmdb",
+  "title": "Das Wunder von Mailand",
+  "title_en": "Miracle in Milan",
+  "tmdb": 43379,
+  "tmdb_checked": true,
+  "tmdb_runtime": 97,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "it"
+  ],
+  "wd_checked": true,
+  "year": 1950
+ },
  "ik:das_wunder_von_manhattan_1947": {
   "country": "USA",
   "director": "George Seaton",
@@ -7352,6 +7740,19 @@
   "wd_checked": true,
   "year": 1980
  },
+ "ik:der_kleine_maulwurf_1963-1975": {
+  "country": "CSSR 1963 -",
+  "director": "Zdenek Miler",
+  "genre": "Kurzfilm-Programm, Zeichentrick",
+  "match_log": [],
+  "min": 69,
+  "orig": "Der kleine Maulwurf",
+  "title": "Der kleine Maulwurf (1963-1975)",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1975
+ },
  "ik:der_kleine_prinz_2015": {
   "country": "Frankreich",
   "director": "Mark Osborne",
@@ -7711,6 +8112,32 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:der_traum_von_lieschen_mueller": {
+  "country": "BRD",
+  "director": "Helmut Käutner",
+  "genre": "Komödie",
+  "imdb": "tt0055543",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 89,
+  "orig": "Der Traum von Lieschen Müller",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Von Halbstarken bis Hippies: Der Traum von Lieschen Müller",
+  "title_en": "The Dream of Lieschen Müller",
+  "tmdb": 262193,
+  "tmdb_checked": true,
+  "tmdb_runtime": 89,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1961
  },
  "ik:der_verfuehrer_laesst_schoen_gruessen": {
   "country": "GB",
@@ -8228,6 +8655,44 @@
   "wd_checked": true,
   "year": 2013
  },
+ "ik:die_legende_von_ochi_2024": {
+  "country": "USA",
+  "director": "Isaiah Saxon",
+  "genre": "Abenteuer, Coming of Age, Fantasy",
+  "imdb": "tt8866456",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 896536,
+    "rt": 95,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Die Legende von Ochi",
+    "y": 2025
+   }
+  ],
+  "min": 96,
+  "orig": "The Legend of Ochi",
+  "orig_source": "The Legend of Ochi",
+  "orig_src": "tmdb",
+  "title": "Die Legende von Ochi",
+  "title_en": "The Legend of Ochi",
+  "tmdb": 896536,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:die_martinsklause": {
   "country": "BRD",
   "director": "Richard Häussler",
@@ -8526,6 +8991,54 @@
   "wd_checked": true,
   "year": 2022
  },
+ "ik:die_teufel": {
+  "country": "USA/Großbritannien",
+  "director": "Ken Russell",
+  "genre": "Historienfilm",
+  "imdb": "tt0066993",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "la"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 31767,
+    "rt": 112,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Die Teufel",
+    "y": 1971
+   },
+   {
+    "dir": false,
+    "id": 106046,
+    "rt": 91,
+    "score": 1.24,
+    "sim": 0.62,
+    "t": "Tod im Teufelsgrund",
+    "y": 1971
+   }
+  ],
+  "min": 111,
+  "orig": "The Devils",
+  "orig_source": "The Devils",
+  "orig_src": "tmdb",
+  "title": "Die Teufel",
+  "title_en": "The Devils",
+  "tmdb": 31767,
+  "tmdb_checked": true,
+  "tmdb_runtime": 112,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1971
+ },
  "ik:die_tigerentenbande-der_film": {
   "country": "D",
   "director": "Irina Probost",
@@ -8726,6 +9239,44 @@
   ],
   "wd_checked": true,
   "year": 1984
+ },
+ "ik:die_unglaubliche_geschichte_von_der_riesenbirne": {
+  "country": "DEN",
+  "genre": "Animation",
+  "imdb": "tt7006206",
+  "imdb_src": "tmdb",
+  "lang": "da",
+  "langs": [
+   "da",
+   "no"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 469310,
+    "rt": 80,
+    "score": 7.0,
+    "sim": 1.0,
+    "t": "Die unglaubliche Geschichte von der Riesenbirne",
+    "y": 2017
+   }
+  ],
+  "min": 79,
+  "orig": "Den utrolige historie om den kæmpestore pære",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Die unglaubliche Geschichte von der Riesenbirne",
+  "title_en": "The Incredible Story of the Giant Pear",
+  "tmdb": 469310,
+  "tmdb_checked": true,
+  "tmdb_runtime": 80,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "da"
+  ],
+  "wd_checked": true,
+  "year": 2018
  },
  "ik:die_wilde_nordsee_natur_die_sich_nicht_zaehmen_laesst": {
   "country": "Niederlande/Belgien/Großbritannien",
@@ -9914,6 +10465,99 @@
   ],
   "wd_checked": true,
   "year": 1970
+ },
+ "ik:et_der_ausserirdische": {
+  "country": "USA 1982/",
+  "director": "Steven Spielberg",
+  "genre": "Fantasy",
+  "match_log": [
+   {
+    "id": 819513,
+    "rt": 44,
+    "sim": 0.65,
+    "t": "E.T. the Extra-Terrestrial 20th Anniversary Special",
+    "x": "Laufzeit",
+    "y": 2002
+   },
+   {
+    "id": 1601578,
+    "rt": 38,
+    "sim": 0.79,
+    "t": "E.T. the Extra-Terrestrial: A Look Back",
+    "x": "Laufzeit",
+    "y": 2002
+   }
+  ],
+  "min": 114,
+  "orig": "E.T.: The Extraterrestrial",
+  "title": "E.T.: Der Außerirdische",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2002
+ },
+ "ik:eternity_2025": {
+  "country": "USA",
+  "director": "David Freyne",
+  "genre": "Komödie, Fantasy, Liebesgeschichte",
+  "imdb": "tt24950660",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1259102,
+    "rt": 114,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Eternity",
+    "y": 2025
+   },
+   {
+    "dir": false,
+    "id": 1519219,
+    "rt": 112,
+    "score": 4.33,
+    "sim": 0.67,
+    "t": "Sinatra! Eternity",
+    "y": 2025
+   },
+   {
+    "id": 1419879,
+    "rt": 5,
+    "sim": 1.0,
+    "t": "ETERNITY",
+    "x": "Laufzeit",
+    "y": 2025
+   },
+   {
+    "id": 1547306,
+    "rt": 5,
+    "sim": 0.67,
+    "t": "A Small Eternity",
+    "x": "Laufzeit",
+    "y": 2025
+   }
+  ],
+  "min": 112,
+  "orig": "Eternity",
+  "orig_source": "Eternity",
+  "orig_src": "tmdb",
+  "title": "Eternity",
+  "title_en": "Eternity",
+  "tmdb": 1259102,
+  "tmdb_checked": true,
+  "tmdb_runtime": 114,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:eternity_2026": {
   "country": "Schweiz",
@@ -12691,6 +13335,18 @@
   "v": 2,
   "year": 2024
  },
+ "ik:ich_war_19": {
+  "country": "DDR",
+  "director": "Konrad Wolf",
+  "genre": "Biografie",
+  "match_log": [],
+  "min": 121,
+  "title": "80 Jahre DEFA: Ich war neunzehn",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1967
+ },
  "ik:identitti": {
   "country": "Deutschland",
   "director": "Randa Chahoud",
@@ -14113,6 +14769,32 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:la_la_land_2017": {
+  "country": "USA",
+  "director": "Damien Chazelle",
+  "genre": "Musical",
+  "imdb": "tt3783958",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 128,
+  "orig": "La La Land",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "La La Land",
+  "title_en": "La La Land",
+  "tmdb": 313369,
+  "tmdb_checked": true,
+  "tmdb_runtime": 129,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2016
+ },
  "ik:la_petite_cuisine_de_mehdi": {
   "country": "Frankreich",
   "director": "Amine Adjina",
@@ -14419,6 +15101,44 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:lichter_der_grossstadt": {
+  "country": "USA 1928/",
+  "director": "Charles Chaplin",
+  "genre": "Tragikomödie",
+  "imdb": "tt0021749",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 901,
+    "rt": 87,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Lichter der Großstadt",
+    "y": 1931
+   }
+  ],
+  "min": 86,
+  "orig": "City Lights",
+  "orig_source": "City Lights",
+  "orig_src": "tmdb",
+  "title": "Lichter der Großstadt",
+  "title_en": "City Lights",
+  "tmdb": 901,
+  "tmdb_checked": true,
+  "tmdb_runtime": 87,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1931
+ },
  "ik:liebe_braucht_keine_ferien": {
   "country": "USA",
   "director": "Nancy Meyers",
@@ -14592,6 +15312,44 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2027
+ },
+ "ik:lost_highway": {
+  "country": "USA",
+  "director": "David Lynch",
+  "genre": "Drama, Mystery, Thriller",
+  "imdb": "tt0116922",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 638,
+    "rt": 134,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Lost Highway",
+    "y": 1997
+   }
+  ],
+  "min": 135,
+  "orig": "Lost Highway",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Lost Highway",
+  "title_en": "Lost Highway",
+  "tmdb": 638,
+  "tmdb_checked": true,
+  "tmdb_runtime": 134,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1996
  },
  "ik:lost_in_translation": {
   "country": "USA",
@@ -15373,6 +16131,44 @@
   "tmdb": 1271974,
   "tmdb_checked": true,
   "v": 2
+ },
+ "ik:moderne_zeiten": {
+  "country": "USA",
+  "director": "Charles Chaplin",
+  "genre": "Tragikomödie",
+  "imdb": "tt0027977",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 3082,
+    "rt": 87,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Moderne Zeiten",
+    "y": 1936
+   }
+  ],
+  "min": 87,
+  "orig": "Modern Times",
+  "orig_source": "Modern Times",
+  "orig_src": "tmdb",
+  "title": "Moderne Zeiten",
+  "title_en": "Modern Times",
+  "tmdb": 3082,
+  "tmdb_checked": true,
+  "tmdb_runtime": 87,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1936
  },
  "ik:momo_2025": {
   "country": "Deutschland",
@@ -16791,6 +17587,32 @@
   ],
   "wd_checked": true,
   "year": 1995
+ },
+ "ik:pappa_ante_portas": {
+  "country": "D 1990/",
+  "director": "Loriot",
+  "genre": "Komödie",
+  "imdb": "tt0102629",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 89,
+  "orig": "Pappa ante Portas",
+  "orig_source": "Loriots Pappa ante portas",
+  "orig_src": "tmdb",
+  "title": "Pappa ante portas",
+  "title_en": "Pappa ante Portas",
+  "tmdb": 4695,
+  "tmdb_checked": true,
+  "tmdb_runtime": 84,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1991
  },
  "ik:paprika_2006": {
   "country": "J",
@@ -18469,6 +19291,34 @@
   "wd_checked": true,
   "year": 1976
  },
+ "ik:sein_oder_nichtsein_1942": {
+  "country": "USA",
+  "director": "Ernst Lubitsch",
+  "genre": "Komödie, Satire",
+  "imdb": "tt0035446",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de",
+   "fr"
+  ],
+  "min": 98,
+  "orig": "To Be or Not to Be",
+  "orig_source": "To be or not to be",
+  "orig_src": "tmdb",
+  "title": "Sein oder Nichtsein",
+  "title_en": "To Be or Not to Be",
+  "tmdb": 198,
+  "tmdb_checked": true,
+  "tmdb_runtime": 99,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1942
+ },
  "ik:sentimental_value_2025": {
   "country": "Dänemark/ Deutschland/ Frankreich/ Norwegen",
   "director": "Joachim Trier",
@@ -18565,6 +19415,30 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:shaun_das_schaf_der_film": {
+  "country": "GB/F",
+  "director": "Mark Burton , Richard Starzack",
+  "genre": "Animation",
+  "imdb": "tt2872750",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 85,
+  "orig": "Shaun the Sheep Movie",
+  "orig_source": "Shaun the Sheep: The Movie",
+  "orig_src": "tmdb",
+  "title": "Shaun das Schaf: Der Film",
+  "title_en": "Shaun the Sheep Movie",
+  "tmdb": 263109,
+  "tmdb_checked": true,
+  "tmdb_runtime": 85,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2014
  },
  "ik:shaun_das_schaf_spuk_im_kuerbisfeld": {
   "country": "Großbritannien",
@@ -20693,6 +21567,33 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:twin_peaks_der_film": {
+  "country": "USA",
+  "director": "David Lynch",
+  "genre": "Drama, Horror, Mystery",
+  "imdb": "tt0105665",
+  "lang": "en",
+  "langs": [
+   "en",
+   "la"
+  ],
+  "min": 129,
+  "orig": "Twin Peaks: Fire Walk with Me",
+  "orig_source": "Twin Peaks: Fire Walk With Me",
+  "orig_src": "tmdb",
+  "title": "Twin Peaks: Der Film",
+  "title_en": "Twin Peaks: Fire Walk with Me",
+  "tmdb": 1923,
+  "tmdb_checked": true,
+  "tmdb_runtime": 135,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1992
  },
  "ik:typhoon_club": {
   "country": "Japan",
@@ -23491,6 +24392,40 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:athimanoharam": {
+  "imdb": "tt37539458",
+  "imdb_src": "tmdb",
+  "lang": "ml",
+  "langs": [
+   "ml"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1504729,
+    "rt": 180,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Athimanoharam",
+    "y": 2026
+   }
+  ],
+  "min": 180,
+  "orig": "അതിമനോഹരം",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Athimanoharam",
+  "title_en": "Athimanoharam",
+  "tmdb": 1504729,
+  "tmdb_checked": true,
+  "tmdb_runtime": 180,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ml"
+  ],
+  "wd_checked": true
+ },
  "ikt:atmos 3d avengers doomsday": {
   "imdb": "tt21357150",
   "imdb_src": "tmdb",
@@ -23720,6 +24655,14 @@
   ],
   "wd_checked": true
  },
+ "ikt:ballett im kino deutsche oper nurejew 2026": {
+  "match_log": [],
+  "title": "Ballett im Kino: Deutsche Oper: Nurejew",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ikt:becoming stickiness": {
   "match_log": [],
   "title": "Becoming Stickiness",
@@ -23849,6 +24792,13 @@
    "de"
   ],
   "wd_checked": true
+ },
+ "ikt:bts world tour arirang in jakarta live viewing": {
+  "match_log": [],
+  "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:bulakna": {
   "imdb": "tt37593786",
@@ -24298,6 +25248,32 @@
   "v": 4,
   "wd": [],
   "wd_checked": true
+ },
+ "ikt:crazy christmas": {
+  "match_log": [
+   {
+    "dir": null,
+    "id": 28535,
+    "rt": 90,
+    "score": 1.76,
+    "sim": 0.88,
+    "t": "Crazy for Christmas",
+    "y": 2005
+   },
+   {
+    "dir": null,
+    "id": 570698,
+    "rt": 85,
+    "score": 1.76,
+    "sim": 0.88,
+    "t": "One Crazy Christmas",
+    "y": 2018
+   }
+  ],
+  "title": "Crazy Christmas",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:critico critic": {
   "match_log": [
@@ -25276,6 +26252,34 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:familienweihnachten": {
+  "lang": "uk",
+  "langs": [
+   "uk"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1741037,
+    "rt": 120,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Familienweihnachten",
+    "y": 2026
+   }
+  ],
+  "min": 120,
+  "orig": "Родинне свято",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Familienweihnachten",
+  "title_en": "Family Xmas",
+  "tmdb": 1741037,
+  "tmdb_checked": true,
+  "tmdb_runtime": 120,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:feito pipa": {
   "lang": "pt",
   "langs": [
@@ -25890,6 +26894,13 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:iirandu vaanam": {
+  "match_log": [],
+  "title": "IIrandu Vaanam",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:il cattivo poeta bad poet": {
   "lang": "it",
   "langs": [
@@ -26156,6 +27167,50 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:king 2026": {
+  "imdb": "tt28228084",
+  "imdb_src": "tmdb",
+  "lang": "hi",
+  "langs": [
+   "hi"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1145110,
+    "rt": 197,
+    "score": 4.0,
+    "sim": 1.0,
+    "t": "King",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 1669639,
+    "rt": 17,
+    "score": 4.0,
+    "sim": 1.0,
+    "t": "KING",
+    "y": 2026
+   }
+  ],
+  "min": 197,
+  "orig": "किंग",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "King",
+  "title_en": "King",
+  "tmdb": 1145110,
+  "tmdb_checked": true,
+  "tmdb_runtime": 197,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "hi"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ikt:kino kaffee im kiez": {
   "title": "Kino & Kaffee im Kiez",
   "tmdb_checked": true,
@@ -26248,6 +27303,13 @@
    "fr"
   ],
   "wd_checked": true
+ },
+ "ikt:l amore kasper": {
+  "match_log": [],
+  "title": "L'amore Kasper",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
  },
  "ikt:l espece explosive too many beasts": {
   "imdb": "tt38841455",
@@ -28083,6 +29145,37 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ikt:rafadan tayfa 6 gordion": {
+  "imdb": "tt39150157",
+  "imdb_src": "tmdb",
+  "lang": "tr",
+  "langs": [
+   "tr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1234054,
+    "rt": 0,
+    "score": 3.41,
+    "sim": 0.95,
+    "t": "Rafadan Tayfa: Gordion",
+    "y": 2026
+   }
+  ],
+  "orig": "Rafadan Tayfa: Gordion",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Rafadan Tayfa 6: Gordion",
+  "title_en": "Rafadan Tayfa: Gordion",
+  "tmdb": 1234054,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
  },
  "ikt:rehearsals for a revolution": {
   "match_log": [],
