@@ -4700,6 +4700,19 @@
   "v": 4,
   "year": 2015
  },
+ "ik:berlin_friedrichstadtpalast": {
+  "country": "Bulgarien",
+  "director": "Emma Konstantinova , Georgi Toshev",
+  "genre": "Dokumentarfilm",
+  "match_log": [],
+  "min": 50,
+  "orig": "Berlin – Friedrichstadtpalast",
+  "title": "Berlin. Friedrichstadt-Palast",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:berlin_prenzlauer_berg-begegnungen_zwischen_dem_1_mai_und_dem_1_juli_1990": {
   "country": "D",
   "director": "Petra Tschörtner",
@@ -5496,6 +5509,19 @@
   "v": 4,
   "wd": [],
   "wd_checked": true,
+  "year": 2026
+ },
+ "ik:bts_world_tour_arirang_in_jakarta_live_viewing": {
+  "country": "ROK",
+  "director": "Jungjae Ha",
+  "genre": "Konzertfilm, Live-Übertragung",
+  "match_log": [],
+  "min": 195,
+  "orig": "BTS World Tour – ARIRANG in Jakarta: Live Viewing (2026)",
+  "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
   "year": 2026
  },
  "ik:butterfly-rueckkehr_nach_gran_canaria_2025": {
@@ -7042,6 +7068,42 @@
   ],
   "wd_checked": true,
   "year": 1997
+ },
+ "ik:das_neinhorn-der_film": {
+  "country": "Deutschland",
+  "director": "Marc-Uwe Kling , Johannes Weiland",
+  "genre": "Animation, Abenteuer, Kinderfilm",
+  "imdb": "tt43686286",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1619903,
+    "rt": 0,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Das Neinhorn",
+    "y": 2027
+   }
+  ],
+  "min": 72,
+  "orig": "Das Neinhorn",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Das Neinhorn",
+  "title_en": "The Unicorn That Said No",
+  "tmdb": 1619903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2027
  },
  "ik:das_radikale_ich": {
   "country": "Deutschland/Schweiz",
@@ -12735,6 +12797,14 @@
   "wd_checked": true,
   "year": 1941
  },
+ "ik:help_keep_final_girls_berlin_undead_fundraiser_shorts": {
+  "genre": "Kurzfilm-Programm, Horror, Queer Cinema",
+  "match_log": [],
+  "title": "Help Keep Final Girls Berlin Undead Fundraiser Shorts",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ik:her_private_hell_2026": {
   "country": "USA/Dänemark",
   "director": "Nicolas Winding Refn",
@@ -14607,6 +14677,44 @@
   "v": 4,
   "wd": [
    "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:kochschule_schwarz_2026": {
+  "country": "Deutschland",
+  "director": "Dani Levy",
+  "genre": "Komödie, Drama, Historienfilm",
+  "imdb": "tt39119853",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1470039,
+    "rt": 105,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Kochschule Schwarz",
+    "y": 2026
+   }
+  ],
+  "min": 105,
+  "orig": "Kochschule Schwarz",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Kochschule Schwarz",
+  "title_en": "Cookery School Schwarz",
+  "tmdb": 1470039,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
   ],
   "wd_checked": true,
   "year": 2026
@@ -18390,6 +18498,29 @@
   ],
   "wd_checked": true,
   "year": 2024
+ },
+ "ik:rafadan_tayfa_6_gordion": {
+  "country": "TR",
+  "director": "Ismail Fidan",
+  "genre": "Abenteuer, Animation, Familienfilm",
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1234054,
+    "rt": 0,
+    "score": 2.91,
+    "sim": 0.95,
+    "t": "Rafadan Tayfa: Gordion",
+    "y": 2026
+   }
+  ],
+  "min": 90,
+  "orig": "Rafadan Tayfa VI: Gordion",
+  "title": "Rafadan Tayfa 6: Gordion",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2025
  },
  "ik:ramayana_rise_of_a_legend_2026": {
   "country": "Indien",
@@ -22219,6 +22350,42 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:video_diary_of_a_lost_girl": {
+  "country": "USA",
+  "director": "Lindsay Denniberg",
+  "genre": "Komödie, Fantasy, Horror",
+  "imdb": "tt2292382",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 140165,
+    "rt": 96,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Video Diary of a Lost Girl",
+    "y": 2012
+   }
+  ],
+  "min": 96,
+  "orig": "Video Diary of a Lost Girl",
+  "orig_source": "Video-Diary of a Lost Girl",
+  "orig_src": "tmdb",
+  "title": "Video Diary of a Lost Girl",
+  "title_en": "Video Diary of a Lost Girl",
+  "tmdb": 140165,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2012
  },
  "ik:vincent_will_meer": {
   "country": "D",
