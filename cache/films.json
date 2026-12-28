@@ -3002,6 +3002,16 @@
   "wd_checked": true,
   "year": 2026
  },
+ "bd:318358": {
+  "country": "Deutschland",
+  "genre": "Konzertfilm",
+  "min": 130,
+  "title": "Die Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "bd:318360": {
   "country": "Deutschland",
   "director": "Marc-Uwe Kling",
@@ -3035,6 +3045,44 @@
   "tmdb_v": 8,
   "v": 4,
   "wd": [],
+  "wd_checked": true,
+  "year": 2027
+ },
+ "bd:318362": {
+  "country": "USA",
+  "director": "Jimmy Chin, Elizabeth Chai Vasarhelyi",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt38691481",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1603262,
+    "rt": 115,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Everest: The Other Side",
+    "y": 2026
+   }
+  ],
+  "min": 115,
+  "orig": "Everest: The Other Side",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Everest: The Other Side",
+  "title_en": "Everest: The Other Side",
+  "tmdb": 1603262,
+  "tmdb_checked": true,
+  "tmdb_runtime": 115,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
   "wd_checked": true,
   "year": 2027
  },
@@ -3197,6 +3245,33 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2026
+ },
+ "bd:318876": {
+  "lang": "ur",
+  "langs": [
+   "ur"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1887706,
+    "rt": 0,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Dar-e-Nijaat: The Movie",
+    "y": 2027
+   }
+  ],
+  "orig": "Dar-e-Nijaat: The Movie",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Dar-E-Nijaat: The Movie",
+  "title_en": "Dar-e-Nijaat: The Movie",
+  "tmdb": 1887706,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4
  },
  "bd:83869": {
   "country": "Indien",
