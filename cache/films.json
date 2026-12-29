@@ -3670,6 +3670,42 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:after_the_act": {
+  "country": "Deutschland",
+  "director": "Sarah Jayne Portelli , Ivan Malekin",
+  "genre": "Drama, Beziehungsfilm, Großstadtfilm",
+  "imdb": "tt29297421",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1450421,
+    "rt": 76,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "After the Act",
+    "y": 2025
+   }
+  ],
+  "min": 76,
+  "orig": "After the Act",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "After the Act",
+  "title_en": "After the Act",
+  "tmdb": 1450421,
+  "tmdb_checked": true,
+  "tmdb_runtime": 76,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:akira_kurosawas_traeume": {
   "country": "J/USA",
   "director": "Akira Kurosawa",
@@ -5824,6 +5860,32 @@
   "wd_checked": true,
   "year": 1954
  },
+ "ik:carrie-des_satans_juengste_tochter_19762024": {
+  "country": "USA",
+  "director": "Brian De Palma",
+  "genre": "Coming of Age, Horror, Literaturverfilmung",
+  "imdb": "tt0074285",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 94,
+  "orig": "Carrie",
+  "orig_source": "Carrie",
+  "orig_src": "tmdb",
+  "title": "Carrie - Des Satans jüngste Tochter",
+  "title_en": "Carrie",
+  "tmdb": 7340,
+  "tmdb_checked": true,
+  "tmdb_runtime": 98,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1976
+ },
  "ik:casablanca": {
   "country": "USA",
   "director": "Michael Curtiz",
@@ -6662,6 +6724,32 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:das_fenster_zum_hof": {
+  "country": "USA",
+  "director": "Alfred Hitchcock",
+  "genre": "Thriller",
+  "imdb": "tt0047396",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 112,
+  "orig": "Rear Window",
+  "orig_source": "Rear Window",
+  "orig_src": "tmdb",
+  "title": "Das Fenster zum Hof",
+  "title_en": "Rear Window",
+  "tmdb": 567,
+  "tmdb_checked": true,
+  "tmdb_runtime": 113,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1954
  },
  "ik:das_fliegende_klassenzimmer_2002": {
   "country": "Deutschland",
@@ -11214,6 +11302,33 @@
   "v": 4,
   "year": 2013
  },
+ "ik:finding_vivian_maier": {
+  "country": "USA",
+  "director": "Charlie Siskel , John Maloof",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt2714900",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 83,
+  "orig": "Finding Vivian Maier",
+  "orig_source": "Finding Vivian Maier",
+  "orig_src": "tmdb",
+  "title": "Finding Vivian Meier",
+  "title_en": "Finding Vivian Maier",
+  "tmdb": 169607,
+  "tmdb_checked": true,
+  "tmdb_runtime": 83,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en",
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2013
+ },
  "ik:first_cow": {
   "country": "USA",
   "director": "Kelly Reichardt",
@@ -11518,6 +11633,33 @@
   "wd": [],
   "wd_checked": true,
   "year": 1982
+ },
+ "ik:frauen_sind_doch_bessere_diplomaten": {
+  "country": "D",
+  "director": "Georg Jacoby",
+  "genre": "Komödie, Liebesfilm, Musikfilm",
+  "imdb": "tt0033633",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 95,
+  "orig": "Frauen sind doch bessere Diplomaten",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Frauen sind doch bessere Diplomaten",
+  "title_en": "Women Are Better Diplomats",
+  "tmdb": 264785,
+  "tmdb_checked": true,
+  "tmdb_runtime": 93,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de",
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1941
  },
  "ik:freibeuter_der_meere": {
   "country": "I/E",
@@ -12236,6 +12378,48 @@
   "v": 4,
   "wd": [
    "ja"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:gohan-drei_leben_auf_vier_pfoten": {
+  "country": "Thailand",
+  "director": "Chayanop Boonprakob , Atta Hemwadee , Baz Poonpiriya",
+  "genre": "Abenteuer, Drama, Familienfilm",
+  "imdb": "tt36958999",
+  "imdb_src": "tmdb",
+  "lang": "th",
+  "langs": [
+   "th",
+   "my",
+   "ja"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1319522,
+    "rt": 145,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Gohan – Drei Leben auf vier Pfoten",
+    "y": 2026
+   }
+  ],
+  "min": 145,
+  "orig": "โกฮัง..หัวใจโกโฮม",
+  "orig_source": "Gohan",
+  "orig_src": "tmdb",
+  "title": "Gohan - Drei Leben auf vier Pfoten",
+  "title_en": "Gohan",
+  "tmdb": 1319522,
+  "tmdb_checked": true,
+  "tmdb_runtime": 145,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ja",
+   "my",
+   "th"
   ],
   "wd_checked": true,
   "year": 2026
@@ -14255,6 +14439,45 @@
   "v": 4,
   "year": 2026
  },
+ "ik:jimpa": {
+  "country": "Australien/Niederlande/Finnland",
+  "director": "Sophie Hyde",
+  "genre": "Drama",
+  "imdb": "tt23745668",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1286491,
+    "rt": 113,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Jimpa",
+    "y": 2026
+   }
+  ],
+  "min": 123,
+  "orig": "Jimpa",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Jimpa",
+  "title_en": "Jimpa",
+  "tmdb": 1286491,
+  "tmdb_checked": true,
+  "tmdb_runtime": 113,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:jumanji_open_world_2026": {
   "country": "USA",
   "director": "Jake Kasdan",
@@ -16236,6 +16459,33 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:misty-the_erroll_garner_story": {
+  "country": "Schweiz/Frankreich/Deutschland",
+  "director": "Georges Cachot",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt32421579",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de"
+  ],
+  "min": 100,
+  "orig": "Misty - The Erroll Garner Story",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Misty: The Erroll Garner Story",
+  "title_en": "Misty - The Erroll Garner Story",
+  "tmdb": 1208294,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2024
+ },
  "ik:mit_hasan_in_gaza_": {
   "country": "Palästina/ Deutschland/ Frankreich/ Katar",
   "director": "Kamal Aljafari",
@@ -18164,6 +18414,44 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:ponyo_das_grosse_abenteuer_am_meer": {
+  "country": "Japan",
+  "director": "Hayao Miyazaki",
+  "genre": "Anime, Familienfilm, Fantasy",
+  "imdb": "tt0876563",
+  "imdb_src": "tmdb",
+  "lang": "ja",
+  "langs": [
+   "ja"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 12429,
+    "rt": 100,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Ponyo - Das große Abenteuer am Meer",
+    "y": 2008
+   }
+  ],
+  "min": 97,
+  "orig": "崖の上のポニョ",
+  "orig_source": "Gake no ue no Ponyo",
+  "orig_src": "tmdb",
+  "title": "Ponyo - Das große Abenteuer am Meer",
+  "title_en": "Ponyo",
+  "tmdb": 12429,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "ja"
+  ],
+  "wd_checked": true,
+  "year": 2008
+ },
  "ik:porte_bagage": {
   "country": "Niederlande",
   "director": "Abdelkarim El-Fassi",
@@ -19274,6 +19562,44 @@
   "wd_checked": true,
   "year": 2017
  },
+ "ik:satanstango": {
+  "country": "H/CH/D 1991-",
+  "director": "Bela Tarr",
+  "genre": "Drama",
+  "imdb": "tt0111341",
+  "imdb_src": "tmdb",
+  "lang": "hu",
+  "langs": [
+   "hu"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 31414,
+    "rt": 432,
+    "score": 7.0,
+    "sim": 1.0,
+    "t": "Satanstanz",
+    "y": 1994
+   }
+  ],
+  "min": 450,
+  "orig": "Sátántangó",
+  "orig_source": "Satantango",
+  "orig_src": "tmdb",
+  "title": "Satanstango",
+  "title_en": "Satantango",
+  "tmdb": 31414,
+  "tmdb_checked": true,
+  "tmdb_runtime": 432,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "hu"
+  ],
+  "wd_checked": true,
+  "year": 1993
+ },
  "ik:sayyareye_dozdide_shodeye_man-my_stolen_planet": {
   "country": "Deutschland/Iran",
   "director": "Farahnaz Sharifi",
@@ -20040,6 +20366,44 @@
   "wd_checked": true,
   "year": 1986
  },
+ "ik:solo_sunny": {
+  "country": "DDR",
+  "director": "Konrad Wolf",
+  "genre": "Drama, Musikfilm",
+  "imdb": "tt0079924",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1906,
+    "rt": 105,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Solo Sunny",
+    "y": 1980
+   }
+  ],
+  "min": 104,
+  "orig": "Solo Sunny",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Solo Sunny",
+  "title_en": "Solo Sunny",
+  "tmdb": 1906,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1979
+ },
  "ik:sometimes_happy_sometimes_sad_in_guten_wie_in_schweren_tagen": {
   "country": "IND",
   "director": "Karan Johar",
@@ -20740,6 +21104,63 @@
   ],
   "wd_checked": true,
   "year": 1971
+ },
+ "ik:the_fence_2025": {
+  "country": "Frankreich",
+  "director": "Claire Denis",
+  "genre": "Drama, Theateradaption",
+  "imdb": "tt33837526",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "en",
+   "yo"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1254800,
+    "rt": 107,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "The Fence",
+    "y": 2026
+   },
+   {
+    "id": 1541435,
+    "rt": 12,
+    "sim": 0.95,
+    "t": "The Fencer",
+    "x": "Laufzeit",
+    "y": 2025
+   },
+   {
+    "id": 1517994,
+    "rt": 8,
+    "sim": 1.0,
+    "t": "The Fence",
+    "x": "Laufzeit",
+    "y": 2026
+   }
+  ],
+  "min": 109,
+  "orig": "Le Cri des gardes",
+  "orig_source": "Le cri des gardes",
+  "orig_src": "tmdb",
+  "title": "The Fence",
+  "title_en": "The Fence",
+  "tmdb": 1254800,
+  "tmdb_checked": true,
+  "tmdb_runtime": 107,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en",
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2025
  },
  "ik:the_furious_2025": {
   "country": "Hongkong/China",
@@ -24982,6 +25403,12 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:berliner philharmoniker live silvesterkonzert 2026 27": {
+  "title": "Berliner Philharmoniker live: Silvesterkonzert 2026-27",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:blood money 2026": {
   "lang": "en",
   "langs": [
@@ -25303,6 +25730,43 @@
   "title": "Checkout",
   "tmdb": 1509006,
   "tmdb_checked": true
+ },
+ "ikt:chronovisor": {
+  "imdb": "tt39196981",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de",
+   "it",
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1599181,
+    "rt": 100,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Chronovisor",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "Chronovisor",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Chronovisor",
+  "title_en": "Chronovisor",
+  "tmdb": 1599181,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
  },
  "ikt:colors of white rock": {
   "imdb": "tt14056540",
@@ -26432,6 +26896,40 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:everest the other side": {
+  "imdb": "tt38691481",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1603262,
+    "rt": 115,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Everest: The Other Side",
+    "y": 2026
+   }
+  ],
+  "min": 115,
+  "orig": "Everest: The Other Side",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Everest: The Other Side",
+  "title_en": "Everest: The Other Side",
+  "tmdb": 1603262,
+  "tmdb_checked": true,
+  "tmdb_runtime": 115,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:everything that s wrong with you": {
   "match_log": [],
   "title": "Everything That's Wrong With You",
@@ -27232,6 +27730,68 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:ink 2026": {
+  "imdb": "tt37967547",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1532610,
+    "rt": 116,
+    "score": 4.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 1638422,
+    "rt": 0,
+    "score": 3.2,
+    "sim": 0.6,
+    "t": "Red Ink",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 1479571,
+    "rt": 17,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2025
+   },
+   {
+    "dir": null,
+    "id": 1569957,
+    "rt": 3,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2025
+   }
+  ],
+  "min": 116,
+  "orig": "INK",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Ink",
+  "title_en": "INK",
+  "tmdb": 1532610,
+  "tmdb_checked": true,
+  "tmdb_runtime": 116,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ikt:jawbreaker a film about anti cimex": {
   "match_log": [],
   "title": "Jawbreaker: A Film About Anti Cimex",
@@ -27305,6 +27865,38 @@
   "wd": [
    "de"
   ],
+  "wd_checked": true
+ },
+ "ikt:john lilly and the earth coincidence control office": {
+  "imdb": "tt35532467",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1220334,
+    "rt": 89,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "John Lilly and the Earth Coincidence Control Office",
+    "y": 2026
+   }
+  ],
+  "min": 89,
+  "orig": "John Lilly and the Earth Coincidence Control Office",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "John Lilly and the Earth Coincidence Control Office",
+  "title_en": "John Lilly and the Earth Coincidence Control Office",
+  "tmdb": 1220334,
+  "tmdb_checked": true,
+  "tmdb_runtime": 89,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
   "wd_checked": true
  },
  "ikt:jonathan 1969": {
@@ -27917,6 +28509,40 @@
   ],
   "wd_checked": true
  },
+ "ikt:maddie s secret": {
+  "imdb": "tt37675037",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1517868,
+    "rt": 100,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Maddie's Secret",
+    "y": 2026
+   }
+  ],
+  "min": 100,
+  "orig": "Maddie's Secret",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Maddie's Secret",
+  "title_en": "Maddie's Secret",
+  "tmdb": 1517868,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:mala bestia bad beast": {
   "imdb": "tt37601810",
   "imdb_src": "tmdb",
@@ -28019,6 +28645,38 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2025
+ },
+ "ikt:meet bradley harrison picklesimer": {
+  "imdb": "tt0416974",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 999047,
+    "rt": 32,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Meet ... Bradley Harrison Picklesimer",
+    "y": 1988
+   }
+  ],
+  "min": 32,
+  "orig": "Meet ... Bradley Harrison Picklesimer",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Meet Bradley Harrison Picklesimer",
+  "title_en": "Meet ... Bradley Harrison Picklesimer",
+  "tmdb": 999047,
+  "tmdb_checked": true,
+  "tmdb_runtime": 32,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
  },
  "ikt:mein frau unsere schwiegertochter und ich": {
   "match_log": [],
@@ -28309,6 +28967,44 @@
   "title": "National Theatre London: Giant - The Play",
   "tmdb_checked": true,
   "year": 2026
+ },
+ "ikt:next life 2025": {
+  "imdb": "tt37529932",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "zh",
+   "bo"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1493001,
+    "rt": 75,
+    "score": 5.0,
+    "sim": 1.0,
+    "t": "Next Life",
+    "y": 2025
+   }
+  ],
+  "min": 75,
+  "orig": "Next Life",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Next Life",
+  "title_en": "Next Life",
+  "tmdb": 1493001,
+  "tmdb_checked": true,
+  "tmdb_runtime": 75,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "bo",
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2025
  },
  "ikt:nino 2025": {
   "lang": "fr",
@@ -29238,6 +29934,41 @@
   ],
   "wd_checked": true
  },
+ "ikt:preview das debut": {
+  "imdb": "tt0163745",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "tl"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 38135,
+    "rt": 88,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Das Debüt",
+    "y": 2000
+   }
+  ],
+  "min": 88,
+  "orig": "The Debut",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Das Debüt",
+  "title_en": "The Debut",
+  "tmdb": 38135,
+  "tmdb_checked": true,
+  "tmdb_runtime": 88,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:preview das neinhorn der film": {
   "imdb": "tt43686286",
   "imdb_src": "tmdb",
@@ -29297,12 +30028,144 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:preview everest the other side": {
+  "imdb": "tt38691481",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1603262,
+    "rt": 115,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Everest: The Other Side",
+    "y": 2026
+   }
+  ],
+  "min": 115,
+  "orig": "Everest: The Other Side",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Everest: The Other Side",
+  "title_en": "Everest: The Other Side",
+  "tmdb": 1603262,
+  "tmdb_checked": true,
+  "tmdb_runtime": 115,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "ikt:preview ink 2026": {
+  "imdb": "tt37967547",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1532610,
+    "rt": 116,
+    "score": 4.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 1638422,
+    "rt": 0,
+    "score": 3.2,
+    "sim": 0.6,
+    "t": "Red Ink",
+    "y": 2026
+   },
+   {
+    "dir": null,
+    "id": 1479571,
+    "rt": 17,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2025
+   },
+   {
+    "dir": null,
+    "id": 1569957,
+    "rt": 3,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2025
+   }
+  ],
+  "min": 116,
+  "orig": "INK",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Ink",
+  "title_en": "INK",
+  "tmdb": 1532610,
+  "tmdb_checked": true,
+  "tmdb_runtime": 116,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ikt:preview mein frau unsere schwiegertochter und ich": {
   "match_log": [],
   "title": "Preview: Mein Frau, unsere Schwiegertochter und ich",
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ikt:preview werwulf": {
+  "imdb": "tt35514120",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "gd",
+   "la"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1421903,
+    "rt": 121,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Werwulf",
+    "y": 2026
+   }
+  ],
+  "min": 121,
+  "orig": "Werwulf",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Werwulf",
+  "title_en": "Werwulf",
+  "tmdb": 1421903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
  },
  "ikt:preview wo men bu shi mo sheng ren": {
   "match_log": [],
@@ -29718,6 +30581,41 @@
   "v": 4,
   "wd": [
    "uk"
+  ],
+  "wd_checked": true
+ },
+ "ikt:salut les cubains": {
+  "imdb": "tt0057466",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 144599,
+    "rt": 30,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Salut les Cubains",
+    "y": 1963
+   }
+  ],
+  "min": 30,
+  "orig": "Salut les Cubains",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Salut les cubains",
+  "title_en": "Hello Cubans",
+  "tmdb": 144599,
+  "tmdb_checked": true,
+  "tmdb_runtime": 30,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
   ],
   "wd_checked": true
  },
@@ -30270,6 +31168,49 @@
   ],
   "wd_checked": true
  },
+ "ikt:the choral": {
+  "imdb": "tt31851518",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1262815,
+    "rt": 113,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "The Choral",
+    "y": 2025
+   },
+   {
+    "dir": null,
+    "id": 1737059,
+    "rt": 33,
+    "score": 3.5,
+    "sim": 1.0,
+    "t": "The Choral",
+    "y": 2025
+   }
+  ],
+  "min": 113,
+  "orig": "The Choral",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "The Choral",
+  "title_en": "The Choral",
+  "tmdb": 1262815,
+  "tmdb_checked": true,
+  "tmdb_runtime": 113,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:the day my god died": {
   "imdb": "tt0376559",
   "imdb_src": "tmdb",
@@ -30588,6 +31529,14 @@
    "ru"
   ],
   "wd_checked": true
+ },
+ "ikt:ulysse 1982": {
+  "match_log": [],
+  "title": "Ulysse",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1982
  },
  "ikt:ulysse 2026": {
   "imdb": "tt42007282",
@@ -30930,6 +31879,75 @@
   "tmdb_runtime": 0,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ikt:werwulf": {
+  "imdb": "tt35514120",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "gd",
+   "la"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1421903,
+    "rt": 121,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Werwulf",
+    "y": 2026
+   }
+  ],
+  "min": 121,
+  "orig": "Werwulf",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Werwulf",
+  "title_en": "Werwulf",
+  "tmdb": 1421903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "ikt:what can t be mentioned": {
+  "imdb": "tt43694807",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1528717,
+    "rt": 62,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "What Can't Be Mentioned",
+    "y": 2026
+   }
+  ],
+  "min": 62,
+  "orig": "What Can't Be Mentioned",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "What Can't Be Mentioned",
+  "title_en": "What Can't Be Mentioned",
+  "tmdb": 1528717,
+  "tmdb_checked": true,
+  "tmdb_runtime": 62,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
  },
  "ikt:when i get out": {
   "match_log": [],
