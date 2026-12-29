@@ -98,6 +98,48 @@
   "v": 2,
   "year": 2026
  },
+ "bd:227028": {
+  "country": "Deutschland, Irland",
+  "director": "Toby Genkel",
+  "genre": "Animation",
+  "imdb": "tt3411432",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "nl",
+   "de",
+   "pt",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 326215,
+    "rt": 85,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Ooops! Die Arche ist weg...",
+    "y": 2015
+   }
+  ],
+  "min": 87,
+  "orig": "Ooops! Noah Is Gone...",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Ooops! Die Arche ist weg...",
+  "title_en": "Ooops! Noah Is Gone...",
+  "tmdb": 326215,
+  "tmdb_checked": true,
+  "tmdb_runtime": 85,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2015
+ },
  "bd:263648": {
   "country": "Deutschland",
   "director": "Regina Welker, Nina Wels",
@@ -3093,6 +3135,46 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "bd:318454": {
+  "country": "Vereinigtes Königreich, USA",
+  "director": "Robert Eggers",
+  "genre": "Horror",
+  "imdb": "tt35514120",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "gd",
+   "la"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1421903,
+    "rt": 121,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Werwulf",
+    "y": 2026
+   }
+  ],
+  "min": 120,
+  "orig": "Werwulf",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Werwulf",
+  "title_en": "Werwulf",
+  "tmdb": 1421903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2027
+ },
  "bd:318503": {
   "country": "Indien",
   "director": "Jithin K. Jose",
@@ -3246,6 +3328,13 @@
   "v": 4,
   "year": 2026
  },
+ "bd:318845": {
+  "match_log": [],
+  "title": "Irandu Vaanam",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "bd:318876": {
   "lang": "ur",
   "langs": [
@@ -3270,6 +3359,17 @@
   "tmdb": 1887706,
   "tmdb_checked": true,
   "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "bd:318903": {
+  "country": "Indien",
+  "director": "C. Prem Kumar",
+  "genre": "Psychothriller",
+  "match_log": [],
+  "min": 160,
+  "title": "Asareeri",
+  "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
  },
@@ -3872,6 +3972,47 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2025
+ },
+ "ik:amadeus": {
+  "country": "USA",
+  "director": "Milos Forman",
+  "genre": "Biografie, Drama",
+  "imdb": "tt0086879",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "it",
+   "la",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 279,
+    "rt": 160,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Amadeus",
+    "y": 1984
+   }
+  ],
+  "min": 160,
+  "orig": "Amadeus",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Amadeus",
+  "title_en": "Amadeus",
+  "tmdb": 279,
+  "tmdb_checked": true,
+  "tmdb_runtime": 160,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1983
  },
  "ik:amelie_rennt_2017": {
   "country": "Deutschland/Italien",
@@ -5095,6 +5236,44 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2026
+ },
+ "ik:bis_dass_der_tod_euch_scheidet": {
+  "country": "DDR",
+  "director": "Heiner Carow",
+  "genre": "Drama, Liebesfilm",
+  "imdb": "tt0078866",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 280665,
+    "rt": 96,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Bis daß der Tod euch scheidet",
+    "y": 1979
+   }
+  ],
+  "min": 100,
+  "orig": "Bis daß der Tod euch scheidet",
+  "orig_source": "Bis daß der Tod euch scheidet",
+  "orig_src": "tmdb",
+  "title": "Bis dass der Tod euch scheidet",
+  "title_en": "Until Death Do Us Part",
+  "tmdb": 280665,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1978
  },
  "ik:blauwale-die_rueckkehr_der_giganten": {
   "director": "Hugh Pearson",
@@ -7327,6 +7506,44 @@
   "wd_checked": true,
   "year": 2017
  },
+ "ik:das_versteck": {
+  "country": "DDR",
+  "director": "Frank Beyer",
+  "genre": "Liebesfilm",
+  "imdb": "tt0076876",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 286391,
+    "rt": 95,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Das Versteck",
+    "y": 1978
+   }
+  ],
+  "min": 98,
+  "orig": "Das Versteck",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Das Versteck",
+  "title_en": "Das Versteck",
+  "tmdb": 286391,
+  "tmdb_checked": true,
+  "tmdb_runtime": 95,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1977
+ },
  "ik:das_wunder_von_mailand": {
   "country": "I",
   "director": "Vittorio De Sica",
@@ -7598,6 +7815,44 @@
   "wd_checked": true,
   "year": 1930
  },
+ "ik:der_dritte_1971": {
+  "country": "DDR",
+  "director": "Egon Günther",
+  "genre": "Drama",
+  "imdb": "tt0068508",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 2219,
+    "rt": 107,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Der Dritte",
+    "y": 1972
+   }
+  ],
+  "min": 111,
+  "orig": "Der Dritte",
+  "orig_source": "Der Dritte",
+  "orig_src": "tmdb",
+  "title": "Der Dritte",
+  "title_en": "Her Third",
+  "tmdb": 2219,
+  "tmdb_checked": true,
+  "tmdb_runtime": 107,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1971
+ },
  "ik:der_festlaender": {
   "country": "Großbritannien",
   "director": "Louis Paxton",
@@ -7635,6 +7890,44 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:der_feuerwehrball": {
+  "country": "CSSR/I",
+  "director": "Milos Forman",
+  "genre": "Komödie",
+  "imdb": "tt0061781",
+  "imdb_src": "tmdb",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 38442,
+    "rt": 73,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Der Feuerwehrball",
+    "y": 1967
+   }
+  ],
+  "min": 75,
+  "orig": "Hoří, má panenko",
+  "orig_source": "Hori, ma pananko",
+  "orig_src": "tmdb",
+  "title": "Der Feuerwehrball",
+  "title_en": "The Firemen's Ball",
+  "tmdb": 38442,
+  "tmdb_checked": true,
+  "tmdb_runtime": 73,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1967
  },
  "ik:der_frechste_troll_der_welt_2026": {
   "country": "Dänemark",
@@ -8059,6 +8352,42 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:der_mann_mit_der_kamera": {
+  "country": "UdSSR",
+  "director": "Dziga Vertov",
+  "genre": "Experimentalfilm",
+  "imdb": "tt0019760",
+  "imdb_src": "tmdb",
+  "lang": "ru",
+  "langs": [
+   "ru"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 26317,
+    "rt": 68,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Der Mann mit der Kamera",
+    "y": 1929
+   }
+  ],
+  "min": 92,
+  "orig": "Человек с киноаппаратом",
+  "orig_source": "Tschelowek s kinoapparatom",
+  "orig_src": "tmdb",
+  "title": "Der Mann mit der Kamera",
+  "title_en": "Man with a Movie Camera",
+  "tmdb": 26317,
+  "tmdb_checked": true,
+  "tmdb_runtime": 68,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 1929
+ },
  "ik:der_mieter_1926": {
   "country": "Großbritannien",
   "director": "Alfred Hitchcock",
@@ -8261,6 +8590,44 @@
   "wd_checked": true,
   "year": 2014
  },
+ "ik:der_schwarze_peter": {
+  "country": "CSSR",
+  "director": "Milos Forman",
+  "genre": "Jugendfilm",
+  "imdb": "tt0056919",
+  "imdb_src": "tmdb",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 46982,
+    "rt": 89,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Der schwarze Peter",
+    "y": 1964
+   }
+  ],
+  "min": 89,
+  "orig": "Černý Petr",
+  "orig_source": "Cerny Petr",
+  "orig_src": "tmdb",
+  "title": "Der schwarze Peter",
+  "title_en": "Black Peter",
+  "tmdb": 46982,
+  "tmdb_checked": true,
+  "tmdb_runtime": 89,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1963
+ },
  "ik:der_schweigende_stern": {
   "country": "DDR/PL",
   "director": "Kurt Maetzig",
@@ -8337,6 +8704,70 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:der_tangospieler": {
+  "country": "D/CH",
+  "director": "Roland Gräf",
+  "genre": "Literaturverfilmung",
+  "imdb": "tt0100742",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 177946,
+    "rt": 96,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Der Tangospieler",
+    "y": 1991
+   }
+  ],
+  "min": 96,
+  "orig": "Der Tangospieler",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Der Tangospieler",
+  "title_en": "The Tango Player",
+  "tmdb": 177946,
+  "tmdb_checked": true,
+  "tmdb_runtime": 96,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1990
+ },
+ "ik:der_tod_kommt_zweimal": {
+  "country": "USA",
+  "director": "Brian de Palma",
+  "genre": "Thriller",
+  "imdb": "tt0086984",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 113,
+  "orig": "Body Double",
+  "orig_source": "Body Double",
+  "orig_src": "tmdb",
+  "title": "Der Tod kommt zweimal",
+  "title_en": "Body Double",
+  "tmdb": 11507,
+  "tmdb_checked": true,
+  "tmdb_runtime": 114,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1984
  },
  "ik:der_traum_von_lieschen_mueller": {
   "country": "BRD",
@@ -8478,6 +8909,46 @@
   ],
   "wd_checked": true,
   "year": 1939
+ },
+ "ik:diamanten_der_nacht": {
+  "country": "CSSR",
+  "director": "Jan Nemec",
+  "genre": "Drama",
+  "imdb": "tt0058001",
+  "imdb_src": "tmdb",
+  "lang": "cs",
+  "langs": [
+   "cs",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 100589,
+    "rt": 67,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Diamanten der Nacht",
+    "y": 1964
+   }
+  ],
+  "min": 67,
+  "orig": "Démanty noci",
+  "orig_source": "Demanty noci",
+  "orig_src": "tmdb",
+  "title": "Diamanten der Nacht",
+  "title_en": "Diamonds of the Night",
+  "tmdb": 100589,
+  "tmdb_checked": true,
+  "tmdb_runtime": 67,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs",
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1964
  },
  "ik:diamanti_2025": {
   "country": "Italien",
@@ -8918,6 +9389,44 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:die_leiden_des_jungen_werthers": {
+  "country": "DDR",
+  "director": "Egon Günther",
+  "genre": "Drama, Jugendfilm, Liebesfilm",
+  "imdb": "tt0074786",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 244003,
+    "rt": 105,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Die Leiden des jungen Werthers",
+    "y": 1976
+   }
+  ],
+  "min": 106,
+  "orig": "Die Leiden des jungen Werthers",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Die Leiden des jungen Werthers",
+  "title_en": "The Sorrows of Young Werther",
+  "tmdb": 244003,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1975
+ },
  "ik:die_martinsklause": {
   "country": "BRD",
   "director": "Richard Häussler",
@@ -9188,6 +9697,19 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:die_schluessel_1972": {
+  "country": "DDR",
+  "director": "Egon Günther",
+  "genre": "Drama",
+  "match_log": [],
+  "min": 94,
+  "orig": "Die Schlüssel",
+  "title": "Die Schlüssel",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1972
  },
  "ik:die_schule_der_magischen_tiere_ii": {
   "country": "Deutschland",
@@ -10510,6 +11032,44 @@
   "wd_checked": true,
   "year": 1948
  },
+ "ik:einer_flog_ueber_das_kuckucksnest": {
+  "country": "USA",
+  "director": "Milos Forman",
+  "genre": "Drama, Literaturverfilmung",
+  "imdb": "tt0073486",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 510,
+    "rt": 135,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Einer flog über das Kuckucksnest",
+    "y": 1975
+   }
+  ],
+  "min": 134,
+  "orig": "One Flew Over the Cuckoo's Nest",
+  "orig_source": "One Flew Over The Cuckoo's Nest",
+  "orig_src": "tmdb",
+  "title": "Einer flog über das Kuckucksnest",
+  "title_en": "One Flew Over the Cuckoo's Nest",
+  "tmdb": 510,
+  "tmdb_checked": true,
+  "tmdb_runtime": 135,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1975
+ },
  "ik:eiserne_wildnis-heart_of_the_beast_2026": {
   "country": "USA",
   "director": "David Ayer",
@@ -10611,6 +11171,52 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:erbarmungslos": {
+  "country": "USA",
+  "director": "Clint Eastwood",
+  "genre": "Western",
+  "imdb": "tt0105695",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 33,
+    "rt": 130,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Erbarmungslos",
+    "y": 1992
+   },
+   {
+    "id": 207837,
+    "rt": 91,
+    "sim": 0.6,
+    "t": "Delta Heat - Erbarmungslose Jagd",
+    "x": "Laufzeit",
+    "y": 1992
+   }
+  ],
+  "min": 130,
+  "orig": "Unforgiven",
+  "orig_source": "Unforgiven (1992)",
+  "orig_src": "tmdb",
+  "title": "Erbarmungslos",
+  "title_en": "Unforgiven",
+  "tmdb": 33,
+  "tmdb_checked": true,
+  "tmdb_runtime": 130,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1992
  },
  "ik:ernest_celestine_die_reise_ins_land_der_musik": {
   "country": "Frankreich/Luxemburg",
@@ -11161,6 +11767,33 @@
   "wd_checked": true,
   "year": 1926
  },
+ "ik:felix-ein_hase_auf_weltreise": {
+  "country": "D",
+  "director": "Giuseppe Lagana",
+  "genre": "Zeichentrick",
+  "imdb": "tt0444629",
+  "lang": "de",
+  "langs": [
+   "de",
+   "it"
+  ],
+  "min": 80,
+  "orig": "Felix - Ein Hase auf Weltreise",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Felix - Ein Hase auf Weltreise",
+  "title_en": "Felix: All Around the World",
+  "tmdb": 172625,
+  "tmdb_checked": true,
+  "tmdb_runtime": 81,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 2004
+ },
  "ik:femme_beats": {
   "genre": "Musik-Lasershow",
   "match_log": [],
@@ -11229,6 +11862,44 @@
   ],
   "wd_checked": true,
   "year": 2019
+ },
+ "ik:film/1742172": {
+  "country": "CSSR",
+  "director": "Milos Forman",
+  "genre": "Liebesfilm",
+  "imdb": "tt0059415",
+  "imdb_src": "tmdb",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 39387,
+    "rt": 81,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Die Liebe einer Blondine",
+    "y": 1965
+   }
+  ],
+  "min": 83,
+  "orig": "Lásky jedné plavovlásky",
+  "orig_source": "Lasky jedne plavovlasky",
+  "orig_src": "tmdb",
+  "title": "Die Liebe einer Blondine",
+  "title_en": "Loves of a Blonde",
+  "tmdb": 39387,
+  "tmdb_checked": true,
+  "tmdb_runtime": 81,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1965
  },
  "ik:film/2138809": {
   "country": "SN",
@@ -12720,6 +13391,32 @@
   "wd_checked": true,
   "year": 2018
  },
+ "ik:hair_1977": {
+  "country": "USA",
+  "director": "Milos Forman",
+  "genre": "Musikfilm",
+  "imdb": "tt0079261",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 121,
+  "orig": "Hair",
+  "orig_source": "Hair",
+  "orig_src": "tmdb",
+  "title": "Hair",
+  "title_en": "Hair",
+  "tmdb": 10654,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1979
+ },
  "ik:halt_auf_freier_strecke": {
   "country": "D/F",
   "director": "Andreas Dresen",
@@ -13412,6 +14109,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:hostess": {
+  "country": "DDR",
+  "director": "Rolf Römer",
+  "genre": "Drama, Liebesfilm",
+  "imdb": "tt0074645",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 2209,
+    "rt": 98,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Hostess",
+    "y": 1976
+   }
+  ],
+  "min": 98,
+  "orig": "Hostess",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Hostess",
+  "title_en": "Bird Waking Weather",
+  "tmdb": 2209,
+  "tmdb_checked": true,
+  "tmdb_runtime": 98,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1976
+ },
  "ik:how_to_rob_a_bank_2026": {
   "country": "USA",
   "director": "David Leitch",
@@ -14084,6 +14819,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:is_was_doc": {
+  "country": "USA",
+  "director": "Peter Bogdanovich",
+  "genre": "Komödie",
+  "imdb": "tt0069495",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 6949,
+    "rt": 94,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Is' was, Doc",
+    "y": 1972
+   }
+  ],
+  "min": 94,
+  "orig": "What's Up, Doc?",
+  "orig_source": "What's Up, Doc?",
+  "orig_src": "tmdb",
+  "title": "Is' was, Doc?",
+  "title_en": "What's Up, Doc?",
+  "tmdb": 6949,
+  "tmdb_checked": true,
+  "tmdb_runtime": 94,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1971
+ },
  "ik:ist_das_leben_nicht_schoen": {
   "country": "USA",
   "director": "Frank Capra",
@@ -14658,6 +15431,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:karla_1966": {
+  "country": "DDR 1965/",
+  "director": "Hermann Zschoche",
+  "genre": "Drama",
+  "imdb": "tt0059349",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 276944,
+    "rt": 134,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Karla",
+    "y": 1965
+   }
+  ],
+  "min": 128,
+  "orig": "Karla",
+  "orig_source": "Karla",
+  "orig_src": "tmdb",
+  "title": "Karla",
+  "title_en": "Carla",
+  "tmdb": 276944,
+  "tmdb_checked": true,
+  "tmdb_runtime": 134,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1966
+ },
  "ik:karla_2025": {
   "country": "Deutschland",
   "director": "Christina Tournatzés",
@@ -14893,6 +15704,44 @@
   "wd": [],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:kind_ich_freu_mich_auf_dein_kommen_1933": {
+  "country": "Deutsches Reich",
+  "director": "Kurt Gerron , Hans Steinhoff , Erich von Neusser",
+  "genre": "Liebesfilm",
+  "imdb": "tt0024215",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 386424,
+    "rt": 79,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Kind, ich freu' mich auf Dein Kommen",
+    "y": 1933
+   }
+  ],
+  "min": 74,
+  "orig": "Kind, ich freu' mich auf Dein Kommen",
+  "orig_source": "Kind, ich freu mich auf Dein Kommen",
+  "orig_src": "tmdb",
+  "title": "Kind, ich freu mich auf Dein Kommen",
+  "title_en": "Child, I'm Happy on Your Coming",
+  "tmdb": 386424,
+  "tmdb_checked": true,
+  "tmdb_runtime": 79,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1933
  },
  "ik:kinoktopus_zootrop": {
   "genre": "Vortrag mit Filmbeispielen",
@@ -15313,6 +16162,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:larry_flynt_die_nackte_wahrheit": {
+  "country": "USA",
+  "director": "Milos Forman",
+  "genre": "Biografie",
+  "imdb": "tt0117318",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1630,
+    "rt": 130,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Larry Flynt - Die nackte Wahrheit",
+    "y": 1996
+   }
+  ],
+  "min": 130,
+  "orig": "The People vs. Larry Flynt",
+  "orig_source": "The People vs. Larry Flynt",
+  "orig_src": "tmdb",
+  "title": "Larry Flynt - Die nackte Wahrheit",
+  "title_en": "The People vs. Larry Flynt",
+  "tmdb": 1630,
+  "tmdb_checked": true,
+  "tmdb_runtime": 130,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1996
+ },
  "ik:le_citta_di_pianura-one_last_for_the_road": {
   "country": "Italien/Deutschland",
   "director": "Francesco Sossai",
@@ -15430,6 +16317,19 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 2026
+ },
+ "ik:lerchen_am_faden": {
+  "country": "CSSR",
+  "director": "Jirí Menzel",
+  "genre": "Tragikomödie",
+  "match_log": [],
+  "min": 93,
+  "orig": "Skrivanci na niti",
+  "title": "Lerchen am Faden",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1969
  },
  "ik:les_miserables": {
   "country": "Frankreich",
@@ -15591,6 +16491,46 @@
   ],
   "wd_checked": true,
   "year": 2006
+ },
+ "ik:liebe_nach_fahrplan": {
+  "country": "CSSR",
+  "director": "Jirí Menzel",
+  "genre": "Komödie",
+  "imdb": "tt0060802",
+  "imdb_src": "tmdb",
+  "lang": "cs",
+  "langs": [
+   "cs",
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 789,
+    "rt": 93,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Liebe nach Fahrplan",
+    "y": 1966
+   }
+  ],
+  "min": 92,
+  "orig": "Ostře sledované vlaky",
+  "orig_source": "Ostre sledovane vlaky",
+  "orig_src": "tmdb",
+  "title": "Liebe nach Fahrplan",
+  "title_en": "Closely Watched Trains",
+  "tmdb": 789,
+  "tmdb_checked": true,
+  "tmdb_runtime": 93,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs",
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1966
  },
  "ik:lieblingsmenschen": {
   "country": "Deutschland",
@@ -15798,6 +16738,44 @@
   ],
   "wd_checked": true,
   "year": 2003
+ },
+ "ik:lotte_in_weimar": {
+  "country": "DDR",
+  "director": "Egon Günther",
+  "genre": "Biografie",
+  "imdb": "tt0071774",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 198527,
+    "rt": 125,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Lotte in Weimar",
+    "y": 1975
+   }
+  ],
+  "min": 124,
+  "orig": "Lotte in Weimar",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Lotte in Weimar",
+  "title_en": "Lotte in Weimar",
+  "tmdb": 198527,
+  "tmdb_checked": true,
+  "tmdb_runtime": 125,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1974
  },
  "ik:lovebox_2025": {
   "country": "Deutschland",
@@ -16014,6 +16992,32 @@
   "wd": [],
   "wd_checked": true,
   "year": 2006
+ },
+ "ik:marketa_lazarova": {
+  "country": "Tschechoslowakei",
+  "director": "František Vláčil",
+  "genre": "Action, Drama, Historienfilm",
+  "imdb": "tt0063278",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "min": 165,
+  "orig": "Marketa Lazarová",
+  "orig_source": "Marketa Lazarova",
+  "orig_src": "tmdb",
+  "title": "Marketa Lazarová",
+  "title_en": "Marketa Lazarová",
+  "tmdb": 25904,
+  "tmdb_checked": true,
+  "tmdb_runtime": 166,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1967
  },
  "ik:marlene_1999": {
   "country": "D",
@@ -16346,6 +17350,52 @@
   ],
   "wd_checked": true,
   "year": 1926
+ },
+ "ik:michael_2026": {
+  "country": "USA",
+  "director": "Antoine Fuqua",
+  "genre": "Biografie, Drama, Musikfilm",
+  "imdb": "tt11378946",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 936075,
+    "rt": 128,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Michael",
+    "y": 2026
+   },
+   {
+    "id": 1746767,
+    "rt": 15,
+    "sim": 0.67,
+    "t": "Michael Crunch",
+    "x": "Laufzeit",
+    "y": 2026
+   }
+  ],
+  "min": 130,
+  "orig": "Michael",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Michael",
+  "title_en": "Michael",
+  "tmdb": 936075,
+  "tmdb_checked": true,
+  "tmdb_runtime": 128,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:minions": {
   "country": "USA",
@@ -16920,6 +17970,45 @@
   "tmdb_checked": true,
   "v": 2,
   "year": 2014
+ },
+ "ik:mulholland_drive-strasse_der_finsternis": {
+  "country": "USA",
+  "director": "David Lynch",
+  "genre": "Mystery, Film Noir, Film übers Filmemachen",
+  "imdb": "tt0166924",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "es"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1018,
+    "rt": 147,
+    "score": 9.83,
+    "sim": 0.91,
+    "t": "Mulholland Drive - Straße der Finsternis",
+    "y": 2001
+   }
+  ],
+  "min": 147,
+  "orig": "Mulholland Drive",
+  "orig_source": "Mulholland Dr.",
+  "orig_src": "tmdb",
+  "title": "Mulholland Drive (WA)",
+  "title_en": "Mulholland Drive",
+  "tmdb": 1018,
+  "tmdb_checked": true,
+  "tmdb_runtime": 147,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2001
  },
  "ik:mullewapp-eine_schoene_schweinerei_2016": {
   "country": "Deutschland",
@@ -20308,6 +21397,44 @@
   "wd_checked": true,
   "year": 2025
  },
+ "ik:slnko_v_sieti-die_sonne_im_netz": {
+  "country": "CSSR",
+  "director": "Stefan Uher",
+  "genre": "Drama",
+  "imdb": "tt0176155",
+  "imdb_src": "tmdb",
+  "lang": "sk",
+  "langs": [
+   "sk"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 47903,
+    "rt": 90,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Slnko v sieti",
+    "y": 1963
+   }
+  ],
+  "min": 81,
+  "orig": "Slnko v sieti",
+  "orig_source": "Slnko v sieti",
+  "orig_src": "tmdb",
+  "title": "Slnko v sieti - Die Sonne im Netz",
+  "title_en": "The Sun in a Net",
+  "tmdb": 47903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 90,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "sk"
+  ],
+  "wd_checked": true,
+  "year": 1962
+ },
  "ik:sneak_preview": {
   "genre": "Überraschungsfilm",
   "orig": "Sneakpreview",
@@ -20953,6 +22080,32 @@
   ],
   "wd_checked": true,
   "year": 2003
+ },
+ "ik:tausendschoenchen_kein_maerchen": {
+  "country": "Tschechoslowakei",
+  "director": "Vera Chytilova",
+  "genre": "Komödie, Experimentalfilm",
+  "imdb": "tt0060959",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "min": 73,
+  "orig": "Sedmikrásky",
+  "orig_source": "Sedmikrasky",
+  "orig_src": "tmdb",
+  "title": "Tausendschönchen",
+  "title_en": "Daisies",
+  "tmdb": 46919,
+  "tmdb_checked": true,
+  "tmdb_runtime": 76,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1966
  },
  "ik:teatro_amazonas": {
   "country": "USA",
@@ -21644,6 +22797,33 @@
   "wd_checked": true,
   "year": 2020
  },
+ "ik:the_rocky_horror_picture_show": {
+  "country": "GB/USA",
+  "director": "Jim Sharman",
+  "genre": "Horror, Komödie, Musical",
+  "imdb": "tt0073629",
+  "lang": "en",
+  "langs": [
+   "en",
+   "de"
+  ],
+  "min": 110,
+  "orig": "The Rocky Horror Picture Show",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "The Rocky Horror Picture Show",
+  "title_en": "The Rocky Horror Picture Show",
+  "tmdb": 36685,
+  "tmdb_checked": true,
+  "tmdb_runtime": 100,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1975
+ },
  "ik:the_secret_agent_2025": {
   "country": "Brasilien/ Frankreich/ Deutschland/ Niederlande",
   "director": "Kleber Mendonça Filho",
@@ -22222,6 +23402,18 @@
   "wd_checked": true,
   "year": 1992
  },
+ "ik:two_mountains_weighing_down_my_chest": {
+  "country": "Deutschland/Niederlande",
+  "director": "Viv Li",
+  "genre": "Dokumentarfilm",
+  "match_log": [],
+  "min": 85,
+  "title": "In the mood: Two Mountains Weighing Down My Chest",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
  "ik:typhoon_club": {
   "country": "Japan",
   "director": "Shinji Sōmai",
@@ -22685,6 +23877,32 @@
   "wd_checked": true,
   "year": 1979
  },
+ "ik:valerie_a_tyden_divu-valerie_und_ihre_woche_der_wunder": {
+  "country": "CSSR",
+  "director": "Jaromil Jires",
+  "genre": "Märchenfilm, Gruselfilm, Coming of Age",
+  "imdb": "tt0066516",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "min": 75,
+  "orig": "Valerie a týden divů",
+  "orig_source": "Valerie a tyden divu",
+  "orig_src": "tmdb",
+  "title": "Valerie a tyden divu - Valerie und ihre Woche der Wunder",
+  "title_en": "Valerie and Her Week of Wonders",
+  "tmdb": 46315,
+  "tmdb_checked": true,
+  "tmdb_runtime": 73,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1970
+ },
  "ik:vater_sohn_und_der_preis_des_widerstands": {
   "country": "Deutschland",
   "director": "Götz Schauder",
@@ -22931,6 +24149,19 @@
   ],
   "wd_checked": true,
   "year": 2026
+ },
+ "ik:voegel_waisen_narren": {
+  "country": "CZ",
+  "director": "Juraj Jakubisko",
+  "genre": "Poetischer Film",
+  "match_log": [],
+  "min": 100,
+  "orig": "Vtackovia, Siroty a Blazni",
+  "title": "Vögel, Waisen, Narren",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1996
  },
  "ik:vom_winde_verweht": {
   "country": "USA",
@@ -23319,6 +24550,32 @@
   "wd_checked": true,
   "year": 2018
  },
+ "ik:weisheit_des_gluecks": {
+  "country": "Deutschland/Schweiz",
+  "director": "Barbara Miller , Philip Delaquis",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt33055004",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "min": 90,
+  "orig": "Wisdom of Happiness",
+  "orig_source": "Wisdom of Happiness – A Heart-To-Heart with the Dalai Lama",
+  "orig_src": "tmdb",
+  "title": "Die Weisheit des Glücks",
+  "title_en": "Wisdom of Happiness",
+  "tmdb": 1340449,
+  "tmdb_checked": true,
+  "tmdb_runtime": 90,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2024
+ },
  "ik:weisse_weihnachten": {
   "country": "USA",
   "director": "Michael Curtiz",
@@ -23356,6 +24613,32 @@
   ],
   "wd_checked": true,
   "year": 1954
+ },
+ "ik:wenn_der_kater_kommt": {
+  "country": "CSSR",
+  "director": "Vojtech Jasny",
+  "genre": "Fantasy",
+  "imdb": "tt0056844",
+  "lang": "cs",
+  "langs": [
+   "cs"
+  ],
+  "min": 98,
+  "orig": "Až přijde kocour",
+  "orig_source": "Az prijde kocour",
+  "orig_src": "tmdb",
+  "title": "Wenn der Kater kommt",
+  "title_en": "When the Cat Comes",
+  "tmdb": 47852,
+  "tmdb_checked": true,
+  "tmdb_runtime": 104,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "cs"
+  ],
+  "wd_checked": true,
+  "year": 1963
  },
  "ik:wenn_die_gondeln_trauer_tragen": {
   "country": "GB/I",
@@ -23849,6 +25132,58 @@
   ],
   "wd_checked": true,
   "year": 1963
+ },
+ "ik:winnetou_ii": {
+  "country": "BRD/YU",
+  "director": "Harald Reinl",
+  "genre": "Abenteuer, Western",
+  "imdb": "tt0058751",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 94,
+  "orig": "Winnetou 2. Teil",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Winnetou II",
+  "title_en": "Last of the Renegades",
+  "tmdb": 3686,
+  "tmdb_checked": true,
+  "tmdb_runtime": 94,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1964
+ },
+ "ik:winter_ade": {
+  "country": "DDR",
+  "director": "Helke Misselwitz",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt0094329",
+  "lang": "de",
+  "langs": [
+   "de"
+  ],
+  "min": 115,
+  "orig": "Winter adé",
+  "orig_source": "Winter ade",
+  "orig_src": "tmdb",
+  "title": "Winter adé",
+  "title_en": "After Winter Comes Spring",
+  "tmdb": 245402,
+  "tmdb_checked": true,
+  "tmdb_runtime": 116,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "de"
+  ],
+  "wd_checked": true,
+  "year": 1988
  },
  "ik:winterabenteuer_mit_pettersson_und_findus": {
   "country": "D",
@@ -24761,6 +26096,39 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:a propos de nice 1930": {
+  "imdb": "tt0021576",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 47831,
+    "rt": 24,
+    "score": 5.0,
+    "sim": 1.0,
+    "t": "Nizza",
+    "y": 1930
+   }
+  ],
+  "min": 24,
+  "orig": "À propos de Nice",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "A propos de Nice",
+  "title_en": "À propos de Nice",
+  "tmdb": 47831,
+  "tmdb_checked": true,
+  "tmdb_runtime": 24,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 1930
+ },
  "ikt:abwarts prasentiert 4 texte filme sensationen": {
   "match_log": [],
   "title": "Abwärts! präsentiert: #4 Texte, Filme, Sensationen",
@@ -25112,6 +26480,40 @@
   "orig_source": null,
   "orig_src": "tmdb",
   "title": "Atmos, 3D: Avengers: Doomsday",
+  "title_en": "Avengers: Doomsday",
+  "tmdb": 1003596,
+  "tmdb_checked": true,
+  "tmdb_runtime": 152,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "ikt:atmos avengers doomsday": {
+  "imdb": "tt21357150",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1003596,
+    "rt": 152,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Avengers: Doomsday",
+    "y": 2026
+   }
+  ],
+  "min": 152,
+  "orig": "Avengers: Doomsday",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Atmos: Avengers: Doomsday",
   "title_en": "Avengers: Doomsday",
   "tmdb": 1003596,
   "tmdb_checked": true,
@@ -26064,6 +27466,33 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:dar e nijaat the movie": {
+  "lang": "ur",
+  "langs": [
+   "ur"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1887706,
+    "rt": 0,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Dar-e-Nijaat: The Movie",
+    "y": 2027
+   }
+  ],
+  "orig": "Dar-e-Nijaat: The Movie",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Dar-E-Nijaat: The Movie",
+  "title_en": "Dar-e-Nijaat: The Movie",
+  "tmdb": 1887706,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:das abenteuer geht weiter 1937": {
   "match_log": [],
   "title": "Das Abenteuer geht weiter",
@@ -26335,6 +27764,13 @@
   ],
   "wd_checked": true
  },
+ "ikt:der dicke in mexiko": {
+  "match_log": [],
+  "title": "Der Dicke in Mexiko",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:der kleine lord 1980": {
   "imdb": "tt0081062",
   "imdb_src": "tmdb",
@@ -26370,6 +27806,13 @@
   "wd_checked": true,
   "year": 1980
  },
+ "ikt:der leichenverbrenner": {
+  "match_log": [],
+  "title": "Der Leichenverbrenner",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:der mann der konig sein wollte": {
   "imdb": "tt0073341",
   "imdb_src": "tmdb",
@@ -26399,6 +27842,48 @@
   "tmdb": 983,
   "tmdb_checked": true,
   "tmdb_runtime": 129,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
+ "ikt:deutsche oper nurejew 2026": {
+  "match_log": [],
+  "title": "Deutsche Oper: Nurejew",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
+ },
+ "ikt:die herrschaft des feuers": {
+  "imdb": "tt0253556",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 6278,
+    "rt": 101,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Die Herrschaft des Feuers",
+    "y": 2002
+   }
+  ],
+  "min": 101,
+  "orig": "Reign of Fire",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Die Herrschaft des Feuers",
+  "title_en": "Reign of Fire",
+  "tmdb": 6278,
+  "tmdb_checked": true,
+  "tmdb_runtime": 101,
   "tmdb_v": 8,
   "v": 4,
   "wd": [
@@ -26865,6 +28350,39 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:england": {
+  "imdb": "tt0255140",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de",
+   "ru"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 12570,
+    "rt": 97,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "England!",
+    "y": 2000
+   }
+  ],
+  "min": 97,
+  "orig": "England!",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "England!",
+  "title_en": "England!",
+  "tmdb": 12570,
+  "tmdb_checked": true,
+  "tmdb_runtime": 97,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
+ },
  "ikt:este cuerpo mio this body of mine": {
   "imdb": "tt38774966",
   "imdb_src": "tmdb",
@@ -27101,6 +28619,13 @@
  },
  "ikt:friday night sneak": {
   "title": "Friday Night Sneak",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ikt:fruit of paradise": {
+  "match_log": [],
+  "title": "Fruit of Paradise",
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
@@ -27934,6 +29459,39 @@
   "wd_checked": true,
   "year": 1969
  },
+ "ikt:kazim yarim kalan": {
+  "imdb": "tt43641250",
+  "imdb_src": "tmdb",
+  "lang": "tr",
+  "langs": [
+   "tr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1764175,
+    "rt": 0,
+    "score": 3.26,
+    "sim": 0.88,
+    "t": "Kazım: Yarım Kalan",
+    "y": 2027
+   }
+  ],
+  "orig": "Kazım: Yarım Kalan",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Kazim: Yarim Kalan",
+  "title_en": "Kazım: The Voice of Rebellion",
+  "tmdb": 1764175,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "tr"
+  ],
+  "wd_checked": true
+ },
  "ikt:kikuyu land": {
   "imdb": "tt38390390",
   "imdb_src": "tmdb",
@@ -28304,6 +29862,23 @@
  "ikt:last farm in reykjavik live acoustic void queen": {
   "match_log": [],
   "title": "Last Farm in Reykjavik + Live Acoustic: Void Queen",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
+ "ikt:lauf begegnungen zwischen zwei grenzen": {
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1764307,
+    "rt": 0,
+    "score": 2.0,
+    "sim": 1.0,
+    "t": "Lauf! - Begegnungen zwischen zwei Grenzen",
+    "y": null
+   }
+  ],
+  "title": "Lauf! - Begegnungen zwischen zwei Grenzen",
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
@@ -29353,6 +30928,44 @@
   "wd": [],
   "wd_checked": true
  },
+ "ikt:on the road 2025": {
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1692187,
+    "rt": 3,
+    "score": 3.52,
+    "sim": 0.76,
+    "t": "Cracks On The Road",
+    "y": 2025
+   },
+   {
+    "dir": null,
+    "id": 836972,
+    "rt": 96,
+    "score": 2.33,
+    "sim": 0.67,
+    "t": "The Killer on the Road",
+    "y": 2024
+   }
+  ],
+  "min": 3,
+  "orig": "Cracks On The Road",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "On the Road",
+  "title_en": "Cracks On The Road",
+  "tmdb": 1692187,
+  "tmdb_checked": true,
+  "tmdb_runtime": 3,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2025
+ },
  "ikt:once we were punks": {
   "imdb": "tt38126982",
   "imdb_src": "tmdb",
@@ -30028,6 +31641,40 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:preview eine schule fur jane cumming": {
+  "imdb": "tt27811182",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1609274,
+    "rt": 114,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Eine Schule für Jane Cumming",
+    "y": 2026
+   }
+  ],
+  "min": 114,
+  "orig": "The Education of Jane Cumming",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Eine Schule für Jane Cumming",
+  "title_en": "The Education of Jane Cumming",
+  "tmdb": 1609274,
+  "tmdb_checked": true,
+  "tmdb_runtime": 114,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:preview everest the other side": {
   "imdb": "tt38691481",
   "imdb_src": "tmdb",
@@ -30130,6 +31777,42 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ikt:preview the cycle of love": {
+  "imdb": "tt38063160",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "hi",
+   "ps",
+   "de",
+   "sv"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1537518,
+    "rt": 98,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "The Cycle of Love",
+    "y": 2026
+   }
+  ],
+  "min": 98,
+  "orig": "The Cycle of Love",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: The Cycle of Love",
+  "title_en": "The Cycle of Love",
+  "tmdb": 1537518,
+  "tmdb_checked": true,
+  "tmdb_runtime": 98,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
  },
  "ikt:preview werwulf": {
   "imdb": "tt35514120",
@@ -31053,6 +32736,40 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ikt:taking off ich bin durchgebrannt": {
+  "imdb": "tt0067820",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 59881,
+    "rt": 93,
+    "score": 3.0,
+    "sim": 1.0,
+    "t": "Taking Off",
+    "y": 1971
+   }
+  ],
+  "min": 93,
+  "orig": "Taking Off",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Taking Off - Ich bin durchgebrannt",
+  "title_en": "Taking Off",
+  "tmdb": 59881,
+  "tmdb_checked": true,
+  "tmdb_runtime": 93,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true
+ },
  "ikt:tangles durcheinander": {
   "imdb": "tt22183852",
   "imdb_src": "tmdb",
@@ -31715,6 +33432,40 @@
   ],
   "wd_checked": true
  },
+ "ikt:verdachtig nette nachbarn": {
+  "imdb": "tt38814447",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1471224,
+    "rt": 106,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Verdächtig nette Nachbarn",
+    "y": 2026
+   }
+  ],
+  "min": 106,
+  "orig": "Le crime du 3e étage",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Verdächtig nette Nachbarn",
+  "title_en": "Bazaar (Murder in the Building)",
+  "tmdb": 1471224,
+  "tmdb_checked": true,
+  "tmdb_runtime": 106,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true
+ },
  "ikt:video diary of a lost girl": {
   "imdb": "tt2292382",
   "imdb_src": "tmdb",
@@ -31753,6 +33504,38 @@
   "tmdb_checked": true,
   "tmdb_v": 8,
   "v": 4
+ },
+ "ikt:violetta villas": {
+  "imdb": "tt21151342",
+  "imdb_src": "tmdb",
+  "lang": "pl",
+  "langs": [
+   "pl"
+  ],
+  "match_log": [
+   {
+    "dir": null,
+    "id": 1046771,
+    "rt": 135,
+    "score": 4.5,
+    "sim": 1.0,
+    "t": "Violetta Villas",
+    "y": 2026
+   }
+  ],
+  "min": 135,
+  "orig": "Violetta Villas",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Violetta Villas",
+  "title_en": "Tears of Neon",
+  "tmdb": 1046771,
+  "tmdb_checked": true,
+  "tmdb_runtime": 135,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true
  },
  "ikt:vision avengers doomsday": {
   "match_log": [],
@@ -31880,6 +33663,13 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ikt:wenn s keine musikanten gabe": {
+  "match_log": [],
+  "title": "Wenn's keine Musikanten gäbe",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4
+ },
  "ikt:werwulf": {
   "imdb": "tt35514120",
   "imdb_src": "tmdb",
@@ -31915,6 +33705,14 @@
    "en"
   ],
   "wd_checked": true
+ },
+ "ikt:wettbewerb 1964": {
+  "match_log": [],
+  "title": "Wettbewerb",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 1964
  },
  "ikt:what can t be mentioned": {
   "imdb": "tt43694807",
