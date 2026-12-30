@@ -3634,6 +3634,42 @@
   "tmdb_v": 8,
   "v": 4
  },
+ "ik:a_propos_de_nice_1930": {
+  "country": "F",
+  "director": "Jean Vigo",
+  "genre": "Dokumentarfilm, Kurzfilm",
+  "imdb": "tt0021576",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 47831,
+    "rt": 24,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Nizza",
+    "y": 1930
+   }
+  ],
+  "min": 42,
+  "orig": "À propos de Nice",
+  "orig_source": "A propos de Nice",
+  "orig_src": "tmdb",
+  "title": "A propos de Nice",
+  "title_en": "À propos de Nice",
+  "tmdb": 47831,
+  "tmdb_checked": true,
+  "tmdb_runtime": 24,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 1930
+ },
  "ik:above_the_below_2026": {
   "country": "Großbritannien/USA",
   "director": "Idris Elba , Martin Owen",
@@ -4988,6 +5024,18 @@
   "tmdb_v": 8,
   "v": 4,
   "year": 1950
+ },
+ "ik:berliner_philharmoniker_live_silvesterkonzert_2026-27": {
+  "country": "D",
+  "director": "Kirill Petrenko",
+  "genre": "Konzertfilm, Live-Übertragung",
+  "min": 90,
+  "orig": "Berliner Philharmoniker Sylvesterkonzert 2026",
+  "title": "Berliner Philharmoniker live: Silvesterkonzert 2026-27",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
  },
  "ik:berlinized-sexy_an_eis": {
   "country": "D",
@@ -6819,6 +6867,61 @@
   ],
   "wd_checked": true,
   "year": 1919
+ },
+ "ik:das_debuet-ihr_grosser_auftritt_2027": {
+  "country": "USA",
+  "director": "Jesse Eisenberg",
+  "genre": "Komödie, Musical",
+  "imdb": "tt34718200",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1391239,
+    "rt": 105,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Das Debüt - Ihr großer Auftritt",
+    "y": 2026
+   },
+   {
+    "dir": false,
+    "id": 1517333,
+    "rt": 0,
+    "score": 0.5,
+    "sim": 0.75,
+    "t": "K-POP: The Debut",
+    "y": 2027
+   },
+   {
+    "id": 1520454,
+    "rt": 8,
+    "sim": 1.0,
+    "t": "The Debut",
+    "x": "Laufzeit",
+    "y": 2025
+   }
+  ],
+  "min": 105,
+  "orig": "The Debut",
+  "orig_source": "The Debut",
+  "orig_src": "tmdb",
+  "title": "Preview: Das Debüt",
+  "title_en": "The Debut",
+  "tmdb": 1391239,
+  "tmdb_checked": true,
+  "tmdb_runtime": 105,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:das_ding_mit_federn": {
   "country": "Großbritannien",
@@ -9276,6 +9379,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:die_herrschaft_des_feuers": {
+  "country": "USA",
+  "director": "Rob Bowman",
+  "genre": "Science-Fiction",
+  "imdb": "tt0253556",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 6278,
+    "rt": 101,
+    "score": 8.0,
+    "sim": 1.0,
+    "t": "Die Herrschaft des Feuers",
+    "y": 2002
+   }
+  ],
+  "min": 110,
+  "orig": "Reign of Fire",
+  "orig_source": "Reign of Fire",
+  "orig_src": "tmdb",
+  "title": "Die Herrschaft des Feuers",
+  "title_en": "Reign of Fire",
+  "tmdb": 6278,
+  "tmdb_checked": true,
+  "tmdb_runtime": 101,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2001
+ },
  "ik:die_kathedrale_des_don_justo": {
   "country": "Deutschland",
   "director": "Petra Buda",
@@ -11172,6 +11313,43 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:england": {
+  "country": "D",
+  "director": "Achim von Borries",
+  "genre": "Drama",
+  "imdb": "tt0255140",
+  "imdb_src": "tmdb",
+  "lang": "de",
+  "langs": [
+   "de",
+   "ru"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 12570,
+    "rt": 97,
+    "score": 9.0,
+    "sim": 1.0,
+    "t": "England!",
+    "y": 2000
+   }
+  ],
+  "min": 90,
+  "orig": "England!",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "England!",
+  "title_en": "England!",
+  "tmdb": 12570,
+  "tmdb_checked": true,
+  "tmdb_runtime": 97,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [],
+  "wd_checked": true,
+  "year": 2000
+ },
  "ik:erbarmungslos": {
   "country": "USA",
   "director": "Clint Eastwood",
@@ -11489,6 +11667,44 @@
   "tmdb_v": 8,
   "v": 4,
   "wd": [],
+  "wd_checked": true,
+  "year": 2026
+ },
+ "ik:everest_the_other_side_2026": {
+  "country": "USA/Nepal/China",
+  "director": "Elizabeth Chai Vasarhelyi , Jimmy Chin",
+  "genre": "Dokumentarfilm",
+  "imdb": "tt38691481",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1603262,
+    "rt": 115,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Everest: The Other Side",
+    "y": 2026
+   }
+  ],
+  "min": 115,
+  "orig": "Everest: The Other Side",
+  "orig_source": "Everest – The Other Side",
+  "orig_src": "tmdb",
+  "title": "Everest: The Other Side",
+  "title_en": "Everest: The Other Side",
+  "tmdb": 1603262,
+  "tmdb_checked": true,
+  "tmdb_runtime": 115,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
   "wd_checked": true,
   "year": 2026
  },
@@ -14677,6 +14893,69 @@
   "wd_checked": true,
   "year": 2010
  },
+ "ik:ink_2026": {
+  "country": "Großbritannien/USA/Frankreich",
+  "director": "Danny Boyle",
+  "genre": "Drama",
+  "imdb": "tt37967547",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1532610,
+    "rt": 116,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "INK",
+    "y": 2026
+   },
+   {
+    "dir": false,
+    "id": 1638422,
+    "rt": 0,
+    "score": 1.2,
+    "sim": 0.6,
+    "t": "Red Ink",
+    "y": 2026
+   },
+   {
+    "id": 1479571,
+    "rt": 17,
+    "sim": 1.0,
+    "t": "INK",
+    "x": "Laufzeit",
+    "y": 2025
+   },
+   {
+    "id": 1569957,
+    "rt": 3,
+    "sim": 1.0,
+    "t": "INK",
+    "x": "Laufzeit",
+    "y": 2025
+   }
+  ],
+  "min": 116,
+  "orig": "INK",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Preview: Ink",
+  "title_en": "INK",
+  "tmdb": 1532610,
+  "tmdb_checked": true,
+  "tmdb_runtime": 116,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:interstellar_2014": {
   "country": "USA",
   "director": "Christopher Nolan",
@@ -15522,6 +15801,43 @@
   ],
   "wd_checked": true,
   "year": 1996
+ },
+ "ik:kazim_yarim_kalan": {
+  "country": "TR",
+  "director": "Özcan Alper",
+  "imdb": "tt43641250",
+  "imdb_src": "tmdb",
+  "lang": "tr",
+  "langs": [
+   "tr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1764175,
+    "rt": 0,
+    "score": 5.76,
+    "sim": 0.88,
+    "t": "Kazım: Yarım Kalan",
+    "y": 2027
+   }
+  ],
+  "min": 135,
+  "orig": "Kazım: Yarım Kalan",
+  "orig_source": "Kazim: Yarim Kalan (2026)",
+  "orig_src": "tmdb",
+  "title": "Kazim: Yarim Kalan",
+  "title_en": "Kazım: The Voice of Rebellion",
+  "tmdb": 1764175,
+  "tmdb_checked": true,
+  "tmdb_runtime": 0,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "tr"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:kein_land_fuer_niemand": {
   "country": "Deutschland",
@@ -21958,6 +22274,44 @@
   "v": 4,
   "year": 2003
  },
+ "ik:taking_off-ich_bin_durchgebrannt": {
+  "country": "USA",
+  "director": "Milos Forman",
+  "genre": "Komödie",
+  "imdb": "tt0067820",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 59881,
+    "rt": 93,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Taking Off",
+    "y": 1971
+   }
+  ],
+  "min": 92,
+  "orig": "Taking Off",
+  "orig_source": "Taking Off (1970)",
+  "orig_src": "tmdb",
+  "title": "Taking Off - Ich bin durchgebrannt",
+  "title_en": "Taking Off",
+  "tmdb": 59881,
+  "tmdb_checked": true,
+  "tmdb_runtime": 93,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 1970
+ },
  "ik:tampopo": {
   "country": "J",
   "director": "Juzo Itami",
@@ -22218,6 +22572,52 @@
   ],
   "wd_checked": true,
   "year": 1978
+ },
+ "ik:the_choral": {
+  "country": "Großbritannien",
+  "director": "Nicholas Hytner",
+  "genre": "Drama, Historienfilm, Kriegsfilm",
+  "imdb": "tt31851518",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1262815,
+    "rt": 113,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "The Choral",
+    "y": 2025
+   },
+   {
+    "id": 1737059,
+    "rt": 33,
+    "sim": 1.0,
+    "t": "The Choral",
+    "x": "Laufzeit",
+    "y": 2025
+   }
+  ],
+  "min": 113,
+  "orig": "The Choral",
+  "orig_source": "The Choral",
+  "orig_src": "tmdb",
+  "title": "The Choral - Stimmen der Hoffnung",
+  "title_en": "The Choral",
+  "tmdb": 1262815,
+  "tmdb_checked": true,
+  "tmdb_runtime": 113,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:the_devils_directors_cut": {
   "country": "USA/Großbritannien",
@@ -23981,6 +24381,44 @@
   "wd_checked": true,
   "year": 2026
  },
+ "ik:verdaechtig_nette_nachbarn": {
+  "country": "Frankreich",
+  "director": "Rémi Bezçançon",
+  "genre": "Komödie, Crime",
+  "imdb": "tt38814447",
+  "imdb_src": "tmdb",
+  "lang": "fr",
+  "langs": [
+   "fr"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1471224,
+    "rt": 106,
+    "score": 10.0,
+    "sim": 1.0,
+    "t": "Verdächtig nette Nachbarn",
+    "y": 2026
+   }
+  ],
+  "min": 106,
+  "orig": "Le crime du 3e étage",
+  "orig_source": "Le Crime du 3e étage",
+  "orig_src": "tmdb",
+  "title": "Verdächtig nette Nachbarn",
+  "title_en": "Bazaar (Murder in the Building)",
+  "tmdb": 1471224,
+  "tmdb_checked": true,
+  "tmdb_runtime": 106,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "fr"
+  ],
+  "wd_checked": true,
+  "year": 2025
+ },
  "ik:verflucht_normal_": {
   "country": "Großbritannien",
   "director": "Kirk Jones",
@@ -24667,6 +25105,46 @@
   ],
   "wd_checked": true,
   "year": 1972
+ },
+ "ik:werwulf_2026": {
+  "country": "USA",
+  "director": "Robert Eggers",
+  "genre": "Horror, Historienfilm",
+  "imdb": "tt35514120",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en",
+   "gd",
+   "la"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1421903,
+    "rt": 121,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Werwulf",
+    "y": 2026
+   }
+  ],
+  "min": 121,
+  "orig": "Werwulf",
+  "orig_source": null,
+  "orig_src": "tmdb",
+  "title": "Werwulf",
+  "title_en": "Werwulf",
+  "tmdb": 1421903,
+  "tmdb_checked": true,
+  "tmdb_runtime": 121,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
  },
  "ik:whalefall_2026": {
   "country": "USA",
