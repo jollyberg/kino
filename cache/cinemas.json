@@ -736,6 +736,17 @@
   "url": "https://www.indiekino.de/kinoprogramm/de/berlin/kinos/berlin_zoo_palast",
   "web": "http://www.zoopalast-berlin.de"
  },
+ "fsk_am_oranienplatz": {
+  "addr": "Segitzdamm 2, 10969 Berlin, Telefon: 030/614 24 64, www.fsk-kino.de",
+  "district": "Kreuzberg",
+  "lat": 52.50149,
+  "lng": 13.41466,
+  "multiplex": false,
+  "name": "fsk am Oranienplatz",
+  "source": "indiekino",
+  "url": "https://www.indiekino.de/kinoprogramm/de/berlin/kinos/fsk_am_oranienplatz",
+  "web": "http://www.fsk-kino.de"
+ },
  "kino_arsenal_im_silent_green_kulturquartier": {
   "addr": "Gerichtstr. 35, 13347 Berlin",
   "district": "Wedding",

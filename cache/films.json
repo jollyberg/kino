@@ -11173,6 +11173,44 @@
   "wd_checked": true,
   "year": 1948
  },
+ "ik:eine_schule_fuer_jane_cumming": {
+  "country": "Deutschland/Großbritannien/Schweiz",
+  "director": "Sophie Heldman",
+  "genre": "Drama, Historienfilm",
+  "imdb": "tt27811182",
+  "imdb_src": "tmdb",
+  "lang": "en",
+  "langs": [
+   "en"
+  ],
+  "match_log": [
+   {
+    "dir": true,
+    "id": 1609274,
+    "rt": 114,
+    "score": 11.0,
+    "sim": 1.0,
+    "t": "Eine Schule für Jane Cumming",
+    "y": 2026
+   }
+  ],
+  "min": 114,
+  "orig": "The Education of Jane Cumming",
+  "orig_source": "The Education of Jane Cumming",
+  "orig_src": "tmdb",
+  "title": "Preview: Eine Schule für Jane Cumming",
+  "title_en": "The Education of Jane Cumming",
+  "tmdb": 1609274,
+  "tmdb_checked": true,
+  "tmdb_runtime": 114,
+  "tmdb_v": 8,
+  "v": 4,
+  "wd": [
+   "en"
+  ],
+  "wd_checked": true,
+  "year": 2026
+ },
  "ik:einer_flog_ueber_das_kuckucksnest": {
   "country": "USA",
   "director": "Milos Forman",
@@ -15529,6 +15567,19 @@
   ],
   "wd_checked": true,
   "year": 2025
+ },
+ "ik:julian_rosefeldt_a_euphoria": {
+  "country": "Deutschland/USA",
+  "director": "Julian Rosefeldt",
+  "genre": "Drama, Experimentalfilm",
+  "match_log": [],
+  "min": 90,
+  "orig": "Julian Rosefeldt a Euphoria – Euphoria (Julian Rosefeldt)",
+  "title": "Euphoria (dir. Rosefeldt)",
+  "tmdb_checked": true,
+  "tmdb_v": 8,
+  "v": 4,
+  "year": 2026
  },
  "ik:jumanji_open_world_2026": {
   "country": "USA",
